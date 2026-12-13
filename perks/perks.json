@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "updated": "2026-12-13",
+  "categories": [
+    { "id": "dev", "title": { "ru": "Разработка", "kz": "Әзірлеу", "en": "Development" } },
+    { "id": "design", "title": { "ru": "Дизайн", "kz": "Дизайн", "en": "Design" } },
+    { "id": "engineering", "title": { "ru": "Инженерия", "kz": "Инженерия", "en": "Engineering" } },
+    { "id": "study", "title": { "ru": "Учёба", "kz": "Оқу", "en": "Study" } },
+    { "id": "cloud", "title": { "ru": "Облако", "kz": "Бұлт", "en": "Cloud" } }
+  ],
+  "regions": [
+    { "id": "online", "title": { "ru": "Онлайн", "kz": "Онлайн", "en": "Online" } },
+    { "id": "almaty", "title": { "ru": "В Алматы", "kz": "Алматыда", "en": "In Almaty" } }
+  ],
+  "perks": [
+    {
+      "id": "github-student-pack",
+      "order": 10,
+      "name": "GitHub Student Developer Pack",
+      "provider": "GitHub",
+      "category": "dev",
+      "regions": ["online"],
+      "price": "free",
+      "color": "#24292F",
+      "url": "https://education.github.com/pack",
+      "summary": {
+        "ru": "Copilot, GitHub Pro и сервисы партнёров",
+        "kz": "Copilot, GitHub Pro және серіктес сервистер",
+        "en": "Copilot, GitHub Pro and partner tools"
+      },
+      "benefits": {
+        "ru": [
+          "GitHub Copilot бесплатно на время учёбы",
+          "GitHub Pro: расширенные лимиты для репозиториев и Codespaces",
+          "Предложения партнёров: облако, домены, курсы"
+        ],
+        "kz": [
+          "Оқу кезінде GitHub Copilot тегін",
+          "GitHub Pro: репозиторийлер мен Codespaces үшін кеңейтілген лимиттер",
+          "Серіктес ұсыныстары: бұлт, домендер, курстар"
+        ],
+        "en": [
+          "GitHub Copilot free while you study",
+          "GitHub Pro: higher limits for repositories and Codespaces",
+          "Partner offers: cloud, domains, courses"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте сайт программы и войдите в аккаунт GitHub",
+          "Выберите заявку для студента и укажите Satbayev University",
+          "Подтвердите статус университетской почтой или фото студенческого",
+          "Дождитесь одобрения — пакет придёт на тот же аккаунт"
+        ],
+        "kz": [
+          "Бағдарлама сайтын ашып, GitHub аккаунтына кіріңіз",
+          "Студент өтінімін таңдап, Satbayev University-ді көрсетіңіз",
+          "Мәртебені университет поштасымен немесе студенттік билет суретімен растаңыз",
+          "Мақұлдауды күтіңіз — пакет сол аккаунтқа қосылады"
+        ],
+        "en": [
+          "Open the programme site and sign in to GitHub",
+          "Choose the student application and pick Satbayev University",
+          "Prove your status with your university email or a photo of your student ID",
+          "Wait for approval — the pack is added to the same account"
+        ]
+      },
+      "requirements": {
+        "ru": "Действующий студент с аккаунтом GitHub. Статус подтверждается заново время от времени.",
+        "kz": "GitHub аккаунты бар белсенді студент. Мәртебе мезгіл-мезгіл қайта расталады.",
+        "en": "A current student with a GitHub account. Your status is re-checked from time to time."
+      }
+    },
+    {
+      "id": "jetbrains-education",
+      "order": 20,
+      "name": { "ru": "Образовательная лицензия JetBrains", "kz": "JetBrains білім беру лицензиясы", "en": "JetBrains educational licence" },
+      "provider": "JetBrains",
+      "category": "dev",
+      "regions": ["online"],
+      "price": "free",
+      "color": "#000000",
+      "url": "https://www.jetbrains.com/community/education/",
+      "summary": {
+        "ru": "Все профессиональные IDE для учёбы",
+        "kz": "Оқуға арналған барлық кәсіби IDE",
+        "en": "Every professional IDE for your studies"
+      },
+      "benefits": {
+        "ru": [
+          "IntelliJ IDEA Ultimate, PyCharm, WebStorm, CLion, Rider, DataGrip и другие",
+          "Лицензия на год с продлением, пока вы учитесь",
+          "Только для учёбы, не для коммерческих проектов"
+        ],
+        "kz": [
+          "IntelliJ IDEA Ultimate, PyCharm, WebStorm, CLion, Rider, DataGrip және басқалары",
+          "Оқып жүргенде ұзартылатын бір жылдық лицензия",
+          "Тек оқу үшін, коммерциялық жобаларға емес"
+        ],
+        "en": [
+          "IntelliJ IDEA Ultimate, PyCharm, WebStorm, CLion, Rider, DataGrip and more",
+          "A one-year licence, renewable while you study",
+          "For learning only, not for commercial work"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте страницу для студентов и нажмите «Apply now»",
+          "Подтвердите статус университетской почтой, документом или через GitHub Student Pack",
+          "Подтвердите письмо от JetBrains",
+          "Войдите в IDE тем же аккаунтом JetBrains"
+        ],
+        "kz": [
+          "Студенттерге арналған бетті ашып, «Apply now» басыңыз",
+          "Мәртебені университет поштасымен, құжатпен немесе GitHub Student Pack арқылы растаңыз",
+          "JetBrains хатын растаңыз",
+          "IDE-ге сол JetBrains аккаунтымен кіріңіз"
+        ],
+        "en": [
+          "Open the students page and press “Apply now”",
+          "Prove your status with your university email, a document or GitHub Student Pack",
+          "Confirm the email from JetBrains",
+          "Sign in to the IDE with the same JetBrains account"
+        ]
+      },
+      "requirements": {
+        "ru": "Студент аккредитованного вуза. Лицензию нужно продлевать раз в год.",
+        "kz": "Аккредиттелген ЖОО студенті. Лицензияны жыл сайын ұзарту керек.",
+        "en": "A student at an accredited university. The licence is renewed every year."
+      }
+    },
+    {
+      "id": "microsoft-365-education",
+      "order": 30,
+      "name": { "ru": "Microsoft 365 для учёбы", "kz": "Оқуға арналған Microsoft 365", "en": "Microsoft 365 Education" },
+      "provider": "Microsoft",
+      "category": "study",
+      "regions": ["online"],
+      "price": "free",
+      "color": "#D83B01",
+      "url": "https://www.microsoft.com/education/products/office",
+      "summary": {
+        "ru": "Word, Excel, PowerPoint и Teams",
+        "kz": "Word, Excel, PowerPoint және Teams",
+        "en": "Word, Excel, PowerPoint and Teams"
+      },
+      "benefits": {
+        "ru": [
+          "Word, Excel, PowerPoint и OneNote в браузере",
+          "Teams и облачное хранилище OneDrive",
+          "Настольные приложения — если их включил университет"
+        ],
+        "kz": [
+          "Браузердегі Word, Excel, PowerPoint және OneNote",
+          "Teams және OneDrive бұлттық қоймасы",
+          "Жұмыс үстелі қолданбалары — егер университет қосқан болса"
+        ],
+        "en": [
+          "Word, Excel, PowerPoint and OneNote in the browser",
+          "Teams and OneDrive cloud storage",
+          "Desktop apps — if the university has turned them on"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте страницу Microsoft 365 Education",
+          "Введите университетскую почту Microsoft — ту же, что для Teams",
+          "Войдите и пользуйтесь приложениями в браузере или установите их"
+        ],
+        "kz": [
+          "Microsoft 365 Education бетін ашыңыз",
+          "Университеттің Microsoft поштасын енгізіңіз — Teams-ке кіретін",
+          "Кіріп, қолданбаларды браузерде пайдаланыңыз немесе орнатыңыз"
+        ],
+        "en": [
+          "Open the Microsoft 365 Education page",
+          "Enter your university Microsoft email — the one you use for Teams",
+          "Sign in and use the apps in the browser or install them"
+        ]
+      },
+      "requirements": {
+        "ru": "Университетская учётная запись Microsoft.",
+        "kz": "Университеттің Microsoft есептік жазбасы.",
+        "en": "Your university Microsoft account."
+      }
+    },
+    {
+      "id": "figma-education",
+      "order": 40,
+      "name": "Figma Education",
+      "provider": "Figma",
+      "category": "design",
+      "regions": ["online"],
+      "price": "free",
+      "color": "#F24E1E",
+      "url": "https://www.figma.com/education/",
+      "summary": {
+        "ru": "Платный план Figma и FigJam для учёбы",
+        "kz": "Оқуға арналған Figma мен FigJam ақылы жоспары",
+        "en": "Figma and FigJam paid plan for students"
+      },
+      "benefits": {
+        "ru": [
+          "Профессиональные возможности Figma и FigJam",
+          "Без ограничений на число файлов и проектов",
+          "Совместная работа над проектами группы"
+        ],
+        "kz": [
+          "Figma мен FigJam кәсіби мүмкіндіктері",
+          "Файлдар мен жобалар санына шектеусіз",
+          "Топ жобаларында бірлескен жұмыс"
+        ],
+        "en": [
+          "Professional features of Figma and FigJam",
+          "No limit on files and projects",
+          "Work together on group projects"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте страницу Figma for Education",
+          "Нажмите «Get verified» и укажите данные учёбы",
+          "Подтвердите статус по почте или документом"
+        ],
+        "kz": [
+          "Figma for Education бетін ашыңыз",
+          "«Get verified» басып, оқу деректерін көрсетіңіз",
+          "Мәртебені пошта немесе құжат арқылы растаңыз"
+        ],
+        "en": [
+          "Open the Figma for Education page",
+          "Press “Get verified” and enter your study details",
+          "Prove your status by email or a document"
+        ]
+      },
+      "requirements": {
+        "ru": "Студент; статус нужно подтверждать раз в год.",
+        "kz": "Студент; мәртебені жыл сайын растау керек.",
+        "en": "A student; your status is confirmed once a year."
+      }
+    },
+    {
+      "id": "autodesk-education",
+      "order": 50,
+      "name": "Autodesk Education",
+      "provider": "Autodesk",
+      "category": "engineering",
+      "regions": ["online"],
+      "price": "free",
+      "color": "#0696D7",
+      "url": "https://www.autodesk.com/education/edu-software/overview",
+      "summary": {
+        "ru": "AutoCAD, Revit, Fusion, Inventor",
+        "kz": "AutoCAD, Revit, Fusion, Inventor",
+        "en": "AutoCAD, Revit, Fusion, Inventor"
+      },
+      "benefits": {
+        "ru": [
+          "AutoCAD, Revit, Fusion, Inventor, 3ds Max и другие программы",
+          "Доступ на год с продлением, пока вы учитесь",
+          "Для учебных проектов, не для коммерции"
+        ],
+        "kz": [
+          "AutoCAD, Revit, Fusion, Inventor, 3ds Max және басқа бағдарламалар",
+          "Оқып жүргенде ұзартылатын бір жылдық қолжетімділік",
+          "Оқу жобаларына, коммерцияға емес"
+        ],
+        "en": [
+          "AutoCAD, Revit, Fusion, Inventor, 3ds Max and more",
+          "One year of access, renewable while you study",
+          "For coursework, not for commercial use"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте страницу Autodesk Education и нажмите «Get started»",
+          "Создайте Autodesk Account с данными учёбы",
+          "Загрузите подтверждение: студенческий или справку",
+          "После одобрения скачайте нужные программы"
+        ],
+        "kz": [
+          "Autodesk Education бетін ашып, «Get started» басыңыз",
+          "Оқу деректерімен Autodesk Account жасаңыз",
+          "Растауды жүктеңіз: студенттік билет немесе анықтама",
+          "Мақұлданғаннан кейін қажетті бағдарламаларды жүктеп алыңыз"
+        ],
+        "en": [
+          "Open Autodesk Education and press “Get started”",
+          "Create an Autodesk Account with your study details",
+          "Upload proof: a student ID or an enrolment letter",
+          "Once approved, download the programs you need"
+        ]
+      },
+      "requirements": {
+        "ru": "Студент; подтверждение обучения документом.",
+        "kz": "Студент; оқуды құжатпен растау.",
+        "en": "A student; proof of enrolment as a document."
+      }
+    },
+    {
+      "id": "azure-for-students",
+      "order": 60,
+      "name": "Azure for Students",
+      "provider": "Microsoft Azure",
+      "category": "cloud",
+      "regions": ["online"],
+      "price": "free",
+      "priceNote": {
+        "ru": "Кредит $100 на 12 месяцев",
+        "kz": "12 айға $100 кредит",
+        "en": "$100 credit for 12 months"
+      },
+      "color": "#0078D4",
+      "url": "https://azure.microsoft.com/free/students/",
+      "summary": {
+        "ru": "Облачный кредит без банковской карты",
+        "kz": "Банк картасынсыз бұлттық кредит",
+        "en": "Cloud credit with no credit card"
+      },
+      "benefits": {
+        "ru": [
+          "Кредит на облачные сервисы Azure",
+          "Набор популярных сервисов бесплатно",
+          "Банковская карта не нужна"
+        ],
+        "kz": [
+          "Azure бұлттық сервистеріне кредит",
+          "Танымал сервистер жинағы тегін",
+          "Банк картасы қажет емес"
+        ],
+        "en": [
+          "Credit for Azure cloud services",
+          "A set of popular services for free",
+          "No credit card needed"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте страницу Azure for Students и нажмите «Start free»",
+          "Войдите университетской почтой",
+          "Подтвердите статус студента"
+        ],
+        "kz": [
+          "Azure for Students бетін ашып, «Start free» басыңыз",
+          "Университет поштасымен кіріңіз",
+          "Студент мәртебесін растаңыз"
+        ],
+        "en": [
+          "Open Azure for Students and press “Start free”",
+          "Sign in with your university email",
+          "Confirm that you are a student"
+        ]
+      },
+      "requirements": {
+        "ru": "Студент от 18 лет с университетской почтой.",
+        "kz": "Университет поштасы бар 18 жастан асқан студент.",
+        "en": "A student aged 18 or over with a university email."
+      }
+    },
+    {
+      "id": "notion-education",
+      "order": 70,
+      "name": "Notion Education Plus",
+      "provider": "Notion",
+      "category": "study",
+      "regions": ["online"],
+      "price": "free",
+      "color": "#000000",
+      "url": "https://www.notion.com/product/notion-for-education",
+      "summary": {
+        "ru": "План Plus для конспектов и проектов",
+        "kz": "Конспектілер мен жобаларға Plus жоспары",
+        "en": "The Plus plan for notes and projects"
+      },
+      "benefits": {
+        "ru": [
+          "Возможности плана Plus бесплатно",
+          "Загрузка файлов без жёсткого лимита",
+          "История версий страниц"
+        ],
+        "kz": [
+          "Plus жоспарының мүмкіндіктері тегін",
+          "Файлдарды қатаң шектеусіз жүктеу",
+          "Беттер нұсқаларының тарихы"
+        ],
+        "en": [
+          "Plus plan features for free",
+          "File uploads without a hard limit",
+          "Page version history"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Зарегистрируйтесь в Notion университетской почтой",
+          "Откройте Settings → Upgrade",
+          "Выберите образовательный план"
+        ],
+        "kz": [
+          "Notion-ға университет поштасымен тіркеліңіз",
+          "Settings → Upgrade ашыңыз",
+          "Білім беру жоспарын таңдаңыз"
+        ],
+        "en": [
+          "Sign up to Notion with your university email",
+          "Open Settings → Upgrade",
+          "Choose the education plan"
+        ]
+      },
+      "requirements": {
+        "ru": "Университетская почта. Не каждый учебный домен распознаётся автоматически.",
+        "kz": "Университет поштасы. Әр оқу домені автоматты түрде танылмайды.",
+        "en": "A university email. Not every school domain is recognised automatically."
+      }
+    }
+  ]
+}
