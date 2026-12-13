@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "categories": [
     {
       "id": "dev",
@@ -247,6 +247,7 @@
       ],
       "price": "free",
       "color": "#D83B01",
+      "logo": "logos/microsoft.color.svg",
       "url": "https://www.microsoft.com/education/products/office",
       "summary": {
         "ru": "Word, Excel, PowerPoint и Teams",
@@ -483,6 +484,7 @@
         "en": "$100 credit for 12 months"
       },
       "color": "#0078D4",
+      "logo": "logos/microsoft.color.svg",
       "url": "https://azure.microsoft.com/free/students/",
       "summary": {
         "ru": "Облачный кредит без банковской карты",
