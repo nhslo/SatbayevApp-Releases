@@ -1,0 +1,144 @@
+{
+  "id": "sentry",
+  "name": "Sentry",
+  "category": "dev",
+  "kind": {
+    "ru": "Мониторинг",
+    "kz": "Мониторинг",
+    "en": "Monitoring"
+  },
+  "color": "#362D59",
+  "url": "https://www.sentry.help/en/articles/13965064-do-i-qualify-for-a-sponsored-account",
+  "sources": [
+    "https://education.github.com/pack",
+    "https://www.sentry.help/en/articles/13965064-do-i-qualify-for-a-sponsored-account",
+    "https://blog.sentry.io/github-student-developer-pack/"
+  ],
+  "summary": {
+    "ru": "Отслеживание ошибок и сбоев на 1 год",
+    "kz": "Қателер мен ақауларды 1 жыл бақылау",
+    "en": "Error and crash tracking for 1 year"
+  },
+  "description": {
+    "ru": "Инструмент диагностики ошибок веб- и мобильных приложений, полезен для учебных проектов Flutter, backend и web.",
+    "kz": "Flutter, backend және web оқу жобаларына пайдалы қате диагностикасы құралы.",
+    "en": "Error diagnostics for mobile and web apps, useful for Flutter, backend and web coursework."
+  },
+  "includes": [
+    "Error Tracking",
+    "Performance",
+    "Session Replay",
+    "Team features"
+  ],
+  "benefits": {
+    "ru": [
+      "По каталогу GitHub: 50 000 ошибок, 100 000 транзакций, 1 ГБ вложений и 500 записей сессий; On-demand отключён",
+      "Срок 1 год. GitHub допускает продление, но актуальная справка Sentry указывает переход на бесплатный Developer без продления; продление не обещаем."
+    ],
+    "kz": [
+      "GitHub каталогы бойынша: 50 000 қате, 100 000 транзакция, 1 ГБ тіркеме және 500 сессия жазбасы; On-demand өшірулі",
+      "Мерзімі 1 жыл. GitHub ұзартуды көрсетеді, бірақ Sentry анықтамасы тегін Developer жоспарына өтуді көрсетеді; ұзартуға кепілдік жоқ."
+    ],
+    "en": [
+      "GitHub catalogue: 50,000 errors, 100,000 transactions, 1 GB attachments and 500 replays; on-demand disabled",
+      "One year. GitHub lists renewal, but current Sentry help says downgrade to free Developer without renewal; renewal is not promised."
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с подтверждённым статусом студента",
+      "Найдите Sentry в GitHub Pack или откройте официальную справку о Sponsored account и ссылку подачи заявки",
+      "Создайте аккаунт Sentry, укажите образовательную принадлежность и подтвердите GitHub Education по запросу",
+      "После одобрения проверьте лимиты организации и дату окончания подписки",
+      "Создайте учебный проект, выберите SDK и настройте фильтрацию персональных данных"
+    ],
+    "kz": [
+      "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "GitHub Pack ішінен Sentry табыңыз немесе Sponsored account анықтамасындағы өтінім сілтемесін ашыңыз",
+      "Sentry аккаунтын ашып, оқу орнын көрсетіңіз және сұралса GitHub Education растаңыз",
+      "Мақұлдаудан кейін ұйым лимиттері мен жазылым мерзімін тексеріңіз",
+      "Оқу жобасын жасап, SDK таңдап, дербес деректер сүзгісін баптаңыз"
+    ],
+    "en": [
+      "Sign in to GitHub with verified student status",
+      "Find Sentry in GitHub Pack or open the sponsored account help and application link",
+      "Create a Sentry account, identify your institution and prove GitHub Education when requested",
+      "After approval check organization quotas and expiry",
+      "Create a study project, select an SDK and configure personal-data filtering"
+    ]
+  },
+  "duration": {
+    "ru": "1 год",
+    "kz": "1 жыл",
+    "en": "1 year"
+  },
+  "renewal": {
+    "ru": "Источники противоречат друг другу; уточните в поддержке перед истечением срока",
+    "kz": "Дереккөздер қайшы; мерзім бітерде қолдаудан нақтылаңыз",
+    "en": "Sources conflict; confirm with support before expiry"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "no",
+  "restrictions": {
+    "ru": [
+      "Лимиты и состав плана проверяйте после одобрения; не отправляйте персональные данные в логи"
+    ],
+    "kz": [
+      "Мақұлдаудан кейін жоспар құрамын тексеріңіз; дербес деректерді логтарға жібермеңіз"
+    ],
+    "en": [
+      "Confirm granted quotas; do not send personal data in logs"
+    ]
+  },
+  "provider": "Sentry",
+  "order": 190,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/sentry.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Активный GitHub Student Developer Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

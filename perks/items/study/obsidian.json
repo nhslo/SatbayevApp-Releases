@@ -1,0 +1,152 @@
+{
+  "id": "obsidian",
+  "name": "Obsidian",
+  "category": "study",
+  "kind": {
+    "ru": "Учебные инструменты",
+    "kz": "Оқу құралдары",
+    "en": "Study tools"
+  },
+  "color": "#7C3AED",
+  "url": "https://obsidian.md/help/discounts",
+  "sources": [
+    "https://obsidian.md/help/discounts",
+    "https://obsidian.md/pricing"
+  ],
+  "summary": {
+    "ru": "Скидка 40% на Sync и Publish",
+    "kz": "Sync және Publish қызметтеріне 40% жеңілдік",
+    "en": "40% off Sync and Publish"
+  },
+  "description": {
+    "ru": "Локальный редактор заметок бесплатен для всех. Студенческая скидка относится только к платным сервисам синхронизации и публикации.",
+    "kz": "Жергілікті жазба редакторы барлығына тегін. Студенттік жеңілдік тек ақылы синхрондау және жариялау қызметтеріне қатысты.",
+    "en": "Local notes app is free for everyone. Student discount applies only to paid sync and publishing services."
+  },
+  "price": "discount",
+  "priceNote": {
+    "ru": "40% скидка на платные дополнения",
+    "kz": "Ақылы қосымшаларға 40% жеңілдік",
+    "en": "40% off paid add-ons"
+  },
+  "includes": [
+    "Obsidian Sync",
+    "Obsidian Publish"
+  ],
+  "benefits": {
+    "ru": [
+      "40% на Sync и Publish; не суммируется с early bird pricing",
+      "Если нет учебной почты, можно отправить студенческий или выписку в поддержку с email аккаунта"
+    ],
+    "kz": [
+      "Sync және Publish-ке 40%; early bird бағасымен қосылмайды",
+      "Оқу поштасы болмаса, студенттік билет немесе үзіндіні аккаунт email-ымен қолдауға жіберуге болады"
+    ],
+    "en": [
+      "40% off Sync and Publish; cannot stack with early-bird pricing",
+      "If no academic email, send student ID or transcript to support with account email"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Создайте аккаунт Obsidian и откройте obsidian.md/account/billing",
+      "В разделе Billing → Discount выберите Apply и тип Education",
+      "Введите учебную почту и подтвердите ссылку из письма",
+      "При необходимости дождитесь ручной проверки; обычно до трёх рабочих дней",
+      "После одобрения проверьте скидку при покупке Sync или Publish и условия продления"
+    ],
+    "kz": [
+      "Obsidian аккаунтын жасап, obsidian.md/account/billing ашыңыз",
+      "Billing → Discount бөлімінде Apply және Education таңдаңыз",
+      "Оқу поштасын енгізіп, хаттағы сілтемені растаңыз",
+      "Қажет болса қолмен тексеруді күтіңіз; әдетте үш жұмыс күніне дейін",
+      "Мақұлдаудан кейін Sync немесе Publish сатып алуда жеңілдік пен ұзартуды тексеріңіз"
+    ],
+    "en": [
+      "Create an Obsidian account and open obsidian.md/account/billing",
+      "In Billing → Discount choose Apply and Education",
+      "Enter your academic email and verify the emailed link",
+      "If needed wait for manual review, typically up to three business days",
+      "After approval check the discount at Sync or Publish checkout and renewal terms"
+    ]
+  },
+  "duration": {
+    "ru": "До даты окончания скидки в Billing → Discount",
+    "kz": "Billing → Discount бөліміндегі жеңілдік мерзіміне дейін",
+    "en": "Until the discount expiry shown in Billing → Discount"
+  },
+  "renewal": {
+    "ru": "Повторная заявка при сохранении статуса; напоминание за неделю до истечения",
+    "kz": "Мәртебе сақталса қайта өтінім; мерзімге бір апта қалғанда ескерту",
+    "en": "Reapply while eligible; reminder one week before expiry"
+  },
+  "paymentRequired": "yes",
+  "autoRenewal": "yes",
+  "restrictions": {
+    "ru": [
+      "Не бесплатная подписка Sync/Publish; цена зависит от выбранного плана"
+    ],
+    "kz": [
+      "Sync/Publish тегін емес; баға таңдалған жоспарға байланысты"
+    ],
+    "en": [
+      "Not free Sync/Publish; price depends on selected plan"
+    ]
+  },
+  "provider": "Obsidian",
+  "order": 260,
+  "regions": [
+    "online"
+  ],
+  "logo": "logos/obsidian.svg",
+  "requirements": {
+    "ru": [
+      "Действующее обучение в подходящем учебном заведении",
+      "Учебная почта либо документы через поддержку",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Талаптарға сай оқу орнында білім алу",
+      "Оқу поштасы немесе қолдау арқылы құжаттар",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Current enrolment at an eligible institution",
+      "Academic email or evidence via support",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Действующее обучение в подходящем учебном заведении",
+      "Учебная почта либо документы через поддержку",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Талаптарға сай оқу орнында білім алу",
+      "Оқу поштасы немесе қолдау арқылы құжаттар",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Current enrolment at an eligible institution",
+      "Academic email or evidence via support",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Проверка обучения по инструкции сервиса"
+    ],
+    "kz": [
+      "Сервис нұсқаулығымен оқуды растау"
+    ],
+    "en": [
+      "Verify student status using provider instructions"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

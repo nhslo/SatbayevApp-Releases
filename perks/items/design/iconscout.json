@@ -1,0 +1,137 @@
+{
+  "id": "iconscout",
+  "name": "IconScout",
+  "category": "design",
+  "kind": {
+    "ru": "Дизайн",
+    "kz": "Дизайн",
+    "en": "Design"
+  },
+  "color": "#0092E4",
+  "url": "https://iconscout.com/github-students",
+  "sources": [
+    "https://iconscout.com/github-students",
+    "https://help.iconscout.com/how-can-i-get-a-student-plan"
+  ],
+  "summary": {
+    "ru": "60 премиальных иконок ежемесячно на год",
+    "kz": "Бір жыл бойы айына 60 премиум белгіше",
+    "en": "60 premium icons per month for one year"
+  },
+  "description": {
+    "ru": "Коллекция иконок для учебных презентаций и интерфейсов; действует только на выбранных авторов.",
+    "kz": "Оқу презентациялары мен интерфейстерге белгішелер жинағы; тек таңдалған авторлар.",
+    "en": "Icon collection for coursework and interfaces; selected contributors only."
+  },
+  "includes": [
+    "Premium icons"
+  ],
+  "benefits": {
+    "ru": [
+      "60 премиальных иконок в месяц, 12 месяцев; предложение не распространяется на весь каталог 3D, Lottie и иллюстраций"
+    ],
+    "kz": [
+      "12 ай бойы айына 60 премиум белгіше; бүкіл 3D, Lottie және иллюстрация каталогына таралмайды"
+    ],
+    "en": [
+      "60 premium icons monthly for 12 months; not the entire 3D, Lottie or illustration catalogue"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с подтверждённым статусом студента",
+      "Откройте IconScout GitHub Students и начните активацию через GitHub",
+      "Разрешите проверку статуса и завершите оформление предложения",
+      "Проверьте Student Plan в аккаунте и выбирайте ресурсы включённых авторов",
+      "Перед скачиванием проверьте доступный остаток и лицензию"
+    ],
+    "kz": [
+      "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "IconScout GitHub Students ашып, GitHub арқылы белсендіруді бастаңыз",
+      "Мәртебені тексеруге рұқсат беріп, ұсынысты рәсімдеуді аяқтаңыз",
+      "Аккаунтта Student Plan тексеріп, қамтылған авторлардың ресурстарын таңдаңыз",
+      "Жүктемей тұрып қалдық пен лицензияны тексеріңіз"
+    ],
+    "en": [
+      "Sign in to GitHub with verified student status",
+      "Open IconScout GitHub Students and start GitHub redemption",
+      "Authorize status verification and complete the redemption",
+      "Check Student Plan and select assets from included contributors",
+      "Check remaining quota and licence before downloading"
+    ]
+  },
+  "duration": {
+    "ru": "1 год",
+    "kz": "1 жыл",
+    "en": "1 year"
+  },
+  "renewal": {
+    "ru": "Повторная бесплатная активация не гарантирована",
+    "kz": "Қайта тегін белсендіруге кепілдік жоқ",
+    "en": "Repeat free redemption is not guaranteed"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "restrictions": {
+    "ru": [
+      "Только выбранные премиальные иконки; не универсальная подписка на все ресурсы"
+    ],
+    "kz": [
+      "Тек таңдалған премиум белгішелер; барлық ресурстарға жазылым емес"
+    ],
+    "en": [
+      "Selected premium icons only; not an all-assets subscription"
+    ]
+  },
+  "provider": "IconScout",
+  "order": 230,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/iconscout.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Активный GitHub Student Developer Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

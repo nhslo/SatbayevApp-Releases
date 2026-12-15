@@ -1,0 +1,144 @@
+{
+  "id": "visme",
+  "name": "Visme",
+  "category": "design",
+  "kind": {
+    "ru": "Дизайн",
+    "kz": "Дизайн",
+    "en": "Design"
+  },
+  "color": "#4B66E7",
+  "url": "https://education.github.com/pack",
+  "sources": [
+    "https://education.github.com/pack",
+    "https://www.visme.co/pricing/",
+    "https://support.visme.co/visme-storage-limits/",
+    "https://support.visme.co/allowed-sizes-limits-and-formats/"
+  ],
+  "summary": {
+    "ru": "Презентации и инфографика: Starter на 3 месяца",
+    "kz": "Презентациялар мен инфографика: Starter 3 айға",
+    "en": "Presentations and infographics: Starter for 3 months"
+  },
+  "description": {
+    "ru": "Веб-редактор визуальных материалов для докладов и учебных проектов. Льгота заявлена GitHub; отдельная публичная страница активации не подтверждена.",
+    "kz": "Баяндамалар мен оқу жобаларына веб-редактор. Жеңілдік GitHub-та жарияланған; бөлек ашық белсендіру беті расталмаған.",
+    "en": "Web editor for presentations and study projects. Offer listed by GitHub; separate public redemption page not verified."
+  },
+  "includes": [
+    "Starter",
+    "Templates",
+    "Infographics"
+  ],
+  "benefits": {
+    "ru": [
+      "Три месяца Starter по официальному GitHub Pack; справка Visme указывает 1 ГБ хранения для Starter",
+      "Экспорт Starter в JPG, PNG, PDF; не обещается полный Pro или доступ ко всем AI-функциям"
+    ],
+    "kz": [
+      "Ресми GitHub Pack бойынша Starter үш ай; Visme анықтамасында Starter үшін 1 ГБ қойма",
+      "Starter JPG, PNG, PDF экспорты; толық Pro немесе барлық AI мүмкіндіктеріне кепілдік жоқ"
+    ],
+    "en": [
+      "Three months of Starter per official GitHub Pack; Visme help lists 1 GB storage for Starter",
+      "Starter exports JPG, PNG, PDF; full Pro and all AI features are not promised"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с подтверждённым статусом студента",
+      "Откройте GitHub Student Developer Pack и найдите карточку Visme",
+      "Перейдите по ссылке получения предложения в карточке; следуйте инструкции партнёра",
+      "Убедитесь, что выбран Starter и стоимость льготного периода равна нулю, прежде чем вводить платёжные данные",
+      "Если ссылка не работает, обратитесь в поддержку Visme; перед окончанием проверьте продление и экспортируйте нужные работы"
+    ],
+    "kz": [
+      "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "GitHub Student Developer Pack ашып, Visme карточкасын табыңыз",
+      "Карточкадағы ұсыныс сілтемесін ашып, серіктес нұсқаулығын орындаңыз",
+      "Төлем деректерін енгізбей тұрып Starter таңдалғанын және жеңілдік кезеңі тегін екенін тексеріңіз",
+      "Сілтеме істемесе Visme қолдауына жазыңыз; мерзім бітерде ұзартуды тексеріп, жұмыстарды экспорттаңыз"
+    ],
+    "en": [
+      "Sign in to GitHub with verified student status",
+      "Open GitHub Student Developer Pack and find Visme",
+      "Follow the offer redemption link in the card and partner instructions",
+      "Verify Starter and zero promotional cost before entering payment details",
+      "If redemption fails contact Visme support; check renewal and export needed work before expiry"
+    ]
+  },
+  "duration": {
+    "ru": "3 месяца",
+    "kz": "3 ай",
+    "en": "3 months"
+  },
+  "renewal": {
+    "ru": "Повторная бесплатная активация не гарантирована",
+    "kz": "Қайта тегін белсендіруге кепілдік жоқ",
+    "en": "Repeat free redemption is not guaranteed"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "restrictions": {
+    "ru": [
+      "Это временный Starter; способ оформления и требования к карте видны только при активации"
+    ],
+    "kz": [
+      "Бұл уақытша Starter; рәсімдеу мен карта талаптары белсендіруде ғана көрінеді"
+    ],
+    "en": [
+      "Temporary Starter; checkout and card requirements only visible during redemption"
+    ]
+  },
+  "provider": "Visme",
+  "order": 240,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/visme.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Активный GitHub Student Developer Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}
