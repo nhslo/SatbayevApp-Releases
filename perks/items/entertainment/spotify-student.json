@@ -1,0 +1,156 @@
+{
+  "id": "spotify-student",
+  "name": "Spotify Premium Student",
+  "provider": "Spotify",
+  "color": "#1DB954",
+  "kind": {
+    "ru": "Студенческая подписка",
+    "kz": "Студенттік жазылым",
+    "en": "Student subscription"
+  },
+  "category": "entertainment",
+  "url": "https://www.spotify.com/kz-ru/student/",
+  "sources": [
+    "https://www.spotify.com/kz-ru/student/",
+    "https://support.spotify.com/kz-ru/article/premium-student/",
+    "https://support.spotify.com/kz-ru/article/renew-student-discount/"
+  ],
+  "summary": {
+    "ru": "Premium для студентов за $2,49 в месяц",
+    "kz": "Студенттерге Premium айына $2,49",
+    "en": "Student Premium for $2.49/month"
+  },
+  "description": {
+    "ru": "Музыка без рекламы и офлайн-прослушивание по студенческому тарифу Казахстана. Требуется подтверждение SheerID.",
+    "kz": "Қазақстандағы студенттік тарифпен жарнамасыз музыка және офлайн тыңдау. SheerID растауы қажет.",
+    "en": "Ad-free music and offline listening under Kazakhstan's student plan. SheerID verification required."
+  },
+  "price": "discount",
+  "priceNote": {
+    "ru": "$2,49/мес вместо $4,99; цена в USD",
+    "kz": "$4,99 орнына $2,49/ай; баға USD",
+    "en": "$2.49/month vs $4.99; priced in USD"
+  },
+  "includes": [
+    "Ad-free music",
+    "Offline listening"
+  ],
+  "benefits": {
+    "ru": [
+      "$2,49 вместо $4,99 в месяц по казахстанской странице; первый месяц бесплатно только для подходящих новых пользователей Premium",
+      "Проверка каждые 12 месяцев, максимум четыре года; без повторной проверки переход на обычную цену",
+      "Оплата через оператора или другого посредника не поддерживается; используйте доступный местный способ оплаты"
+    ],
+    "kz": [
+      "Қазақстан беті бойынша айына $4,99 орнына $2,49; бірінші ай тек талапқа сай жаңа Premium пайдаланушыларына тегін",
+      "Әр 12 ай сайын тексеру, ең көбі төрт жыл; қайта тексерусіз қалыпты бағаға өтеді",
+      "Оператор немесе басқа делдал арқылы төлем қолдау таппайды; қолжетімді жергілікті төлем әдісін қолданыңыз"
+    ],
+    "en": [
+      "$2.49 instead of $4.99 monthly on Kazakhstan page; free first month only for eligible new Premium users",
+      "Verify every 12 months, up to four years; without reverification switches to standard price",
+      "Carrier or third-party billing unsupported; use an available local payment method"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в Spotify на казахстанской странице Student",
+      "Заполните форму SheerID и найдите Satbayev University; если вуз отсутствует, льгота недоступна",
+      "Подтвердите обучение через портал вуза или документ; дождитесь результата по email",
+      "Примените скидку к аккаунту и выберите местный способ оплаты, проверьте сумму",
+      "Ежегодно подтверждайте статус либо отмените подписку до перехода на полную цену"
+    ],
+    "kz": [
+      "Қазақстандық Spotify Student бетінде аккаунтқа кіріңіз",
+      "SheerID нысанын толтырып, Satbayev University табыңыз; ЖОО болмаса жеңілдік қолжетімсіз",
+      "Оқуды ЖОО порталы немесе құжат арқылы растап, email нәтижесін күтіңіз",
+      "Жеңілдікті аккаунтқа қолданып, жергілікті төлем әдісін таңдаңыз, соманы тексеріңіз",
+      "Мәртебені жыл сайын растаңыз немесе толық бағаға өтпей жазылымды тоқтатыңыз"
+    ],
+    "en": [
+      "Sign in on Kazakhstan's Spotify Student page",
+      "Complete SheerID and find Satbayev University; if missing, the discount is unavailable",
+      "Verify enrolment via school portal or document; await email result",
+      "Apply discount to the account and choose a local payment method; verify amount",
+      "Reverify annually or cancel before conversion to full price"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Возраст старше 18 лет по казахстанской странице; аккредитованный вуз в SheerID",
+      "Активация конкретного аккаунта Satbayev не проверена",
+      "Поддерживаемый способ оплаты"
+    ],
+    "kz": [
+      "Қазақстан беті бойынша 18 жастан асқан; SheerID тізіміндегі аккредиттелген ЖОО",
+      "Нақты Satbayev аккаунтын белсендіру тексерілмеген",
+      "Қолдау көрсетілетін төлем әдісі"
+    ],
+    "en": [
+      "Over 18 per Kazakhstan page; accredited institution in SheerID",
+      "Individual Satbayev account redemption has not been tested",
+      "Supported payment method"
+    ]
+  },
+  "duration": {
+    "ru": "12 месяцев на одну проверку, до 4 лет",
+    "kz": "Бір тексеруге 12 ай, 4 жылға дейін",
+    "en": "12 months per verification, up to 4 years"
+  },
+  "renewal": {
+    "ru": "Ежегодно подтверждайте статус студента",
+    "kz": "Студент мәртебесін жыл сайын растаңыз",
+    "en": "Reverify student status annually"
+  },
+  "paymentRequired": "yes",
+  "autoRenewal": "yes",
+  "order": 460,
+  "regions": [
+    "online"
+  ],
+  "logo": "logos/spotify.svg",
+  "eligibility": {
+    "ru": [
+      "Возраст старше 18 лет по казахстанской странице; аккредитованный вуз в SheerID",
+      "Активация конкретного аккаунта Satbayev не проверена",
+      "Поддерживаемый способ оплаты"
+    ],
+    "kz": [
+      "Қазақстан беті бойынша 18 жастан асқан; SheerID тізіміндегі аккредиттелген ЖОО",
+      "Нақты Satbayev аккаунтын белсендіру тексерілмеген",
+      "Қолдау көрсетілетін төлем әдісі"
+    ],
+    "en": [
+      "Over 18 per Kazakhstan page; accredited institution in SheerID",
+      "Individual Satbayev account redemption has not been tested",
+      "Supported payment method"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "SheerID — проверка статуса студента"
+    ],
+    "kz": [
+      "SheerID — студент мәртебесін тексеру"
+    ],
+    "en": [
+      "SheerID student verification"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Не семейный тариф; проверка конкретного вуза и итоговой цены обязательна"
+    ],
+    "kz": [
+      "Отбасылық тариф емес; нақты ЖОО мен соңғы бағаны тексеру міндетті"
+    ],
+    "en": [
+      "Not a family plan; verify institution and checkout price"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "conditional"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "youtube-student",
+  "name": "YouTube Premium Student",
+  "provider": "YouTube",
+  "color": "#FF0000",
+  "kind": {
+    "ru": "Студенческая подписка",
+    "kz": "Студенттік жазылым",
+    "en": "Student subscription"
+  },
+  "category": "entertainment",
+  "url": "https://www.youtube.com/premium/student/inapp",
+  "sources": [
+    "https://support.google.com/youtube/answer/9158808?hl=ru",
+    "https://support.google.com/youtube/answer/9169274",
+    "https://www.youtube.com/premium/student/inapp"
+  ],
+  "summary": {
+    "ru": "Студенческий Premium официально доступен в Казахстане",
+    "kz": "Студенттік Premium Қазақстанда ресми қолжетімді",
+    "en": "Student Premium officially available in Kazakhstan"
+  },
+  "description": {
+    "ru": "Льготный тариф YouTube Premium или отдельный YouTube Music Premium для учащихся подходящих вузов. Цена Казахстана отображается при оформлении.",
+    "kz": "Талапқа сай ЖОО студенттеріне YouTube Premium немесе бөлек YouTube Music Premium жеңілдігі. Қазақстан бағасы рәсімдеу кезінде көрсетіледі.",
+    "en": "Discounted YouTube Premium or separate YouTube Music Premium for eligible higher-education students. Kazakhstan price appears at checkout."
+  },
+  "price": "discount",
+  "priceNote": {
+    "ru": "Локальную цену проверьте перед покупкой",
+    "kz": "Сатып аларда жергілікті бағаны тексеріңіз",
+    "en": "Check local price before purchase"
+  },
+  "includes": [
+    "YouTube Premium",
+    "YouTube Music Premium"
+  ],
+  "benefits": {
+    "ru": [
+      "Казахстан прямо указан в перечне стран; скидка до четырёх лет при ежегодной проверке",
+      "YouTube Premium включает Music Premium; отдельная Music-подписка не включает видеопреимущества Premium",
+      "При действующей платной подписке сначала отмените её; после окончания скидки проверяйте обычную цену и статус подписки"
+    ],
+    "kz": [
+      "Қазақстан елдер тізімінде нақты көрсетілген; жыл сайын тексерумен төрт жылға дейін жеңілдік",
+      "YouTube Premium құрамында Music Premium бар; бөлек Music жазылымында Premium бейне артықшылықтары жоқ",
+      "Белсенді ақылы жазылым болса алдымен тоқтатыңыз; жеңілдік біткенде қалыпты баға мен жазылымды тексеріңіз"
+    ],
+    "en": [
+      "Kazakhstan explicitly listed; up to four years with annual verification",
+      "YouTube Premium includes Music Premium; standalone Music does not include video Premium benefits",
+      "Cancel an existing paid membership first; check standard price and subscription status when discount ends"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте студенческую страницу Premium в браузере и войдите в аккаунт Google",
+      "Нажмите «Оформить», найдите Satbayev University в SheerID",
+      "Пройдите проверку; при запросе загрузите документ об обучении",
+      "Вернитесь в YouTube, проверьте студенческую цену в Казахстане, выберите способ оплаты и подтвердите покупку",
+      "Следите за статусом на youtube.com/purchases; ежегодно подтверждайте обучение или отмените подписку"
+    ],
+    "kz": [
+      "Браузерде Premium студенттік бетін ашып, Google аккаунтына кіріңіз",
+      "«Рәсімдеу» басып, SheerID ішінен Satbayev University табыңыз",
+      "Тексеруден өтіңіз; сұралса оқу құжатын жүктеңіз",
+      "YouTube-қа оралып, Қазақстандағы студенттік бағаны тексеріңіз, төлем әдісін таңдап сатып алуды растаңыз",
+      "youtube.com/purchases арқылы мәртебені бақылаңыз; жыл сайын оқуды растаңыз немесе жазылымды тоқтатыңыз"
+    ],
+    "en": [
+      "Open student Premium in a browser and sign in to Google",
+      "Select Get student membership and find Satbayev University in SheerID",
+      "Complete verification; upload enrolment evidence if requested",
+      "Return to YouTube, check Kazakhstan student price, select payment method and confirm purchase",
+      "Monitor status at youtube.com/purchases; reverify annually or cancel"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Учёба в вузе из списка SheerID в поддерживаемой стране",
+      "Активация конкретного аккаунта Satbayev не проверена",
+      "Поддерживаемый способ оплаты"
+    ],
+    "kz": [
+      "Қолдау көрсетілетін елдегі SheerID тізіміндегі ЖОО-да оқу",
+      "Нақты Satbayev аккаунтын белсендіру тексерілмеген",
+      "Қолдау көрсетілетін төлем әдісі"
+    ],
+    "en": [
+      "Study at an institution listed by SheerID in a supported country",
+      "Individual Satbayev account redemption has not been tested",
+      "Supported payment method"
+    ]
+  },
+  "duration": {
+    "ru": "12 месяцев на одну проверку, до 4 лет",
+    "kz": "Бір тексеруге 12 ай, 4 жылға дейін",
+    "en": "12 months per verification, up to 4 years"
+  },
+  "renewal": {
+    "ru": "Ежегодно подтверждайте статус студента",
+    "kz": "Студент мәртебесін жыл сайын растаңыз",
+    "en": "Reverify student status annually"
+  },
+  "paymentRequired": "yes",
+  "autoRenewal": "yes",
+  "order": 470,
+  "regions": [
+    "online"
+  ],
+  "logo": "logos/youtube.svg",
+  "eligibility": {
+    "ru": [
+      "Учёба в вузе из списка SheerID в поддерживаемой стране",
+      "Активация конкретного аккаунта Satbayev не проверена",
+      "Поддерживаемый способ оплаты"
+    ],
+    "kz": [
+      "Қолдау көрсетілетін елдегі SheerID тізіміндегі ЖОО-да оқу",
+      "Нақты Satbayev аккаунтын белсендіру тексерілмеген",
+      "Қолдау көрсетілетін төлем әдісі"
+    ],
+    "en": [
+      "Study at an institution listed by SheerID in a supported country",
+      "Individual Satbayev account redemption has not been tested",
+      "Supported payment method"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "SheerID — проверка статуса студента"
+    ],
+    "kz": [
+      "SheerID — студент мәртебесін тексеру"
+    ],
+    "en": [
+      "SheerID student verification"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Цена и наличие Satbayev в форме SheerID не проверены; подписка индивидуальная"
+    ],
+    "kz": [
+      "Баға және SheerID нысанында Satbayev болуы тексерілмеген; жеке жазылым"
+    ],
+    "en": [
+      "Price and Satbayev listing in SheerID not verified; individual membership"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "conditional"
+  }
+}

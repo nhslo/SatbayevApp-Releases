@@ -1,0 +1,152 @@
+{
+  "id": "wiley",
+  "name": "Wiley Online Library",
+  "provider": "Wiley",
+  "color": "#1A477A",
+  "kind": {
+    "ru": "Научная база данных",
+    "kz": "Ғылыми дерекқор",
+    "en": "Research database"
+  },
+  "summary": {
+    "ru": "Доступ к подписным журналам Wiley",
+    "kz": "Wiley жазылым журналдарына қолжетімділік",
+    "en": "Access to subscribed Wiley journals"
+  },
+  "description": {
+    "ru": "Научные журналы и учебные материалы по инженерии, естественным и социальным наукам. Доступ определяется подпиской Satbayev.",
+    "kz": "Инженерия, жаратылыстану және әлеуметтік ғылымдар бойынша ғылыми журналдар мен оқу материалдары. Қолжетімділік Satbayev жазылымына байланысты.",
+    "en": "Journals and academic materials in engineering, natural and social sciences. Coverage depends on Satbayev's subscription."
+  },
+  "includes": [
+    "Wiley Online Library",
+    "Subscribed journals"
+  ],
+  "benefits": {
+    "ru": [
+      "Библиотека публикует перечень доступных журналов и отдельную инструкцию удалённого доступа",
+      "Доступ только к материалам, включённым в университетскую подписку; точный состав проверяйте на платформе"
+    ],
+    "kz": [
+      "Кітапхана қолжетімді журналдар тізімін және қашықтан кіру нұсқаулығын жариялайды",
+      "Тек университет жазылымына кіретін материалдар; нақты құрамын платформада тексеріңіз"
+    ],
+    "en": [
+      "Library publishes its journal list and a separate remote-access guide",
+      "Access only to content covered by the university subscription; check exact coverage on the platform"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте официальный раздел «Ресурсы» научной библиотеки",
+      "Найдите Wiley и откройте список журналов, доступных SU",
+      "Для работы в кампусе перейдите по ссылке лицензионного доступа",
+      "Для работы из дома используйте официальную инструкцию удалённого доступа Wiley на странице библиотеки",
+      "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+    ],
+    "kz": [
+      "Ғылыми кітапхананың ресми «Ресурстар» бөлімін ашыңыз",
+      "Wiley тауып, SU үшін қолжетімді журналдар тізімін ашыңыз",
+      "Кампуста жұмыс істеу үшін лицензиялық қолжетімділік сілтемесін ашыңыз",
+      "Үйден жұмыс істеу үшін кітапхана бетіндегі Wiley қашықтан кіру нұсқаулығын пайдаланыңыз",
+      "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+    ],
+    "en": [
+      "Open the Scientific Library's official Resources page",
+      "Find Wiley and open the SU journal list",
+      "On campus follow the licensed-access link",
+      "For home access follow the official Wiley remote-access guide on the library page",
+      "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+    ]
+  },
+  "regions": [
+    "online",
+    "almaty"
+  ],
+  "order": 390,
+  "category": "study",
+  "price": "free",
+  "logo": "logos/wiley.svg",
+  "url": "https://library.satbayev.university/ru/resources",
+  "sources": [
+    "https://library.satbayev.university/ru/resources",
+    "https://library.satbayev.university/ru/instructions",
+    "https://onlinelibrary.wiley.com/"
+  ],
+  "requirements": {
+    "ru": [
+      "Студент или преподаватель Satbayev University",
+      "Для доступа по IP используйте компьютер в сети университета",
+      "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы",
+      "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+      "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+    ],
+    "en": [
+      "Satbayev University student or faculty",
+      "For IP-based access use a computer on the university network",
+      "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студент или преподаватель Satbayev University",
+      "Для доступа по IP используйте компьютер в сети университета",
+      "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы",
+      "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+      "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+    ],
+    "en": [
+      "Satbayev University student or faculty",
+      "For IP-based access use a computer on the university network",
+      "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Студент или преподаватель Satbayev University"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы"
+    ],
+    "en": [
+      "Satbayev University student or faculty"
+    ]
+  },
+  "duration": {
+    "ru": "Пока действует университетская подписка",
+    "kz": "Университет жазылымы жарамды болғанша",
+    "en": "While the institutional subscription is active"
+  },
+  "renewal": {
+    "ru": "Продление зависит от университета",
+    "kz": "Ұзарту университетке байланысты",
+    "en": "Renewal depends on the university"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "restrictions": {
+    "ru": [
+      "Доступ только к материалам, включённым в университетскую подписку; точный состав проверяйте на платформе",
+      "Удалённый доступ указан библиотекой, но лично не проверен"
+    ],
+    "kz": [
+      "Тек университет жазылымына кіретін материалдар; нақты құрамын платформада тексеріңіз",
+      "Қашықтан кіруді кітапхана көрсетеді, бірақ жеке тексерілмеген"
+    ],
+    "en": [
+      "Access only to content covered by the university subscription; check exact coverage on the platform",
+      "Remote access is listed by the library but has not been personally tested"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "confirmed"
+  }
+}
