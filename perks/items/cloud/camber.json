@@ -1,0 +1,141 @@
+{
+  "id": "camber",
+  "name": "Camber",
+  "provider": "Camber",
+  "category": "cloud",
+  "kind": {
+    "ru": "Облачный сервис",
+    "kz": "Бұлттық сервис",
+    "en": "Cloud service"
+  },
+  "color": "#334155",
+  "url": "https://www.cambercloud.com/github-student-pack",
+  "sources": [
+    "https://www.cambercloud.com/github-student-pack",
+    "https://education.github.com/pack?tag=Cloud"
+  ],
+  "summary": {
+    "ru": "Облачные вычисления и AI для исследований",
+    "kz": "Зерттеулерге бұлттық есептеу және AI",
+    "en": "Cloud compute and AI for research"
+  },
+  "description": {
+    "ru": "Студенческий план для анализа данных, научного кода и запуска вычислений в облаке.",
+    "kz": "Деректер талдауы, ғылыми код және бұлтта есептеулер жүргізуге студенттік жоспар.",
+    "en": "Student plan for data analysis, scientific code and cloud compute."
+  },
+  "includes": [
+    "Camber Student",
+    "Nova"
+  ],
+  "benefits": {
+    "ru": [
+      "40 часов вычислений, 50 ГБ хранения и 50 сообщений агента ежемесячно по текущему GitHub Pack",
+      "Тип вычислений и дополнительные GPU-квоты проверяйте в аккаунте"
+    ],
+    "kz": [
+      "Қазіргі GitHub Pack бойынша айына 40 есептеу сағаты, 50 ГБ сақтау және агенттің 50 хабарламасы",
+      "Есептеу түрін және қосымша GPU квоталарын аккаунттан тексеріңіз"
+    ],
+    "en": [
+      "40 compute hours, 50 GB storage and 50 agent messages monthly per current GitHub Pack",
+      "Check compute types and any extra GPU quotas in your account"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с одобренным студенческим статусом",
+      "На странице Camber GitHub Student Pack нажмите Sign-up with GitHub",
+      "Разрешите проверку студенческого статуса и подтвердите получение льготы",
+      "Проверьте название плана, срок и условия оплаты в аккаунте до использования",
+      "Создайте учебный проект, загрузите данные без персональных сведений и проверьте квоты перед запуском"
+    ],
+    "kz": [
+      "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "Camber GitHub Student Pack бетінде Sign-up with GitHub басыңыз",
+      "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
+      "Пайдаланар алдында аккаунттағы жоспар атауын, мерзімін және төлем шарттарын тексеріңіз",
+      "Оқу жобасын жасап, дербес мәліметсіз деректерді жүктеп, іске қосар алдында квотаны тексеріңіз"
+    ],
+    "en": [
+      "Sign in to GitHub with approved student status",
+      "On Camber GitHub Student Pack choose Sign-up with GitHub",
+      "Authorize student-status verification and confirm the offer",
+      "Check the plan name, expiry and billing terms in your account before use",
+      "Create a study project, upload non-personal data and review quotas before running"
+    ]
+  },
+  "duration": {
+    "ru": "Пока сохраняется студенческий статус",
+    "kz": "Студент мәртебесі сақталғанша",
+    "en": "While student eligibility remains valid"
+  },
+  "renewal": {
+    "ru": "Продлите студенческий статус GitHub; проверьте льготу у партнёра",
+    "kz": "GitHub студент мәртебесін ұзартып, серіктестегі жеңілдікті тексеріңіз",
+    "en": "Renew GitHub student status and check the partner entitlement"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "restrictions": {
+    "ru": [
+      "Действуют условия сервиса; платные дополнения не включены автоматически"
+    ],
+    "kz": [
+      "Сервис шарттары қолданылады; ақылы қосымшалар автоматты түрде кірмейді"
+    ],
+    "en": [
+      "Service terms apply; paid extras are not automatically included"
+    ]
+  },
+  "order": 160,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/camber.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Авторизация через GitHub и проверка студенческого статуса"
+    ],
+    "kz": [
+      "GitHub арқылы кіру және студент мәртебесін тексеру"
+    ],
+    "en": [
+      "GitHub authorization and student-status check"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}
