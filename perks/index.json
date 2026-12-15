@@ -223,6 +223,66 @@
       "category": "study",
       "order": 270,
       "path": "items/study/datacamp.json"
+    },
+    {
+      "id": "educative",
+      "category": "study",
+      "order": 280,
+      "path": "items/study/educative.json"
+    },
+    {
+      "id": "boot-dev",
+      "category": "study",
+      "order": 290,
+      "path": "items/study/boot-dev.json"
+    },
+    {
+      "id": "codedex",
+      "category": "study",
+      "order": 300,
+      "path": "items/study/codedex.json"
+    },
+    {
+      "id": "master-dev",
+      "category": "study",
+      "order": 310,
+      "path": "items/study/master-dev.json"
+    },
+    {
+      "id": "scrimba",
+      "category": "study",
+      "order": 320,
+      "path": "items/study/scrimba.json"
+    },
+    {
+      "id": "mongodb-certification",
+      "category": "study",
+      "order": 330,
+      "path": "items/study/mongodb-certification.json"
+    },
+    {
+      "id": "microsoft-certification",
+      "category": "study",
+      "order": 340,
+      "path": "items/study/microsoft-certification.json"
+    },
+    {
+      "id": "overleaf-student",
+      "category": "study",
+      "order": 350,
+      "path": "items/study/overleaf-student.json"
+    },
+    {
+      "id": "ieee-xplore",
+      "category": "study",
+      "order": 360,
+      "path": "items/study/ieee-xplore.json"
+    },
+    {
+      "id": "scopus",
+      "category": "study",
+      "order": 370,
+      "path": "items/study/scopus.json"
     }
   ]
 }
