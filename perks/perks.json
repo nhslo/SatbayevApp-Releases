@@ -41,6 +41,14 @@
         "kz": "Бұлт",
         "en": "Cloud"
       }
+    },
+    {
+      "id": "entertainment",
+      "title": {
+        "ru": "Развлечения",
+        "kz": "Ойын-сауық",
+        "en": "Entertainment"
+      }
     }
   ],
   "regions": [
@@ -3234,6 +3242,896 @@
           "Ask the library about remote access, Main Mining Building, room 181"
         ]
       }
+    },
+    {
+      "id": "web-of-science",
+      "name": "Web of Science",
+      "provider": "Clarivate",
+      "color": "#5E3A99",
+      "kind": {
+        "ru": "Научная база данных",
+        "kz": "Ғылыми дерекқор",
+        "en": "Research database"
+      },
+      "summary": {
+        "ru": "Поиск научных публикаций и анализ цитирования",
+        "kz": "Ғылыми жарияланымдар іздеу және дәйексөз талдауы",
+        "en": "Research literature and citation analysis"
+      },
+      "description": {
+        "ru": "Доступ Satbayev к Web of Science Core Collection для поиска литературы и анализа научных публикаций; это не полнотекстовая библиотека.",
+        "kz": "Satbayev арқылы әдебиет іздеу мен ғылыми жарияланымдарды талдауға Web of Science Core Collection қолжетімділігі; толық мәтіндік кітапхана емес.",
+        "en": "Satbayev access to Web of Science Core Collection for literature discovery and research analysis; not a full-text library."
+      },
+      "includes": [
+        "Web of Science Core Collection",
+        "Citation search"
+      ],
+      "benefits": {
+        "ru": [
+          "Лицензионный доступ указан библиотекой Satbayev; полезен для обзора литературы к диплому",
+          "Записи и ссылки на публикации не гарантируют доступ к полному тексту; отдельные продукты Clarivate не обещаны"
+        ],
+        "kz": [
+          "Лицензиялық қолжетімділікті Satbayev кітапханасы көрсетеді; диплом әдебиетіне пайдалы",
+          "Жарияланым жазбалары мен сілтемелері толық мәтінге кепілдік бермейді; бөлек Clarivate өнімдеріне кепілдік жоқ"
+        ],
+        "en": [
+          "Licensed access listed by Satbayev library; useful for thesis literature review",
+          "Records and links do not guarantee full text; separate Clarivate products are not promised"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте официальный раздел «Ресурсы» научной библиотеки",
+          "Для доступа по IP используйте компьютер в сети университета",
+          "Выберите Web of Science → «Лицензионный доступ»",
+          "Выполните поиск по теме, автору или DOI; используйте фильтры и экспорт ссылок",
+          "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+        ],
+        "kz": [
+          "Ғылыми кітапхананың ресми «Ресурстар» бөлімін ашыңыз",
+          "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+          "Web of Science → «Лицензиялық қолжетімділік» таңдаңыз",
+          "Тақырып, автор немесе DOI бойынша іздеңіз; сүзгілер мен сілтеме экспортын қолданыңыз",
+          "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+        ],
+        "en": [
+          "Open the Scientific Library's official Resources page",
+          "For IP-based access use a computer on the university network",
+          "Choose Web of Science → licensed access",
+          "Search by topic, author or DOI; use filters and citation export",
+          "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+        ]
+      },
+      "order": 380,
+      "category": "study",
+      "regions": [
+        "almaty"
+      ],
+      "price": "free",
+      "logo": "logos/clarivate.svg",
+      "url": "https://library.satbayev.university/ru/resources",
+      "requirements": {
+        "ru": [
+          "Студент или преподаватель Satbayev University",
+          "Для доступа по IP используйте компьютер в сети университета",
+          "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+        ],
+        "kz": [
+          "Satbayev University студенті немесе оқытушысы",
+          "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+          "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+        ],
+        "en": [
+          "Satbayev University student or faculty",
+          "For IP-based access use a computer on the university network",
+          "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+        ]
+      }
+    },
+    {
+      "id": "wiley",
+      "name": "Wiley Online Library",
+      "provider": "Wiley",
+      "color": "#1A477A",
+      "kind": {
+        "ru": "Научная база данных",
+        "kz": "Ғылыми дерекқор",
+        "en": "Research database"
+      },
+      "summary": {
+        "ru": "Доступ к подписным журналам Wiley",
+        "kz": "Wiley жазылым журналдарына қолжетімділік",
+        "en": "Access to subscribed Wiley journals"
+      },
+      "description": {
+        "ru": "Научные журналы и учебные материалы по инженерии, естественным и социальным наукам. Доступ определяется подпиской Satbayev.",
+        "kz": "Инженерия, жаратылыстану және әлеуметтік ғылымдар бойынша ғылыми журналдар мен оқу материалдары. Қолжетімділік Satbayev жазылымына байланысты.",
+        "en": "Journals and academic materials in engineering, natural and social sciences. Coverage depends on Satbayev's subscription."
+      },
+      "includes": [
+        "Wiley Online Library",
+        "Subscribed journals"
+      ],
+      "benefits": {
+        "ru": [
+          "Библиотека публикует перечень доступных журналов и отдельную инструкцию удалённого доступа",
+          "Доступ только к материалам, включённым в университетскую подписку; точный состав проверяйте на платформе"
+        ],
+        "kz": [
+          "Кітапхана қолжетімді журналдар тізімін және қашықтан кіру нұсқаулығын жариялайды",
+          "Тек университет жазылымына кіретін материалдар; нақты құрамын платформада тексеріңіз"
+        ],
+        "en": [
+          "Library publishes its journal list and a separate remote-access guide",
+          "Access only to content covered by the university subscription; check exact coverage on the platform"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте официальный раздел «Ресурсы» научной библиотеки",
+          "Найдите Wiley и откройте список журналов, доступных SU",
+          "Для работы в кампусе перейдите по ссылке лицензионного доступа",
+          "Для работы из дома используйте официальную инструкцию удалённого доступа Wiley на странице библиотеки",
+          "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+        ],
+        "kz": [
+          "Ғылыми кітапхананың ресми «Ресурстар» бөлімін ашыңыз",
+          "Wiley тауып, SU үшін қолжетімді журналдар тізімін ашыңыз",
+          "Кампуста жұмыс істеу үшін лицензиялық қолжетімділік сілтемесін ашыңыз",
+          "Үйден жұмыс істеу үшін кітапхана бетіндегі Wiley қашықтан кіру нұсқаулығын пайдаланыңыз",
+          "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+        ],
+        "en": [
+          "Open the Scientific Library's official Resources page",
+          "Find Wiley and open the SU journal list",
+          "On campus follow the licensed-access link",
+          "For home access follow the official Wiley remote-access guide on the library page",
+          "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+        ]
+      },
+      "regions": [
+        "online",
+        "almaty"
+      ],
+      "order": 390,
+      "category": "study",
+      "price": "free",
+      "logo": "logos/wiley.svg",
+      "url": "https://library.satbayev.university/ru/resources",
+      "requirements": {
+        "ru": [
+          "Студент или преподаватель Satbayev University",
+          "Для доступа по IP используйте компьютер в сети университета",
+          "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+        ],
+        "kz": [
+          "Satbayev University студенті немесе оқытушысы",
+          "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+          "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+        ],
+        "en": [
+          "Satbayev University student or faculty",
+          "For IP-based access use a computer on the university network",
+          "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+        ]
+      }
+    },
+    {
+      "id": "reaxys",
+      "name": "Reaxys",
+      "provider": "Elsevier",
+      "color": "#EB6500",
+      "kind": {
+        "ru": "Научная база данных",
+        "kz": "Ғылыми дерекқор",
+        "en": "Research database"
+      },
+      "summary": {
+        "ru": "Данные о химических соединениях и реакциях",
+        "kz": "Химиялық қосылыстар мен реакциялар деректері",
+        "en": "Chemical compound and reaction data"
+      },
+      "description": {
+        "ru": "Специализированная база для химии и химической технологии: свойства веществ, реакции и научные источники.",
+        "kz": "Химия және химиялық технологияға арналған база: зат қасиеттері, реакциялар мен ғылыми дереккөздер.",
+        "en": "Specialized chemistry and chemical engineering database: compound properties, reactions and research references."
+      },
+      "includes": [
+        "Compound search",
+        "Reaction search",
+        "Chemical literature"
+      ],
+      "benefits": {
+        "ru": [
+          "Reaxys прямо указан среди подписных баз библиотеки Satbayev",
+          "Особенно полезен студентам химии, материаловедения и химической технологии"
+        ],
+        "kz": [
+          "Reaxys Satbayev кітапханасының жазылым базалары арасында көрсетілген",
+          "Химия, материалтану және химиялық технология студенттеріне пайдалы"
+        ],
+        "en": [
+          "Reaxys is explicitly listed among Satbayev library subscriptions",
+          "Especially useful for chemistry, materials science and chemical engineering students"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте официальный раздел «Ресурсы» научной библиотеки",
+          "Для доступа по IP используйте компьютер в сети университета",
+          "Найдите Reaxys в разделе Elsevier и перейдите по ссылке доступа",
+          "Ищите вещества по названию, идентификатору или структуре; используйте ссылки на источники",
+          "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+        ],
+        "kz": [
+          "Ғылыми кітапхананың ресми «Ресурстар» бөлімін ашыңыз",
+          "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+          "Elsevier бөлімінен Reaxys тауып, қолжетімділік сілтемесін ашыңыз",
+          "Заттарды атауы, идентификаторы немесе құрылымы бойынша іздеңіз; дереккөз сілтемелерін пайдаланыңыз",
+          "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+        ],
+        "en": [
+          "Open the Scientific Library's official Resources page",
+          "For IP-based access use a computer on the university network",
+          "Find Reaxys under Elsevier and follow the access link",
+          "Search compounds by name, identifier or structure; use source references",
+          "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+        ]
+      },
+      "order": 400,
+      "category": "study",
+      "regions": [
+        "almaty"
+      ],
+      "price": "free",
+      "logo": "logos/elsevier.svg",
+      "url": "https://library.satbayev.university/ru/resources",
+      "requirements": {
+        "ru": [
+          "Студент или преподаватель Satbayev University",
+          "Для доступа по IP используйте компьютер в сети университета",
+          "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+        ],
+        "kz": [
+          "Satbayev University студенті немесе оқытушысы",
+          "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+          "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+        ],
+        "en": [
+          "Satbayev University student or faculty",
+          "For IP-based access use a computer on the university network",
+          "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+        ]
+      }
+    },
+    {
+      "id": "ipr-smart",
+      "name": "IPR SMART",
+      "provider": "IPR Media",
+      "color": "#285B9B",
+      "kind": {
+        "ru": "Электронная библиотека",
+        "kz": "Электрондық кітапхана",
+        "en": "Digital library"
+      },
+      "summary": {
+        "ru": "Электронные учебники и научная литература",
+        "kz": "Электрондық оқулықтар және ғылыми әдебиет",
+        "en": "Electronic textbooks and academic literature"
+      },
+      "description": {
+        "ru": "Электронно-библиотечная система для учёбы: книги, пособия, статьи и образовательные материалы по университетской лицензии.",
+        "kz": "Оқуға арналған электрондық кітапхана: университет лицензиясымен кітаптар, оқу құралдары, мақалалар және оқу материалдары.",
+        "en": "Digital academic library with books, study guides, papers and learning resources under the university licence."
+      },
+      "includes": [
+        "Textbooks",
+        "Study guides",
+        "Academic publications"
+      ],
+      "benefits": {
+        "ru": [
+          "Лицензионный доступ и инструкции опубликованы библиотекой Satbayev",
+          "Доступ только к материалам, включённым в университетскую подписку; точный состав проверяйте на платформе"
+        ],
+        "kz": [
+          "Лицензиялық қолжетімділік пен нұсқаулықты Satbayev кітапханасы жариялаған",
+          "Тек университет жазылымына кіретін материалдар; нақты құрамын платформада тексеріңіз"
+        ],
+        "en": [
+          "Licensed access and instructions are published by Satbayev library",
+          "Access only to content covered by the university subscription; check exact coverage on the platform"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте официальный раздел «Ресурсы» научной библиотеки",
+          "Для доступа по IP используйте компьютер в сети университета",
+          "Найдите IPR SMART и откройте «Лицензионный доступ»",
+          "Для личного кабинета и доступа вне кампуса следуйте инструкции IPR SMART на странице библиотеки",
+          "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+        ],
+        "kz": [
+          "Ғылыми кітапхананың ресми «Ресурстар» бөлімін ашыңыз",
+          "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+          "IPR SMART тауып, «Лицензиялық қолжетімділік» ашыңыз",
+          "Жеке кабинет пен кампустан тыс кіру үшін кітапхана бетіндегі IPR SMART нұсқаулығын орындаңыз",
+          "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+        ],
+        "en": [
+          "Open the Scientific Library's official Resources page",
+          "For IP-based access use a computer on the university network",
+          "Find IPR SMART and open licensed access",
+          "For a personal account and off-campus access follow the IPR SMART guide on the library page",
+          "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+        ]
+      },
+      "order": 410,
+      "category": "study",
+      "regions": [
+        "almaty"
+      ],
+      "price": "free",
+      "logo": "logos/ipr-smart.svg",
+      "url": "https://library.satbayev.university/ru/resources",
+      "requirements": {
+        "ru": [
+          "Студент или преподаватель Satbayev University",
+          "Для доступа по IP используйте компьютер в сети университета",
+          "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+        ],
+        "kz": [
+          "Satbayev University студенті немесе оқытушысы",
+          "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+          "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+        ],
+        "en": [
+          "Satbayev University student or faculty",
+          "For IP-based access use a computer on the university network",
+          "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+        ]
+      }
+    },
+    {
+      "id": "lan-library",
+      "name": "Лань",
+      "provider": "Лань",
+      "color": "#26834A",
+      "kind": {
+        "ru": "Электронная библиотека",
+        "kz": "Электрондық кітапхана",
+        "en": "Digital library"
+      },
+      "summary": {
+        "ru": "Учебники и специализированные книги по подписке",
+        "kz": "Жазылым бойынша оқулықтар және арнайы кітаптар",
+        "en": "Subscribed textbooks and specialist books"
+      },
+      "description": {
+        "ru": "Электронная библиотека учебной и научной литературы по техническим, естественным и гуманитарным дисциплинам.",
+        "kz": "Техникалық, жаратылыстану және гуманитарлық пәндер бойынша оқу және ғылыми әдебиет кітапханасы.",
+        "en": "Electronic library of academic books in technical, natural and humanities disciplines."
+      },
+      "includes": [
+        "Textbooks",
+        "Academic books"
+      ],
+      "benefits": {
+        "ru": [
+          "Библиотека Satbayev указывает лицензионный доступ к ЭБС «Лань»",
+          "Доступ только к материалам, включённым в университетскую подписку; точный состав проверяйте на платформе"
+        ],
+        "kz": [
+          "Satbayev кітапханасы «Лань» ЭКЖ лицензиялық қолжетімділігін көрсетеді",
+          "Тек университет жазылымына кіретін материалдар; нақты құрамын платформада тексеріңіз"
+        ],
+        "en": [
+          "Satbayev library lists licensed access to Lan",
+          "Access only to content covered by the university subscription; check exact coverage on the platform"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте официальный раздел «Ресурсы» научной библиотеки",
+          "Для доступа по IP используйте компьютер в сети университета",
+          "В разделе ЭБС «Лань» откройте ссылку лицензионного доступа",
+          "Найдите книгу по названию, автору или дисциплине; откройте доступное издание. Для личной регистрации используйте инструкцию библиотеки.",
+          "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+        ],
+        "kz": [
+          "Ғылыми кітапхананың ресми «Ресурстар» бөлімін ашыңыз",
+          "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+          "«Лань» ЭКЖ бөлімінде лицензиялық қолжетімділік сілтемесін ашыңыз",
+          "Кітапты атауы, авторы немесе пәні бойынша іздеңіз; қолжетімді басылымды ашыңыз. Жеке тіркелу үшін кітапхана нұсқаулығын пайдаланыңыз.",
+          "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+        ],
+        "en": [
+          "Open the Scientific Library's official Resources page",
+          "For IP-based access use a computer on the university network",
+          "Under Lan open the licensed-access link",
+          "Search by title, author or subject; open an available edition. Follow library instructions for personal registration.",
+          "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+        ]
+      },
+      "order": 420,
+      "category": "study",
+      "regions": [
+        "almaty"
+      ],
+      "price": "free",
+      "logo": "logos/lan-library.svg",
+      "url": "https://library.satbayev.university/ru/resources",
+      "requirements": {
+        "ru": [
+          "Студент или преподаватель Satbayev University",
+          "Для доступа по IP используйте компьютер в сети университета",
+          "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+        ],
+        "kz": [
+          "Satbayev University студенті немесе оқытушысы",
+          "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+          "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+        ],
+        "en": [
+          "Satbayev University student or faculty",
+          "For IP-based access use a computer on the university network",
+          "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+        ]
+      }
+    },
+    {
+      "id": "epigraph",
+      "name": "Эпиграф",
+      "provider": "Эпиграф",
+      "color": "#2563EB",
+      "kind": {
+        "ru": "Электронная библиотека",
+        "kz": "Электрондық кітапхана",
+        "en": "Digital library"
+      },
+      "summary": {
+        "ru": "Казахстанские учебники на трёх языках",
+        "kz": "Үш тілдегі Қазақстан оқулықтары",
+        "en": "Kazakhstani textbooks in three languages"
+      },
+      "description": {
+        "ru": "Электронные учебники и пособия казахстанских авторов на русском, казахском и английском. Для доступа нужна регистрация с университетским промокодом.",
+        "kz": "Қазақстандық авторлардың орыс, қазақ және ағылшын тілдеріндегі электрондық оқулықтары. Қолжетімділік үшін университет промокодымен тіркелу қажет.",
+        "en": "Electronic textbooks by Kazakhstani authors in Russian, Kazakh and English. Registration with the university promo code is required."
+      },
+      "includes": [
+        "Kazakh textbooks",
+        "Russian textbooks",
+        "English textbooks"
+      ],
+      "benefits": {
+        "ru": [
+          "На официальной странице библиотеки опубликован промокод и видеоинструкция регистрации",
+          "Промокод берите с официальной страницы: он может измениться; успешность регистрации лично не проверена"
+        ],
+        "kz": [
+          "Кітапхананың ресми бетінде промокод және тіркелу бейненұсқаулығы жарияланған",
+          "Промокодты ресми беттен алыңыз: өзгеруі мүмкін; тіркелу жеке тексерілмеген"
+        ],
+        "en": [
+          "Library publishes the promo code and registration video",
+          "Get the current promo code from the official page; it may change; registration has not been personally tested"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте официальный раздел «Ресурсы» научной библиотеки",
+          "Найдите раздел «Эпиграф», посмотрите действующий промокод и видеоинструкцию",
+          "Перейдите на elib.kz по ссылке библиотеки и зарегистрируйтесь с указанным промокодом",
+          "Войдите в аккаунт и проверьте открытие нужных учебников",
+          "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+        ],
+        "kz": [
+          "Ғылыми кітапхананың ресми «Ресурстар» бөлімін ашыңыз",
+          "«Эпиграф» бөлімінен қолданыстағы промокод пен бейненұсқаулықты қараңыз",
+          "Кітапхана сілтемесімен elib.kz сайтына өтіп, көрсетілген промокодпен тіркеліңіз",
+          "Аккаунтқа кіріп, қажетті оқулықтардың ашылуын тексеріңіз",
+          "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+        ],
+        "en": [
+          "Open the Scientific Library's official Resources page",
+          "Find Epigraph and review the current promo code and registration video",
+          "Follow the library link to elib.kz and register using the listed promo code",
+          "Sign in and verify access to the required textbooks",
+          "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+        ]
+      },
+      "regions": [
+        "online"
+      ],
+      "requirements": {
+        "ru": [
+          "Студент или преподаватель Satbayev University",
+          "Регистрация с актуальным промокодом со страницы библиотеки"
+        ],
+        "kz": [
+          "Satbayev University студенті немесе оқытушысы",
+          "Кітапхана бетіндегі өзекті промокодпен тіркелу"
+        ],
+        "en": [
+          "Satbayev University student or faculty",
+          "Registration using the current promo code from the library page"
+        ]
+      },
+      "order": 430,
+      "category": "study",
+      "price": "free",
+      "logo": "logos/epigraph.svg",
+      "url": "https://library.satbayev.university/ru/resources"
+    },
+    {
+      "id": "name-com",
+      "name": "Name.com",
+      "provider": "Name.com",
+      "color": "#274C9B",
+      "kind": {
+        "ru": "Доменное имя",
+        "kz": "Домендік атау",
+        "en": "Domain name"
+      },
+      "category": "dev",
+      "url": "https://www.name.com/partner/github-students",
+      "summary": {
+        "ru": "Один бесплатный домен на первый год",
+        "kz": "Бірінші жылға бір тегін домен",
+        "en": "One free domain for the first year"
+      },
+      "description": {
+        "ru": "Регистрация одного стандартного доменного имени через GitHub Pack. Нужен платёжный метод; продление платное.",
+        "kz": "GitHub Pack арқылы бір стандартты доменді тіркеу. Төлем әдісі қажет; ұзарту ақылы.",
+        "en": "Register one standard domain via GitHub Pack. Payment method required; renewal is paid."
+      },
+      "includes": [
+        ".app",
+        ".dev",
+        ".live",
+        ".studio",
+        ".software",
+        ".codes"
+      ],
+      "benefits": {
+        "ru": [
+          "Один домен на год из доступных зон; .com и .net не гарантированы",
+          "Domain Safe включает бесплатные базовые функции для поддерживаемых зон; Domain Safe Pro может быть платным и автоматически добавляться в корзину",
+          "Нужен платёжный метод и действительные контактные данные; продление домена по обычной цене"
+        ],
+        "kz": [
+          "Қолжетімді аймақтардан бір домен бір жылға; .com және .net кепілдендірілмейді",
+          "Domain Safe қолдау көрсетілетін аймақтарда тегін базалық функциялар береді; Domain Safe Pro ақылы болып, себетке автоматты қосылуы мүмкін",
+          "Төлем әдісі және жарамды байланыс деректері қажет; домен қалыпты бағамен ұзартылады"
+        ],
+        "en": [
+          "One domain for one year from eligible TLDs; .com and .net not guaranteed",
+          "Domain Safe offers free basic features on eligible TLDs; paid Domain Safe Pro may be auto-added to cart",
+          "Payment method and valid contact details required; domain renews at standard rate"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "Выйдите из Name.com, откройте студенческую страницу и авторизуйтесь через GitHub",
+          "Выберите доступное стандартное имя и добавьте в корзину; автоматически применённый промокод не меняйте",
+          "Удалите ненужные платные дополнения, проверьте нулевую цену домена, войдите в Name.com и завершите оформление",
+          "Подтвердите контактный email; проверьте цену продления и отключите ненужное автопродление домена и Pro"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "Name.com-нан шығып, студенттік бетті ашып, GitHub арқылы кіріңіз",
+          "Қолжетімді стандартты атауды таңдап, себетке қосыңыз; автоматты промокодты өзгертпеңіз",
+          "Қажетсіз ақылы қосымшаларды алып тастап, доменнің нөл бағасын тексеріңіз, Name.com-ға кіріп рәсімдеңіз",
+          "Байланыс email-ын растаңыз; ұзарту бағасын тексеріп, қажетсіз домен және Pro автоұзартуын өшіріңіз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Sign out of Name.com, open the student page and authorize GitHub",
+          "Choose an eligible standard name and add to cart; do not edit the auto-applied promo code",
+          "Remove unwanted paid extras, confirm zero domain cost, sign in to Name.com and complete checkout",
+          "Verify contact email; check renewal price and disable unwanted domain and Pro auto-renewal"
+        ]
+      },
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Активация конкретного аккаунта Satbayev не проверена",
+          "Действительный способ оплаты"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Нақты Satbayev аккаунтын белсендіру тексерілмеген",
+          "Жарамды төлем әдісі"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Individual Satbayev account redemption has not been tested",
+          "Valid payment method"
+        ]
+      },
+      "order": 440,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/name-com.svg"
+    },
+    {
+      "id": "dot-tech",
+      "name": ".TECH",
+      "provider": ".TECH Domains",
+      "color": "#262626",
+      "kind": {
+        "ru": "Доменное имя",
+        "kz": "Домендік атау",
+        "en": "Domain name"
+      },
+      "category": "dev",
+      "url": "https://get.tech/github-student-developer-pack",
+      "summary": {
+        "ru": "Домен .tech на год бесплатно",
+        "kz": "Бір жылға .tech домені тегін",
+        "en": ".tech domain free for one year"
+      },
+      "description": {
+        "ru": "Домен для портфолио, учебного проекта или сайта разработчика. Первый год спонсируется программой GitHub Student Pack.",
+        "kz": "Портфолио, оқу жобасы немесе әзірлеуші сайтына домен. Бірінші жылды GitHub Student Pack қолдайды.",
+        "en": "Domain for a portfolio, student project or developer site. First year sponsored via GitHub Student Pack."
+      },
+      "includes": [
+        ".tech domain"
+      ],
+      "benefits": {
+        "ru": [
+          "Один год регистрации подходящего имени .tech после проверки GitHub",
+          "Продление платное; требования к платёжным данным проверяйте при оформлении"
+        ],
+        "kz": [
+          "GitHub тексерісінен кейін жарамды .tech атауын бір жыл тіркеу",
+          "Ұзарту ақылы; төлем деректері талаптарын рәсімдеуде тексеріңіз"
+        ],
+        "en": [
+          "One year of registration for an eligible .tech name after GitHub verification",
+          "Renewal is paid; check payment requirements at checkout"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "Откройте студенческую страницу .TECH, найдите свободное имя",
+          "Добавьте имя в корзину и подтвердите GitHub в процессе оформления",
+          "Создайте аккаунт регистратора или войдите, проверьте нулевую цену первого года и отсутствие лишних услуг",
+          "После регистрации подтвердите контактные данные, настройте DNS и проверьте условия продления"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          " .TECH студенттік бетін ашып, бос атауды іздеңіз",
+          "Атауды себетке қосып, рәсімдеу кезінде GitHub растаңыз",
+          "Тіркеуші аккаунтын жасаңыз немесе кіріңіз, бірінші жылдың нөл бағасын және артық қызметтерді тексеріңіз",
+          "Тіркелген соң байланыс деректерін растаңыз, DNS баптап, ұзарту шарттарын тексеріңіз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Open the .TECH student page and search for an available name",
+          "Add the name to cart and verify GitHub at checkout",
+          "Create or sign in to registrar account, verify zero first-year price and no unwanted extras",
+          "After registration verify contacts, configure DNS and review renewal terms"
+        ]
+      },
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Активация конкретного аккаунта Satbayev не проверена"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Нақты Satbayev аккаунтын белсендіру тексерілмеген"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Individual Satbayev account redemption has not been tested"
+        ]
+      },
+      "order": 450,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/dot-tech.svg"
+    },
+    {
+      "id": "spotify-student",
+      "name": "Spotify Premium Student",
+      "provider": "Spotify",
+      "color": "#1DB954",
+      "kind": {
+        "ru": "Студенческая подписка",
+        "kz": "Студенттік жазылым",
+        "en": "Student subscription"
+      },
+      "category": "entertainment",
+      "url": "https://www.spotify.com/kz-ru/student/",
+      "summary": {
+        "ru": "Premium для студентов за $2,49 в месяц",
+        "kz": "Студенттерге Premium айына $2,49",
+        "en": "Student Premium for $2.49/month"
+      },
+      "description": {
+        "ru": "Музыка без рекламы и офлайн-прослушивание по студенческому тарифу Казахстана. Требуется подтверждение SheerID.",
+        "kz": "Қазақстандағы студенттік тарифпен жарнамасыз музыка және офлайн тыңдау. SheerID растауы қажет.",
+        "en": "Ad-free music and offline listening under Kazakhstan's student plan. SheerID verification required."
+      },
+      "price": "discount",
+      "priceNote": {
+        "ru": "$2,49/мес вместо $4,99; цена в USD",
+        "kz": "$4,99 орнына $2,49/ай; баға USD",
+        "en": "$2.49/month vs $4.99; priced in USD"
+      },
+      "includes": [
+        "Ad-free music",
+        "Offline listening"
+      ],
+      "benefits": {
+        "ru": [
+          "$2,49 вместо $4,99 в месяц по казахстанской странице; первый месяц бесплатно только для подходящих новых пользователей Premium",
+          "Проверка каждые 12 месяцев, максимум четыре года; без повторной проверки переход на обычную цену",
+          "Оплата через оператора или другого посредника не поддерживается; используйте доступный местный способ оплаты"
+        ],
+        "kz": [
+          "Қазақстан беті бойынша айына $4,99 орнына $2,49; бірінші ай тек талапқа сай жаңа Premium пайдаланушыларына тегін",
+          "Әр 12 ай сайын тексеру, ең көбі төрт жыл; қайта тексерусіз қалыпты бағаға өтеді",
+          "Оператор немесе басқа делдал арқылы төлем қолдау таппайды; қолжетімді жергілікті төлем әдісін қолданыңыз"
+        ],
+        "en": [
+          "$2.49 instead of $4.99 monthly on Kazakhstan page; free first month only for eligible new Premium users",
+          "Verify every 12 months, up to four years; without reverification switches to standard price",
+          "Carrier or third-party billing unsupported; use an available local payment method"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в Spotify на казахстанской странице Student",
+          "Заполните форму SheerID и найдите Satbayev University; если вуз отсутствует, льгота недоступна",
+          "Подтвердите обучение через портал вуза или документ; дождитесь результата по email",
+          "Примените скидку к аккаунту и выберите местный способ оплаты, проверьте сумму",
+          "Ежегодно подтверждайте статус либо отмените подписку до перехода на полную цену"
+        ],
+        "kz": [
+          "Қазақстандық Spotify Student бетінде аккаунтқа кіріңіз",
+          "SheerID нысанын толтырып, Satbayev University табыңыз; ЖОО болмаса жеңілдік қолжетімсіз",
+          "Оқуды ЖОО порталы немесе құжат арқылы растап, email нәтижесін күтіңіз",
+          "Жеңілдікті аккаунтқа қолданып, жергілікті төлем әдісін таңдаңыз, соманы тексеріңіз",
+          "Мәртебені жыл сайын растаңыз немесе толық бағаға өтпей жазылымды тоқтатыңыз"
+        ],
+        "en": [
+          "Sign in on Kazakhstan's Spotify Student page",
+          "Complete SheerID and find Satbayev University; if missing, the discount is unavailable",
+          "Verify enrolment via school portal or document; await email result",
+          "Apply discount to the account and choose a local payment method; verify amount",
+          "Reverify annually or cancel before conversion to full price"
+        ]
+      },
+      "requirements": {
+        "ru": [
+          "Возраст старше 18 лет по казахстанской странице; аккредитованный вуз в SheerID",
+          "Активация конкретного аккаунта Satbayev не проверена",
+          "Поддерживаемый способ оплаты"
+        ],
+        "kz": [
+          "Қазақстан беті бойынша 18 жастан асқан; SheerID тізіміндегі аккредиттелген ЖОО",
+          "Нақты Satbayev аккаунтын белсендіру тексерілмеген",
+          "Қолдау көрсетілетін төлем әдісі"
+        ],
+        "en": [
+          "Over 18 per Kazakhstan page; accredited institution in SheerID",
+          "Individual Satbayev account redemption has not been tested",
+          "Supported payment method"
+        ]
+      },
+      "order": 460,
+      "regions": [
+        "online"
+      ],
+      "logo": "logos/spotify.svg"
+    },
+    {
+      "id": "youtube-student",
+      "name": "YouTube Premium Student",
+      "provider": "YouTube",
+      "color": "#FF0000",
+      "kind": {
+        "ru": "Студенческая подписка",
+        "kz": "Студенттік жазылым",
+        "en": "Student subscription"
+      },
+      "category": "entertainment",
+      "url": "https://www.youtube.com/premium/student/inapp",
+      "summary": {
+        "ru": "Студенческий Premium официально доступен в Казахстане",
+        "kz": "Студенттік Premium Қазақстанда ресми қолжетімді",
+        "en": "Student Premium officially available in Kazakhstan"
+      },
+      "description": {
+        "ru": "Льготный тариф YouTube Premium или отдельный YouTube Music Premium для учащихся подходящих вузов. Цена Казахстана отображается при оформлении.",
+        "kz": "Талапқа сай ЖОО студенттеріне YouTube Premium немесе бөлек YouTube Music Premium жеңілдігі. Қазақстан бағасы рәсімдеу кезінде көрсетіледі.",
+        "en": "Discounted YouTube Premium or separate YouTube Music Premium for eligible higher-education students. Kazakhstan price appears at checkout."
+      },
+      "price": "discount",
+      "priceNote": {
+        "ru": "Локальную цену проверьте перед покупкой",
+        "kz": "Сатып аларда жергілікті бағаны тексеріңіз",
+        "en": "Check local price before purchase"
+      },
+      "includes": [
+        "YouTube Premium",
+        "YouTube Music Premium"
+      ],
+      "benefits": {
+        "ru": [
+          "Казахстан прямо указан в перечне стран; скидка до четырёх лет при ежегодной проверке",
+          "YouTube Premium включает Music Premium; отдельная Music-подписка не включает видеопреимущества Premium",
+          "При действующей платной подписке сначала отмените её; после окончания скидки проверяйте обычную цену и статус подписки"
+        ],
+        "kz": [
+          "Қазақстан елдер тізімінде нақты көрсетілген; жыл сайын тексерумен төрт жылға дейін жеңілдік",
+          "YouTube Premium құрамында Music Premium бар; бөлек Music жазылымында Premium бейне артықшылықтары жоқ",
+          "Белсенді ақылы жазылым болса алдымен тоқтатыңыз; жеңілдік біткенде қалыпты баға мен жазылымды тексеріңіз"
+        ],
+        "en": [
+          "Kazakhstan explicitly listed; up to four years with annual verification",
+          "YouTube Premium includes Music Premium; standalone Music does not include video Premium benefits",
+          "Cancel an existing paid membership first; check standard price and subscription status when discount ends"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте студенческую страницу Premium в браузере и войдите в аккаунт Google",
+          "Нажмите «Оформить», найдите Satbayev University в SheerID",
+          "Пройдите проверку; при запросе загрузите документ об обучении",
+          "Вернитесь в YouTube, проверьте студенческую цену в Казахстане, выберите способ оплаты и подтвердите покупку",
+          "Следите за статусом на youtube.com/purchases; ежегодно подтверждайте обучение или отмените подписку"
+        ],
+        "kz": [
+          "Браузерде Premium студенттік бетін ашып, Google аккаунтына кіріңіз",
+          "«Рәсімдеу» басып, SheerID ішінен Satbayev University табыңыз",
+          "Тексеруден өтіңіз; сұралса оқу құжатын жүктеңіз",
+          "YouTube-қа оралып, Қазақстандағы студенттік бағаны тексеріңіз, төлем әдісін таңдап сатып алуды растаңыз",
+          "youtube.com/purchases арқылы мәртебені бақылаңыз; жыл сайын оқуды растаңыз немесе жазылымды тоқтатыңыз"
+        ],
+        "en": [
+          "Open student Premium in a browser and sign in to Google",
+          "Select Get student membership and find Satbayev University in SheerID",
+          "Complete verification; upload enrolment evidence if requested",
+          "Return to YouTube, check Kazakhstan student price, select payment method and confirm purchase",
+          "Monitor status at youtube.com/purchases; reverify annually or cancel"
+        ]
+      },
+      "requirements": {
+        "ru": [
+          "Учёба в вузе из списка SheerID в поддерживаемой стране",
+          "Активация конкретного аккаунта Satbayev не проверена",
+          "Поддерживаемый способ оплаты"
+        ],
+        "kz": [
+          "Қолдау көрсетілетін елдегі SheerID тізіміндегі ЖОО-да оқу",
+          "Нақты Satbayev аккаунтын белсендіру тексерілмеген",
+          "Қолдау көрсетілетін төлем әдісі"
+        ],
+        "en": [
+          "Study at an institution listed by SheerID in a supported country",
+          "Individual Satbayev account redemption has not been tested",
+          "Supported payment method"
+        ]
+      },
+      "order": 470,
+      "regions": [
+        "online"
+      ],
+      "logo": "logos/youtube.svg"
     }
   ]
 }
