@@ -1485,6 +1485,878 @@
           "Programme confirmed; Satbayev account eligibility is checked individually"
         ]
       }
+    },
+    {
+      "id": "datadog",
+      "name": "Datadog",
+      "category": "dev",
+      "kind": {
+        "ru": "Мониторинг",
+        "kz": "Мониторинг",
+        "en": "Monitoring"
+      },
+      "color": "#632CA6",
+      "url": "https://studentpack.datadoghq.com/",
+      "summary": {
+        "ru": "Мониторинг серверов и приложений до 2 лет",
+        "kz": "Серверлер мен қолданбаларды 2 жылға дейін бақылау",
+        "en": "Server and app monitoring for up to 2 years"
+      },
+      "description": {
+        "ru": "Облачный мониторинг инфраструктуры, журналов и производительности учебных проектов.",
+        "kz": "Оқу жобаларының инфрақұрылымын, журналдарын және өнімділігін бұлтта бақылау.",
+        "en": "Cloud infrastructure, log and performance monitoring for student projects."
+      },
+      "includes": [
+        "Infrastructure Monitoring",
+        "APM",
+        "Logs",
+        "RUM",
+        "Synthetic Monitoring"
+      ],
+      "benefits": {
+        "ru": [
+          "В месяц: до 10 хостов (Infrastructure и APM), 500 ГБ входящих логов, 50 контейнеров",
+          "1 000 браузерных и 10 000 API-тестов; по 1 000 Browser и Mobile RUM-сессий, 100 000 LLM-запросов в месяц",
+          "Новая студенческая учётная запись создаётся в US5; существующую не конвертируют. Коммерческие проекты запрещены."
+        ],
+        "kz": [
+          "Айына: 10 хостқа дейін (Infrastructure және APM), 500 ГБ кіріс логтары, 50 контейнер",
+          "Айына 1 000 браузер және 10 000 API тесті; Browser және Mobile RUM үшін 1 000 сессиядан, 100 000 LLM сұрауы",
+          "Жаңа студенттік аккаунт US5 аймағында ашылады; бар аккаунт ауыстырылмайды. Коммерциялық жобаларға тыйым салынады."
+        ],
+        "en": [
+          "Monthly: up to 10 hosts (Infrastructure and APM), 500 GB ingested logs, 50 containers",
+          "Monthly: 1,000 browser tests, 10,000 API tests, 1,000 sessions each of Browser and Mobile RUM, 100,000 LLM requests",
+          "New student account is in US5; existing accounts cannot be converted. No commercial projects."
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "На студенческой странице Datadog выберите вход через GitHub",
+          "Разрешите проверку статуса и завершите оформление предложения",
+          "Создайте новый студенческий аккаунт и войдите на us5.datadoghq.com",
+          "Подключите тестовый сервер по инструкции Agent, не публикуйте API-ключи; проверьте лимиты"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "Datadog студенттік бетінде GitHub арқылы кіруді таңдаңыз",
+          "Мәртебені тексеруге рұқсат беріп, ұсынысты рәсімдеуді аяқтаңыз",
+          "Жаңа студенттік аккаунт жасап, us5.datadoghq.com сайтына кіріңіз",
+          "Agent нұсқаулығымен сынақ серверін қосыңыз, API кілттерін жарияламаңыз; лимиттерді тексеріңіз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "On the student portal choose GitHub login",
+          "Authorize status verification and complete the redemption",
+          "Create a new student account and sign in at us5.datadoghq.com",
+          "Connect a test server using Agent instructions, keep API keys private and check quotas"
+        ]
+      },
+      "provider": "Datadog",
+      "order": 180,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/datadog.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Successful activation for an individual account depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "category": "dev",
+      "kind": {
+        "ru": "Мониторинг",
+        "kz": "Мониторинг",
+        "en": "Monitoring"
+      },
+      "color": "#362D59",
+      "url": "https://www.sentry.help/en/articles/13965064-do-i-qualify-for-a-sponsored-account",
+      "summary": {
+        "ru": "Отслеживание ошибок и сбоев на 1 год",
+        "kz": "Қателер мен ақауларды 1 жыл бақылау",
+        "en": "Error and crash tracking for 1 year"
+      },
+      "description": {
+        "ru": "Инструмент диагностики ошибок веб- и мобильных приложений, полезен для учебных проектов Flutter, backend и web.",
+        "kz": "Flutter, backend және web оқу жобаларына пайдалы қате диагностикасы құралы.",
+        "en": "Error diagnostics for mobile and web apps, useful for Flutter, backend and web coursework."
+      },
+      "includes": [
+        "Error Tracking",
+        "Performance",
+        "Session Replay",
+        "Team features"
+      ],
+      "benefits": {
+        "ru": [
+          "По каталогу GitHub: 50 000 ошибок, 100 000 транзакций, 1 ГБ вложений и 500 записей сессий; On-demand отключён",
+          "Срок 1 год. GitHub допускает продление, но актуальная справка Sentry указывает переход на бесплатный Developer без продления; продление не обещаем."
+        ],
+        "kz": [
+          "GitHub каталогы бойынша: 50 000 қате, 100 000 транзакция, 1 ГБ тіркеме және 500 сессия жазбасы; On-demand өшірулі",
+          "Мерзімі 1 жыл. GitHub ұзартуды көрсетеді, бірақ Sentry анықтамасы тегін Developer жоспарына өтуді көрсетеді; ұзартуға кепілдік жоқ."
+        ],
+        "en": [
+          "GitHub catalogue: 50,000 errors, 100,000 transactions, 1 GB attachments and 500 replays; on-demand disabled",
+          "One year. GitHub lists renewal, but current Sentry help says downgrade to free Developer without renewal; renewal is not promised."
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "Найдите Sentry в GitHub Pack или откройте официальную справку о Sponsored account и ссылку подачи заявки",
+          "Создайте аккаунт Sentry, укажите образовательную принадлежность и подтвердите GitHub Education по запросу",
+          "После одобрения проверьте лимиты организации и дату окончания подписки",
+          "Создайте учебный проект, выберите SDK и настройте фильтрацию персональных данных"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "GitHub Pack ішінен Sentry табыңыз немесе Sponsored account анықтамасындағы өтінім сілтемесін ашыңыз",
+          "Sentry аккаунтын ашып, оқу орнын көрсетіңіз және сұралса GitHub Education растаңыз",
+          "Мақұлдаудан кейін ұйым лимиттері мен жазылым мерзімін тексеріңіз",
+          "Оқу жобасын жасап, SDK таңдап, дербес деректер сүзгісін баптаңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Find Sentry in GitHub Pack or open the sponsored account help and application link",
+          "Create a Sentry account, identify your institution and prove GitHub Education when requested",
+          "After approval check organization quotas and expiry",
+          "Create a study project, select an SDK and configure personal-data filtering"
+        ]
+      },
+      "provider": "Sentry",
+      "order": 190,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/sentry.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Successful activation for an individual account depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "new-relic",
+      "name": "New Relic",
+      "category": "dev",
+      "kind": {
+        "ru": "Мониторинг",
+        "kz": "Мониторинг",
+        "en": "Monitoring"
+      },
+      "color": "#1CE783",
+      "url": "https://docs.newrelic.com/docs/accounts/accounts-billing/account-setup/student-program/",
+      "summary": {
+        "ru": "500 ГБ телеметрии в месяц до 2 лет",
+        "kz": "2 жылға дейін айына 500 ГБ телеметрия",
+        "en": "500 GB telemetry monthly for up to 2 years"
+      },
+      "description": {
+        "ru": "Студенческий Standard-доступ к аналитике приложений и инфраструктуры. Сейчас оформляется через поддержку, а не автоматически.",
+        "kz": "Қолданбалар мен инфрақұрылым талдауына студенттік Standard қолжетімділігі. Қазір қолдау арқылы рәсімделеді.",
+        "en": "Student Standard access to app and infrastructure analytics. Currently provisioned through support, not automatically."
+      },
+      "includes": [
+        "Standard Edition",
+        "APM",
+        "Synthetics"
+      ],
+      "benefits": {
+        "ru": [
+          "500 ГБ входящих данных и 10 000 синтетических проверок ежемесячно, 3 Full platform пользователя",
+          "Официальная документация указывает два года; GitHub описывает доступ во время учёбы. Самостоятельная активация временно недоступна."
+        ],
+        "kz": [
+          "Айына 500 ГБ кіріс дерек және 10 000 синтетикалық тексеріс, 3 Full platform пайдаланушы",
+          "Ресми құжатта екі жыл; GitHub оқу уақытын көрсетеді. Өздігінен белсендіру уақытша қолжетімсіз."
+        ],
+        "en": [
+          "500 GB data ingest and 10,000 synthetics checks monthly, 3 Full platform users",
+          "Official docs specify two years; GitHub describes access while studying. Self-service is temporarily unavailable."
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "Создайте бесплатный аккаунт New Relic",
+          "В официальной документации Student Program откройте ссылку file a support case и запросите Student Edition",
+          "Предоставьте подтверждение статуса по запросу поддержки; дождитесь подключения",
+          "Проверьте тариф, срок и платёжные условия в личном кабинете"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "Тегін New Relic аккаунтын жасаңыз",
+          "Student Program ресми құжатында file a support case сілтемесін ашып, Student Edition сұраңыз",
+          "Қолдау сұраған мәртебе растауын беріп, қосылуын күтіңіз",
+          "Жеке кабинетте тарифті, мерзімді және төлем шарттарын тексеріңіз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Create a free New Relic account",
+          "Open the file a support case link in the Student Program docs and request Student Edition",
+          "Provide eligibility evidence as requested and wait for provisioning",
+          "Check plan, expiry and billing terms in your account"
+        ]
+      },
+      "provider": "New Relic",
+      "order": 200,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/newrelic.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Successful activation for an individual account depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "sketch-education",
+      "name": "Sketch Education",
+      "provider": "Sketch",
+      "category": "design",
+      "kind": {
+        "ru": "Дизайн",
+        "kz": "Дизайн",
+        "en": "Design"
+      },
+      "color": "#F7B500",
+      "url": "https://www.sketch.com/store/education/",
+      "summary": {
+        "ru": "Профессиональный UI-редактор для Mac бесплатно",
+        "kz": "Mac үшін кәсіби UI редакторы тегін",
+        "en": "Free professional UI editor for Mac"
+      },
+      "description": {
+        "ru": "Образовательное рабочее пространство для дизайна интерфейсов и прототипов. Редактор работает на macOS; веб-версия для просмотра и совместной работы.",
+        "kz": "Интерфейс пен прототип дизайнына білім беру жұмыс кеңістігі. Редактор macOS-та; веб-нұсқа қарау және бірлескен жұмыс үшін.",
+        "en": "Education workspace for interface design and prototypes. Editor runs on macOS; web access for viewing and collaboration."
+      },
+      "includes": [
+        "Sketch Mac app",
+        "Workspace",
+        "Prototyping"
+      ],
+      "benefits": {
+        "ru": [
+          "Один Editor seat и 50 ГБ хранилища на год, бесплатно для учебных проектов",
+          "Заявка требует личный аккаунт без SSO; документы до 15 МБ каждый. Обычно рассмотрение занимает 2–3 рабочих дня."
+        ],
+        "kz": [
+          "Оқу жобалары үшін бір Editor орны және 50 ГБ қойма бір жылға тегін",
+          "Өтінімге SSO-сыз жеке аккаунт қажет; әр құжат 15 МБ дейін. Әдетте 2–3 жұмыс күні қаралады."
+        ],
+        "en": [
+          "One Editor seat and 50 GB storage for one year, free for study projects",
+          "Application requires a personal non-SSO account; documents up to 15 MB each. Typical review is 2–3 business days."
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Создайте обычный аккаунт Sketch и собственный Workspace, не используйте SSO",
+          "На странице Education выберите Student и своё рабочее пространство",
+          "Заполните данные Satbayev University, Казахстан, контакты, адрес и курсы",
+          "Загрузите действующий студенческий или справку о зачислении; отправьте заявку",
+          "После одобрения войдите в Mac-приложение и проверьте срок Education"
+        ],
+        "kz": [
+          "SSO қолданбай, кәдімгі Sketch аккаунтын және өз Workspace жасаңыз",
+          "Education бетінде Student және өз жұмыс кеңістігіңізді таңдаңыз",
+          "Satbayev University, Қазақстан, байланыс, мекенжай және курстар туралы деректерді толтырыңыз",
+          "Қолданыстағы студенттік билет немесе оқу анықтамасын жүктеп, өтінімді жіберіңіз",
+          "Мақұлданған соң Mac қолданбасына кіріп, Education мерзімін тексеріңіз"
+        ],
+        "en": [
+          "Create a normal Sketch account and your own Workspace, without SSO",
+          "On the Education page select Student and your workspace",
+          "Enter Satbayev University, Kazakhstan, contacts, address and courses",
+          "Upload a valid student ID or enrolment letter and submit the request",
+          "After approval sign in to the Mac app and confirm Education expiry"
+        ]
+      },
+      "order": 210,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/sketch.svg",
+      "requirements": {
+        "ru": [
+          "Действующее обучение в подходящем учебном заведении",
+          "Mac для полноценного редактирования; личный аккаунт без SSO",
+          "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+        ],
+        "kz": [
+          "Талаптарға сай оқу орнында білім алу",
+          "Толық өңдеуге Mac; SSO-сыз жеке аккаунт",
+          "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+        ],
+        "en": [
+          "Current enrolment at an eligible institution",
+          "Mac for full editing; non-SSO personal account",
+          "Successful activation for an individual account depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "icons8",
+      "name": "Icons8",
+      "category": "design",
+      "kind": {
+        "ru": "Дизайн",
+        "kz": "Дизайн",
+        "en": "Design"
+      },
+      "color": "#1FB141",
+      "url": "https://icons8.com/github-students",
+      "summary": {
+        "ru": "Иконки, фото, иллюстрации и музыка на 3 месяца",
+        "kz": "Белгішелер, фото, иллюстрациялар және музыка 3 айға",
+        "en": "Icons, photos, illustrations and music for 3 months"
+      },
+      "description": {
+        "ru": "Дизайн-ресурсы для презентаций, интерфейсов и учебных проектов через GitHub.",
+        "kz": "GitHub арқылы презентациялар, интерфейстер және оқу жобаларына дизайн ресурстары.",
+        "en": "Design assets for presentations, interfaces and coursework via GitHub."
+      },
+      "includes": [
+        "Icons",
+        "Photos",
+        "Illustrations",
+        "Music"
+      ],
+      "benefits": {
+        "ru": [
+          "Три месяца подписки; фактические лимиты скачивания и доступные форматы проверьте в аккаунте",
+          "Для активации нужен именно вход через GitHub, не Google или Apple"
+        ],
+        "kz": [
+          "Үш ай жазылым; жүктеу лимиттері мен форматтарды аккаунттан тексеріңіз",
+          "Белсендіру үшін Google немесе Apple емес, GitHub арқылы кіру керек"
+        ],
+        "en": [
+          "Three-month subscription; check download limits and formats in account",
+          "Use GitHub login for redemption, not Google or Apple"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "Откройте Icons8 GitHub Students и нажмите Sign in with GitHub",
+          "Разрешите проверку статуса и завершите оформление предложения",
+          "В разделе подписки убедитесь, что подключены три бесплатных месяца",
+          "Если льгота не появилась, обратитесь в поддержку Icons8 с подтверждением активного Pack; изучите лицензию перед скачиванием"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "Icons8 GitHub Students ашып, Sign in with GitHub басыңыз",
+          "Мәртебені тексеруге рұқсат беріп, ұсынысты рәсімдеуді аяқтаңыз",
+          "Жазылым бөлімінде үш тегін ай қосылғанын тексеріңіз",
+          "Жеңілдік шықпаса, белсенді Pack растауымен Icons8 қолдауына жазыңыз; жүктемей тұрып лицензияны оқыңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Open Icons8 GitHub Students and choose Sign in with GitHub",
+          "Authorize status verification and complete the redemption",
+          "Confirm three free months in subscription settings",
+          "If missing, contact Icons8 support with proof of active Pack; review the asset licence before downloading"
+        ]
+      },
+      "provider": "Icons8",
+      "order": 220,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/icons8.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Successful activation for an individual account depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "iconscout",
+      "name": "IconScout",
+      "category": "design",
+      "kind": {
+        "ru": "Дизайн",
+        "kz": "Дизайн",
+        "en": "Design"
+      },
+      "color": "#0092E4",
+      "url": "https://iconscout.com/github-students",
+      "summary": {
+        "ru": "60 премиальных иконок ежемесячно на год",
+        "kz": "Бір жыл бойы айына 60 премиум белгіше",
+        "en": "60 premium icons per month for one year"
+      },
+      "description": {
+        "ru": "Коллекция иконок для учебных презентаций и интерфейсов; действует только на выбранных авторов.",
+        "kz": "Оқу презентациялары мен интерфейстерге белгішелер жинағы; тек таңдалған авторлар.",
+        "en": "Icon collection for coursework and interfaces; selected contributors only."
+      },
+      "includes": [
+        "Premium icons"
+      ],
+      "benefits": {
+        "ru": [
+          "60 премиальных иконок в месяц, 12 месяцев; предложение не распространяется на весь каталог 3D, Lottie и иллюстраций"
+        ],
+        "kz": [
+          "12 ай бойы айына 60 премиум белгіше; бүкіл 3D, Lottie және иллюстрация каталогына таралмайды"
+        ],
+        "en": [
+          "60 premium icons monthly for 12 months; not the entire 3D, Lottie or illustration catalogue"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "Откройте IconScout GitHub Students и начните активацию через GitHub",
+          "Разрешите проверку статуса и завершите оформление предложения",
+          "Проверьте Student Plan в аккаунте и выбирайте ресурсы включённых авторов",
+          "Перед скачиванием проверьте доступный остаток и лицензию"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "IconScout GitHub Students ашып, GitHub арқылы белсендіруді бастаңыз",
+          "Мәртебені тексеруге рұқсат беріп, ұсынысты рәсімдеуді аяқтаңыз",
+          "Аккаунтта Student Plan тексеріп, қамтылған авторлардың ресурстарын таңдаңыз",
+          "Жүктемей тұрып қалдық пен лицензияны тексеріңіз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Open IconScout GitHub Students and start GitHub redemption",
+          "Authorize status verification and complete the redemption",
+          "Check Student Plan and select assets from included contributors",
+          "Check remaining quota and licence before downloading"
+        ]
+      },
+      "provider": "IconScout",
+      "order": 230,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/iconscout.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Successful activation for an individual account depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "visme",
+      "name": "Visme",
+      "category": "design",
+      "kind": {
+        "ru": "Дизайн",
+        "kz": "Дизайн",
+        "en": "Design"
+      },
+      "color": "#4B66E7",
+      "url": "https://education.github.com/pack",
+      "summary": {
+        "ru": "Презентации и инфографика: Starter на 3 месяца",
+        "kz": "Презентациялар мен инфографика: Starter 3 айға",
+        "en": "Presentations and infographics: Starter for 3 months"
+      },
+      "description": {
+        "ru": "Веб-редактор визуальных материалов для докладов и учебных проектов. Льгота заявлена GitHub; отдельная публичная страница активации не подтверждена.",
+        "kz": "Баяндамалар мен оқу жобаларына веб-редактор. Жеңілдік GitHub-та жарияланған; бөлек ашық белсендіру беті расталмаған.",
+        "en": "Web editor for presentations and study projects. Offer listed by GitHub; separate public redemption page not verified."
+      },
+      "includes": [
+        "Starter",
+        "Templates",
+        "Infographics"
+      ],
+      "benefits": {
+        "ru": [
+          "Три месяца Starter по официальному GitHub Pack; справка Visme указывает 1 ГБ хранения для Starter",
+          "Экспорт Starter в JPG, PNG, PDF; не обещается полный Pro или доступ ко всем AI-функциям"
+        ],
+        "kz": [
+          "Ресми GitHub Pack бойынша Starter үш ай; Visme анықтамасында Starter үшін 1 ГБ қойма",
+          "Starter JPG, PNG, PDF экспорты; толық Pro немесе барлық AI мүмкіндіктеріне кепілдік жоқ"
+        ],
+        "en": [
+          "Three months of Starter per official GitHub Pack; Visme help lists 1 GB storage for Starter",
+          "Starter exports JPG, PNG, PDF; full Pro and all AI features are not promised"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "Откройте GitHub Student Developer Pack и найдите карточку Visme",
+          "Перейдите по ссылке получения предложения в карточке; следуйте инструкции партнёра",
+          "Убедитесь, что выбран Starter и стоимость льготного периода равна нулю, прежде чем вводить платёжные данные",
+          "Если ссылка не работает, обратитесь в поддержку Visme; перед окончанием проверьте продление и экспортируйте нужные работы"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "GitHub Student Developer Pack ашып, Visme карточкасын табыңыз",
+          "Карточкадағы ұсыныс сілтемесін ашып, серіктес нұсқаулығын орындаңыз",
+          "Төлем деректерін енгізбей тұрып Starter таңдалғанын және жеңілдік кезеңі тегін екенін тексеріңіз",
+          "Сілтеме істемесе Visme қолдауына жазыңыз; мерзім бітерде ұзартуды тексеріп, жұмыстарды экспорттаңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Open GitHub Student Developer Pack and find Visme",
+          "Follow the offer redemption link in the card and partner instructions",
+          "Verify Starter and zero promotional cost before entering payment details",
+          "If redemption fails contact Visme support; check renewal and export needed work before expiry"
+        ]
+      },
+      "provider": "Visme",
+      "order": 240,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/visme.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Successful activation for an individual account depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "asana-student",
+      "name": "Asana Starter",
+      "provider": "Asana",
+      "category": "study",
+      "kind": {
+        "ru": "Учебные инструменты",
+        "kz": "Оқу құралдары",
+        "en": "Study tools"
+      },
+      "color": "#F06A6A",
+      "url": "https://asana.com/industry/students",
+      "summary": {
+        "ru": "Starter на год для команды до 50 участников",
+        "kz": "50 адамға дейінгі топқа Starter бір жылға",
+        "en": "Starter for up to 50 users for one year"
+      },
+      "description": {
+        "ru": "Управление групповыми проектами и задачами. Бесплатный первый год, требуется карта и возможна платная подписка после окончания.",
+        "kz": "Топтық жобалар мен тапсырмаларды басқару. Бірінші жыл тегін, карта қажет, мерзім соңында ақылы жазылым болуы мүмкін.",
+        "en": "Manage group projects and tasks. First year free; card required and paid subscription may follow."
+      },
+      "priceNote": {
+        "ru": "12 месяцев бесплатно; затем платное продление",
+        "kz": "12 ай тегін; кейін ақылы ұзарту",
+        "en": "12 months free; paid renewal afterwards"
+      },
+      "includes": [
+        "Asana Starter",
+        "Tasks",
+        "Projects"
+      ],
+      "benefits": {
+        "ru": [
+          "До 50 пользователей Starter на 12 месяцев; полезно для дипломной команды и студенческих организаций",
+          "Обязательна карта, проверка Goodstack; после пробного периода возможно списание полной стоимости"
+        ],
+        "kz": [
+          "12 айға 50 пайдаланушыға дейін Starter; дипломдық топтар мен студенттік ұйымдарға пайдалы",
+          "Карта міндетті, Goodstack тексерісі; сынақ мерзімінен соң толық ақы алынуы мүмкін"
+        ],
+        "en": [
+          "Starter for up to 50 users for 12 months; useful for thesis teams and student organizations",
+          "Card required, Goodstack verification; full price may be charged after trial"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте Asana for Students и войдите или создайте аккаунт",
+          "Заполните заявку Goodstack, укажите университет и подтвердите обучение",
+          "После одобрения получите код и примените его на странице оформления Starter",
+          "Проверьте число мест, стоимость 0 и дату будущего списания до ввода карты",
+          "Перед окончанием льготы отмените платное продление, если не хотите оплачивать подписку"
+        ],
+        "kz": [
+          "Asana for Students ашып, кіріңіз немесе аккаунт жасаңыз",
+          "Goodstack өтінімін толтырып, университет пен оқу мәртебесін растаңыз",
+          "Мақұлданған соң кодты алып, Starter рәсімдеу бетінде қолданыңыз",
+          "Карта енгізбей тұрып орын санын, 0 бағасын және келесі төлем күнін тексеріңіз",
+          "Жазылымды төлемесеңіз, жеңілдік біткенге дейін ақылы ұзартуды тоқтатыңыз"
+        ],
+        "en": [
+          "Open Asana for Students and sign in or register",
+          "Complete Goodstack application and verify institution and enrolment",
+          "After approval obtain the code and apply it at Starter checkout",
+          "Check seats, zero price and next billing date before entering a card",
+          "Cancel paid renewal before the offer expires if you do not want a paid subscription"
+        ]
+      },
+      "order": 250,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/asana.svg",
+      "requirements": {
+        "ru": [
+          "Действующее обучение в подходящем учебном заведении",
+          "Подтверждение Goodstack и действующая банковская карта",
+          "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+        ],
+        "kz": [
+          "Талаптарға сай оқу орнында білім алу",
+          "Goodstack растауы және жарамды банк картасы",
+          "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+        ],
+        "en": [
+          "Current enrolment at an eligible institution",
+          "Goodstack verification and valid payment card",
+          "Successful activation for an individual account depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "category": "study",
+      "kind": {
+        "ru": "Учебные инструменты",
+        "kz": "Оқу құралдары",
+        "en": "Study tools"
+      },
+      "color": "#7C3AED",
+      "url": "https://obsidian.md/help/discounts",
+      "summary": {
+        "ru": "Скидка 40% на Sync и Publish",
+        "kz": "Sync және Publish қызметтеріне 40% жеңілдік",
+        "en": "40% off Sync and Publish"
+      },
+      "description": {
+        "ru": "Локальный редактор заметок бесплатен для всех. Студенческая скидка относится только к платным сервисам синхронизации и публикации.",
+        "kz": "Жергілікті жазба редакторы барлығына тегін. Студенттік жеңілдік тек ақылы синхрондау және жариялау қызметтеріне қатысты.",
+        "en": "Local notes app is free for everyone. Student discount applies only to paid sync and publishing services."
+      },
+      "price": "discount",
+      "priceNote": {
+        "ru": "40% скидка на платные дополнения",
+        "kz": "Ақылы қосымшаларға 40% жеңілдік",
+        "en": "40% off paid add-ons"
+      },
+      "includes": [
+        "Obsidian Sync",
+        "Obsidian Publish"
+      ],
+      "benefits": {
+        "ru": [
+          "40% на Sync и Publish; не суммируется с early bird pricing",
+          "Если нет учебной почты, можно отправить студенческий или выписку в поддержку с email аккаунта"
+        ],
+        "kz": [
+          "Sync және Publish-ке 40%; early bird бағасымен қосылмайды",
+          "Оқу поштасы болмаса, студенттік билет немесе үзіндіні аккаунт email-ымен қолдауға жіберуге болады"
+        ],
+        "en": [
+          "40% off Sync and Publish; cannot stack with early-bird pricing",
+          "If no academic email, send student ID or transcript to support with account email"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Создайте аккаунт Obsidian и откройте obsidian.md/account/billing",
+          "В разделе Billing → Discount выберите Apply и тип Education",
+          "Введите учебную почту и подтвердите ссылку из письма",
+          "При необходимости дождитесь ручной проверки; обычно до трёх рабочих дней",
+          "После одобрения проверьте скидку при покупке Sync или Publish и условия продления"
+        ],
+        "kz": [
+          "Obsidian аккаунтын жасап, obsidian.md/account/billing ашыңыз",
+          "Billing → Discount бөлімінде Apply және Education таңдаңыз",
+          "Оқу поштасын енгізіп, хаттағы сілтемені растаңыз",
+          "Қажет болса қолмен тексеруді күтіңіз; әдетте үш жұмыс күніне дейін",
+          "Мақұлдаудан кейін Sync немесе Publish сатып алуда жеңілдік пен ұзартуды тексеріңіз"
+        ],
+        "en": [
+          "Create an Obsidian account and open obsidian.md/account/billing",
+          "In Billing → Discount choose Apply and Education",
+          "Enter your academic email and verify the emailed link",
+          "If needed wait for manual review, typically up to three business days",
+          "After approval check the discount at Sync or Publish checkout and renewal terms"
+        ]
+      },
+      "provider": "Obsidian",
+      "order": 260,
+      "regions": [
+        "online"
+      ],
+      "logo": "logos/obsidian.svg",
+      "requirements": {
+        "ru": [
+          "Действующее обучение в подходящем учебном заведении",
+          "Учебная почта либо документы через поддержку",
+          "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+        ],
+        "kz": [
+          "Талаптарға сай оқу орнында білім алу",
+          "Оқу поштасы немесе қолдау арқылы құжаттар",
+          "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+        ],
+        "en": [
+          "Current enrolment at an eligible institution",
+          "Academic email or evidence via support",
+          "Successful activation for an individual account depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "datacamp",
+      "name": "DataCamp",
+      "category": "study",
+      "kind": {
+        "ru": "Онлайн-курсы",
+        "kz": "Онлайн курстар",
+        "en": "Online courses"
+      },
+      "color": "#03EF62",
+      "url": "https://www.datacamp.com/github-students",
+      "summary": {
+        "ru": "Курсы Python, SQL и анализа данных на 3 месяца",
+        "kz": "Python, SQL және деректер талдауы курстары 3 айға",
+        "en": "Python, SQL and data courses for 3 months"
+      },
+      "description": {
+        "ru": "Интерактивное обучение анализу данных, AI и программированию в браузере. Без карты и автоматической оплаты.",
+        "kz": "Браузерде деректер талдауы, AI және бағдарламалауды интерактивті оқу. Карта және автоматты төлем жоқ.",
+        "en": "Interactive data, AI and programming courses in the browser. No card or automatic charge."
+      },
+      "includes": [
+        "Python",
+        "SQL",
+        "R",
+        "Power BI",
+        "Data Science"
+      ],
+      "benefits": {
+        "ru": [
+          "3 месяца доступа к библиотеке курсов; однократно и только если нет действующей подписки DataCamp",
+          "Карта не требуется; по окончании доступ прекращается, прогресс сохраняется; покупка подписки добровольна"
+        ],
+        "kz": [
+          "Курс кітапханасына 3 ай; бір рет және белсенді DataCamp жазылымы болмаса",
+          "Карта қажет емес; мерзім соңында қолжетімділік тоқтап, прогресс сақталады; сатып алу ерікті"
+        ],
+        "en": [
+          "Three months of course-library access; once per user and only if not already subscribed",
+          "No card required; access ends and progress is retained; purchase is optional"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "Создайте DataCamp аккаунт с той же почтой, что в GitHub",
+          "Откройте GitHub Students на DataCamp и нажмите Start Free Trial",
+          "Свяжите аккаунты, разрешите авторизацию GitHub и завершите бесплатное оформление",
+          "Проверьте 3 месяца доступа и выберите курс; завершите нужные занятия до истечения срока"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "GitHub-тағы поштамен DataCamp аккаунтын жасаңыз",
+          "DataCamp GitHub Students ашып, Start Free Trial басыңыз",
+          "Аккаунттарды байланыстырып, GitHub авторизациясына рұқсат беріп, тегін рәсімдеуді аяқтаңыз",
+          "3 ай қолжетімділікті тексеріп, курс таңдаңыз; мерзім біткенге дейін қажет сабақтарды аяқтаңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Create a DataCamp account using the same email as GitHub",
+          "Open DataCamp GitHub Students and select Start Free Trial",
+          "Link accounts, authorize GitHub and complete free checkout",
+          "Confirm three months of access, pick a course and finish desired lessons before expiry"
+        ]
+      },
+      "provider": "DataCamp",
+      "order": 270,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/datacamp.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Successful activation for an individual account depends on provider verification"
+        ]
+      }
     }
   ]
 }
