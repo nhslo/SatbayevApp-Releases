@@ -1,0 +1,144 @@
+{
+  "id": "datacamp",
+  "name": "DataCamp",
+  "category": "study",
+  "kind": {
+    "ru": "Онлайн-курсы",
+    "kz": "Онлайн курстар",
+    "en": "Online courses"
+  },
+  "color": "#03EF62",
+  "url": "https://www.datacamp.com/github-students",
+  "sources": [
+    "https://www.datacamp.com/github-students",
+    "https://support.datacamp.com/en-us/articles/17598830-how-to-get-3-months-of-free-access-to-datacamp-with-github-student-benefits"
+  ],
+  "summary": {
+    "ru": "Курсы Python, SQL и анализа данных на 3 месяца",
+    "kz": "Python, SQL және деректер талдауы курстары 3 айға",
+    "en": "Python, SQL and data courses for 3 months"
+  },
+  "description": {
+    "ru": "Интерактивное обучение анализу данных, AI и программированию в браузере. Без карты и автоматической оплаты.",
+    "kz": "Браузерде деректер талдауы, AI және бағдарламалауды интерактивті оқу. Карта және автоматты төлем жоқ.",
+    "en": "Interactive data, AI and programming courses in the browser. No card or automatic charge."
+  },
+  "includes": [
+    "Python",
+    "SQL",
+    "R",
+    "Power BI",
+    "Data Science"
+  ],
+  "benefits": {
+    "ru": [
+      "3 месяца доступа к библиотеке курсов; однократно и только если нет действующей подписки DataCamp",
+      "Карта не требуется; по окончании доступ прекращается, прогресс сохраняется; покупка подписки добровольна"
+    ],
+    "kz": [
+      "Курс кітапханасына 3 ай; бір рет және белсенді DataCamp жазылымы болмаса",
+      "Карта қажет емес; мерзім соңында қолжетімділік тоқтап, прогресс сақталады; сатып алу ерікті"
+    ],
+    "en": [
+      "Three months of course-library access; once per user and only if not already subscribed",
+      "No card required; access ends and progress is retained; purchase is optional"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с подтверждённым статусом студента",
+      "Создайте DataCamp аккаунт с той же почтой, что в GitHub",
+      "Откройте GitHub Students на DataCamp и нажмите Start Free Trial",
+      "Свяжите аккаунты, разрешите авторизацию GitHub и завершите бесплатное оформление",
+      "Проверьте 3 месяца доступа и выберите курс; завершите нужные занятия до истечения срока"
+    ],
+    "kz": [
+      "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "GitHub-тағы поштамен DataCamp аккаунтын жасаңыз",
+      "DataCamp GitHub Students ашып, Start Free Trial басыңыз",
+      "Аккаунттарды байланыстырып, GitHub авторизациясына рұқсат беріп, тегін рәсімдеуді аяқтаңыз",
+      "3 ай қолжетімділікті тексеріп, курс таңдаңыз; мерзім біткенге дейін қажет сабақтарды аяқтаңыз"
+    ],
+    "en": [
+      "Sign in to GitHub with verified student status",
+      "Create a DataCamp account using the same email as GitHub",
+      "Open DataCamp GitHub Students and select Start Free Trial",
+      "Link accounts, authorize GitHub and complete free checkout",
+      "Confirm three months of access, pick a course and finish desired lessons before expiry"
+    ]
+  },
+  "duration": {
+    "ru": "3 месяца",
+    "kz": "3 ай",
+    "en": "3 months"
+  },
+  "renewal": {
+    "ru": "Повторная бесплатная активация не гарантирована",
+    "kz": "Қайта тегін белсендіруге кепілдік жоқ",
+    "en": "Repeat free redemption is not guaranteed"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "restrictions": {
+    "ru": [
+      "Только один раз на пользователя; не для действующих платных подписчиков"
+    ],
+    "kz": [
+      "Бір пайдаланушыға бір рет; белсенді ақылы жазылушыларға емес"
+    ],
+    "en": [
+      "One redemption per user; not for existing paid subscribers"
+    ]
+  },
+  "provider": "DataCamp",
+  "order": 270,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/datacamp.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Активный GitHub Student Developer Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

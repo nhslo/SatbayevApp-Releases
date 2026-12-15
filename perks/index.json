@@ -163,6 +163,66 @@
       "category": "dev",
       "order": 170,
       "path": "items/dev/1password.json"
+    },
+    {
+      "id": "datadog",
+      "category": "dev",
+      "order": 180,
+      "path": "items/dev/datadog.json"
+    },
+    {
+      "id": "sentry",
+      "category": "dev",
+      "order": 190,
+      "path": "items/dev/sentry.json"
+    },
+    {
+      "id": "new-relic",
+      "category": "dev",
+      "order": 200,
+      "path": "items/dev/new-relic.json"
+    },
+    {
+      "id": "sketch-education",
+      "category": "design",
+      "order": 210,
+      "path": "items/design/sketch-education.json"
+    },
+    {
+      "id": "icons8",
+      "category": "design",
+      "order": 220,
+      "path": "items/design/icons8.json"
+    },
+    {
+      "id": "iconscout",
+      "category": "design",
+      "order": 230,
+      "path": "items/design/iconscout.json"
+    },
+    {
+      "id": "visme",
+      "category": "design",
+      "order": 240,
+      "path": "items/design/visme.json"
+    },
+    {
+      "id": "asana-student",
+      "category": "study",
+      "order": 250,
+      "path": "items/study/asana-student.json"
+    },
+    {
+      "id": "obsidian",
+      "category": "study",
+      "order": 260,
+      "path": "items/study/obsidian.json"
+    },
+    {
+      "id": "datacamp",
+      "category": "study",
+      "order": 270,
+      "path": "items/study/datacamp.json"
     }
   ]
 }
