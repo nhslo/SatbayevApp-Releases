@@ -1,34 +1,30 @@
 {
   "id": "jetbrains-education",
   "order": 20,
-  "name": {
-    "ru": "Образовательная лицензия JetBrains",
-    "kz": "JetBrains білім беру лицензиясы",
-    "en": "JetBrains educational licence"
-  },
-  "provider": "JetBrains",
-  "kind": {
-    "ru": "Лицензия для студентов",
-    "kz": "Студенттік лицензия",
-    "en": "Student licence"
-  },
   "category": "dev",
   "regions": [
     "online"
   ],
+  "name": "JetBrains Student Pack",
+  "provider": "JetBrains",
   "price": "free",
+  "priceNote": {
+    "ru": "Бесплатно на год с ежегодным продлением",
+    "kz": "Бір жылға тегін, жыл сайын ұзартылады",
+    "en": "Free for a year, renewable every year"
+  },
   "color": "#000000",
   "logo": "logos/jetbrains.svg",
-  "url": "https://www.jetbrains.com/community/education/",
+  "url": "https://www.jetbrains.com/academy/student-pack/",
   "summary": {
-    "ru": "Все профессиональные IDE для учёбы",
-    "kz": "Оқуға арналған барлық кәсіби IDE",
-    "en": "Every professional IDE for your studies"
+    "ru": "Профессиональные IDE бесплатно на время учёбы",
+    "kz": "Оқу кезінде кәсіби IDE-лер тегін",
+    "en": "Professional IDEs free while you study"
   },
   "description": {
-    "ru": "Доступ к профессиональным инструментам разработки JetBrains для учёбы.",
-    "kz": "Оқуға арналған JetBrains кәсіби әзірлеу құралдарына қолжетімділік.",
-    "en": "Access to JetBrains professional development tools for your studies."
+    "ru": "Полные версии IDE JetBrains для учёбы и личных проектов: Java, Python, C++, веб, .NET, базы данных.",
+    "kz": "Оқу мен жеке жобаларға арналған JetBrains IDE-лерінің толық нұсқалары: Java, Python, C++, веб, .NET, дерекқорлар.",
+    "en": "Full versions of JetBrains IDEs for study and personal projects: Java, Python, C++, web, .NET and databases."
   },
   "includes": [
     "IntelliJ IDEA",
@@ -40,47 +36,111 @@
   ],
   "benefits": {
     "ru": [
-      "Лицензия на год с продлением, пока вы учитесь"
+      "10 IDE, инструменты .NET и курсы JetBrains Academy",
+      "Одну лицензию можно использовать на нескольких своих компьютерах",
+      "Скидка 40% на два года после выпуска"
     ],
     "kz": [
-      "Оқып жүргенде ұзартылатын бір жылдық лицензия"
+      "10 IDE, .NET құралдары және JetBrains Academy курстары",
+      "Бір лицензияны өзіңіздің бірнеше компьютеріңізде пайдалануға болады",
+      "Оқу бітіргеннен кейін екі жыл бойы 40% жеңілдік"
     ],
     "en": [
-      "A one-year licence, renewable while you study"
+      "10 IDEs, .NET tools and JetBrains Academy courses",
+      "One licence works on several of your own computers",
+      "40% off for two years after graduation"
     ]
   },
   "steps": {
     "ru": [
-      "Откройте страницу для студентов и нажмите «Apply now»",
-      "Подтвердите статус университетской почтой, документом или через GitHub Student Pack",
-      "Подтвердите письмо от JetBrains",
-      "Войдите в IDE тем же аккаунтом JetBrains"
+      "Откройте страницу Student Pack и нажмите «Apply»",
+      "Выберите способ проверки: учебная почта, карта ISIC/ITIC или GitHub",
+      "Подтвердите заявку по ссылке из письма и примите лицензию в JetBrains Account",
+      "Установите IDE и войдите в неё с тем же аккаунтом",
+      "Срок лицензии проверяйте в JetBrains Account"
     ],
     "kz": [
-      "Студенттерге арналған бетті ашып, «Apply now» басыңыз",
-      "Мәртебені университет поштасымен, құжатпен немесе GitHub Student Pack арқылы растаңыз",
-      "JetBrains хатын растаңыз",
-      "IDE-ге сол JetBrains аккаунтымен кіріңіз"
+      "Student Pack бетін ашып, «Apply» түймесін басыңыз",
+      "Тексеру тәсілін таңдаңыз: оқу поштасы, ISIC/ITIC картасы немесе GitHub",
+      "Өтінімді хаттағы сілтеме арқылы растап, JetBrains Account ішінде лицензияны қабылдаңыз",
+      "IDE орнатып, сол аккаунтпен кіріңіз",
+      "Лицензия мерзімін JetBrains Account ішінен тексеріңіз"
     ],
     "en": [
-      "Open the students page and press “Apply now”",
-      "Prove your status with your university email, a document or GitHub Student Pack",
-      "Confirm the email from JetBrains",
-      "Sign in to the IDE with the same JetBrains account"
+      "Open the Student Pack page and press “Apply”",
+      "Choose how to verify: university email, ISIC/ITIC card or GitHub",
+      "Confirm the request from the email link and accept the licence in your JetBrains Account",
+      "Install the IDE and sign in with the same account",
+      "Check the licence end date in your JetBrains Account"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты очных программ длительностью от одного года"
+    ],
+    "kz": [
+      "Ұзақтығы бір жылдан асатын күндізгі бағдарлама студенттері"
+    ],
+    "en": [
+      "Students on full-time programmes lasting at least one year"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Учебная почта, карта ISIC/ITIC или действующий GitHub Student Pack"
+    ],
+    "kz": [
+      "Оқу поштасы, ISIC/ITIC картасы немесе қолданыстағы GitHub Student Pack"
+    ],
+    "en": [
+      "University email, ISIC/ITIC card or an active GitHub Student Pack"
     ]
   },
   "requirements": {
     "ru": [
-      "Подтверждение обучения",
-      "Только для учёбы"
+      "Аккаунт JetBrains"
     ],
     "kz": [
-      "Оқуды растау",
-      "Тек оқу үшін"
+      "JetBrains аккаунты"
     ],
     "en": [
-      "Proof of enrolment",
-      "For learning only"
+      "A JetBrains Account"
     ]
-  }
+  },
+  "restrictions": {
+    "ru": [
+      "Только для некоммерческих проектов",
+      "JetBrains AI Pro входит только как пробный период"
+    ],
+    "kz": [
+      "Тек коммерциялық емес жобаларға арналған",
+      "JetBrains AI Pro тек сынақ мерзімі ретінде беріледі"
+    ],
+    "en": [
+      "Non-commercial projects only",
+      "JetBrains AI Pro is included only as a trial"
+    ]
+  },
+  "duration": {
+    "ru": "1 год",
+    "kz": "1 жыл",
+    "en": "1 year"
+  },
+  "renewal": {
+    "ru": "каждый год бесплатно; ссылка приходит на почту за две недели до конца",
+    "kz": "жыл сайын тегін; сілтеме мерзім аяқталардан екі апта бұрын поштаға келеді",
+    "en": "free every year; a link is emailed two weeks before the end date"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "confirmed"
+  },
+  "sources": [
+    "https://www.jetbrains.com/academy/student-pack/",
+    "https://sales.jetbrains.com/hc/en-gb/articles/207241195-Do-you-offer-free-educational-licenses-for-students-and-teachers",
+    "https://github.com/JetBrains/swot"
+  ],
+  "lastVerified": "2026-12-15"
 }

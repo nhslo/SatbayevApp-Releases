@@ -1,0 +1,129 @@
+{
+  "id": "educative",
+  "order": 360,
+  "category": "education",
+  "regions": [
+    "online"
+  ],
+  "name": {
+    "ru": "Educative для студентов",
+    "kz": "Студенттерге арналған Educative",
+    "en": "Educative for students"
+  },
+  "provider": "Educative",
+  "price": "free",
+  "priceNote": {
+    "ru": "6 месяцев бесплатно для выбранных курсов",
+    "kz": "Таңдалған курстар 6 айға тегін",
+    "en": "Selected courses free for 6 months"
+  },
+  "color": "#4951F5",
+  "logo": "logos/educative.svg",
+  "url": "https://www.educative.io/github-students",
+  "summary": {
+    "ru": "Более 70 текстовых курсов для разработчиков на 6 месяцев",
+    "kz": "Әзірлеушілерге арналған 70-тен астам мәтіндік курс 6 айға",
+    "en": "More than 70 text-based developer courses for 6 months"
+  },
+  "description": {
+    "ru": "Курсы с текстом и запуском кода в браузере: Python, веб-разработка, машинное обучение, подготовка к собеседованиям.",
+    "kz": "Мәтіні бар және кодты браузерде іске қосатын курстар: Python, веб-әзірлеу, машиналық оқыту, сұхбатқа дайындық.",
+    "en": "Courses you read, with code you run in the browser: Python, web development, machine learning and interview practice."
+  },
+  "benefits": {
+    "ru": [
+      "Более 70 курсов без оплаты",
+      "Скидка 30% на Standard, Premium и Premium Plus"
+    ],
+    "kz": [
+      "70-тен астам курс ақысыз",
+      "Standard, Premium және Premium Plus жоспарларына 30% жеңілдік"
+    ],
+    "en": [
+      "More than 70 courses at no cost",
+      "30% off Standard, Premium and Premium Plus"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте educative.io/github-students и войдите в аккаунт",
+      "Нажмите «Claim Offer» и подтвердите статус через GitHub",
+      "Бесплатные курсы появятся в разделе «My Courses»"
+    ],
+    "kz": [
+      "educative.io/github-students бетін ашып, аккаунтқа кіріңіз",
+      "«Claim Offer» түймесін басып, мәртебені GitHub арқылы растаңыз",
+      "Тегін курстар «My Courses» бөлімінде пайда болады"
+    ],
+    "en": [
+      "Open educative.io/github-students and sign in",
+      "Press “Claim Offer” and confirm your status through GitHub",
+      "The free courses appear under “My Courses”"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты с активным GitHub Student Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Pack бар студенттер"
+    ],
+    "en": [
+      "Students with an active GitHub Student Pack"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Статус подтверждается через GitHub"
+    ],
+    "kz": [
+      "Мәртебе GitHub арқылы расталады"
+    ],
+    "en": [
+      "Your status is confirmed through GitHub"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Аккаунт Educative"
+    ],
+    "kz": [
+      "Educative аккаунты"
+    ],
+    "en": [
+      "An Educative account"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Открыт только список курсов из предложения, не весь каталог"
+    ],
+    "kz": [
+      "Бүкіл каталог емес, тек ұсыныстағы курстар тізімі ашық"
+    ],
+    "en": [
+      "Only the courses in the offer are open, not the whole catalogue"
+    ]
+  },
+  "duration": {
+    "ru": "6 месяцев",
+    "kz": "6 ай",
+    "en": "6 months"
+  },
+  "renewal": {
+    "ru": "условия продления на сайте не описаны",
+    "kz": "ұзарту шарттары сайтта сипатталмаған",
+    "en": "the site does not describe renewal"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  },
+  "sources": [
+    "https://www.educative.io/github-students",
+    "https://www.educative.io/unlimited"
+  ],
+  "lastVerified": "2026-12-15"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "notion-education",
+  "order": 70,
+  "category": "productivity",
+  "regions": [
+    "online"
+  ],
+  "name": "Notion for Education",
+  "provider": "Notion",
+  "price": "free",
+  "priceNote": {
+    "ru": "Бесплатно; план Plus обычно стоит $10/мес.",
+    "kz": "Тегін; Plus жоспары әдетте айына $10 тұрады",
+    "en": "Free; the Plus plan normally costs $10/month"
+  },
+  "color": "#000000",
+  "logo": "logos/notion.svg",
+  "url": "https://www.notion.com/product/notion-for-education",
+  "summary": {
+    "ru": "План для конспектов и задач: 10 ГБ и история за 30 дней",
+    "kz": "Конспект пен тапсырмаға арналған жоспар: 10 ГБ, 30 күндік тарих",
+    "en": "A plan for notes and tasks: 10 GB and 30-day history"
+  },
+  "description": {
+    "ru": "Notion собирает конспекты, списки задач и таблицы в одном месте. Учебный план добавляет к бесплатному место для файлов, историю страниц и больше гостей.",
+    "kz": "Notion конспектілерді, тапсырмалар тізімін және кестелерді бір жерге жинайды. Оқу жоспары тегін жоспарға файлдарға орын, беттер тарихын және көбірек қонақ қосады.",
+    "en": "Notion keeps notes, task lists and tables in one place. The education plan adds file space, page history and more guests to the free plan."
+  },
+  "benefits": {
+    "ru": [
+      "10 ГБ для файлов",
+      "История страниц за 30 дней",
+      "До 100 гостей в рабочем пространстве"
+    ],
+    "kz": [
+      "Файлдарға 10 ГБ",
+      "30 күндік беттер тарихы",
+      "Жұмыс кеңістігінде 100 қонаққа дейін"
+    ],
+    "en": [
+      "10 GB of file storage",
+      "30-day page history",
+      "Up to 100 guests in the workspace"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Сделайте учебную почту основной в аккаунте Notion",
+      "На компьютере откройте Settings → Upgrade plan",
+      "Внизу нажмите «Get free education plan» и следуйте подсказкам",
+      "Проверьте в Settings, что план сменился на Education",
+      "Если почту не приняли, напишите в поддержку: студенческий билет Notion не принимает"
+    ],
+    "kz": [
+      "Notion аккаунтында оқу поштасын негізгі етіңіз",
+      "Компьютерде Settings → Upgrade plan ашыңыз",
+      "Төменде «Get free education plan» түймесін басып, нұсқауларды орындаңыз",
+      "Settings ішінде жоспардың Education болып өзгергенін тексеріңіз",
+      "Пошта қабылданбаса, қолдау қызметіне жазыңыз: Notion студенттік билетті қабылдамайды"
+    ],
+    "en": [
+      "Make your university email the main one in your Notion account",
+      "On a computer, open Settings → Upgrade plan",
+      "Press “Get free education plan” at the bottom and follow the prompts",
+      "Check in Settings that the plan has changed to Education",
+      "If the email is not accepted, write to support: Notion does not take student IDs"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты аккредитованных вузов из каталога WHED"
+    ],
+    "kz": [
+      "WHED каталогындағы аккредиттелген ЖОО студенттері"
+    ],
+    "en": [
+      "Students at accredited universities listed in WHED"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Учебная почта, подтверждение раз в год"
+    ],
+    "kz": [
+      "Оқу поштасы, жылына бір рет расталады"
+    ],
+    "en": [
+      "University email, confirmed once a year"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Рабочее пространство на бесплатном плане с одним участником"
+    ],
+    "kz": [
+      "Тегін жоспардағы, бір мүшесі бар жұмыс кеңістігі"
+    ],
+    "en": [
+      "A workspace on the Free plan with one member"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "После перехода на платный план вернуться на учебный нельзя",
+      "Одну учебную почту можно использовать один раз"
+    ],
+    "kz": [
+      "Ақылы жоспарға көшкеннен кейін оқу жоспарына қайтуға болмайды",
+      "Бір оқу поштасын бір рет қана қолдануға болады"
+    ],
+    "en": [
+      "After upgrading to a paid plan you cannot go back to the education plan",
+      "Each university email can be used only once"
+    ]
+  },
+  "duration": {
+    "ru": "пока вы учитесь и подтверждаете почту",
+    "kz": "оқып, поштаны растап жүрген кезде",
+    "en": "while you study and keep confirming your email"
+  },
+  "renewal": {
+    "ru": "раз в год по письму; без подтверждения включится бесплатный план",
+    "kz": "жылына бір рет хат арқылы; расталмаса, тегін жоспар қосылады",
+    "en": "once a year by email; without it you move to the Free plan"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  },
+  "sources": [
+    "https://www.notion.com/product/notion-for-education",
+    "https://www.notion.com/help/notion-for-education",
+    "https://www.notion.com/pricing"
+  ],
+  "lastVerified": "2026-12-15"
+}
