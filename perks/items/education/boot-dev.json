@@ -1,0 +1,136 @@
+{
+  "id": "boot-dev",
+  "order": 370,
+  "category": "education",
+  "regions": [
+    "online"
+  ],
+  "name": {
+    "ru": "Boot.dev для студентов",
+    "kz": "Студенттерге арналған Boot.dev",
+    "en": "Boot.dev for students"
+  },
+  "provider": "Boot.dev",
+  "price": "free",
+  "priceNote": {
+    "ru": "3 месяца бесплатно; обычно 3 999 ₸/мес. при оплате 47 999 ₸/год",
+    "kz": "3 ай тегін; әдетте жылына 47 999 ₸ төлесе айына 3 999 ₸",
+    "en": "Free for 3 months; normally ₸3,999/month billed ₸47,999/year"
+  },
+  "color": "#C9A227",
+  "logo": "logos/boot-dev.png",
+  "url": "https://education.github.com/pack",
+  "summary": {
+    "ru": "Бэкенд-разработка в формате игры на 3 месяца",
+    "kz": "Ойын түріндегі бэкенд әзірлеу курсы 3 айға",
+    "en": "Backend development taught as a game for 3 months"
+  },
+  "description": {
+    "ru": "Практические курсы по Python, Go, SQL, Linux и алгоритмам с заданиями, уровнями и проектами.",
+    "kz": "Тапсырмалары, деңгейлері және жобалары бар Python, Go, SQL, Linux және алгоритмдер бойынша практикалық курстар.",
+    "en": "Hands-on courses in Python, Go, SQL, Linux and algorithms with exercises, levels and projects."
+  },
+  "includes": [
+    "Python",
+    "Go",
+    "SQL",
+    "Linux"
+  ],
+  "benefits": {
+    "ru": [
+      "Интерактивные задания и проекты для портфолио"
+    ],
+    "kz": [
+      "Интерактивті тапсырмалар және портфолиоға арналған жобалар"
+    ],
+    "en": [
+      "Interactive exercises and portfolio projects"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте каталог GitHub Student Pack со своим аккаунтом и найдите Boot.dev",
+      "Перейдите по ссылке предложения и войдите в Boot.dev",
+      "Перед подтверждением проверьте сумму и условия продления",
+      "Проверьте дату окончания в настройках подписки"
+    ],
+    "kz": [
+      "Өз аккаунтыңызбен GitHub Student Pack каталогын ашып, Boot.dev табыңыз",
+      "Ұсыныс сілтемесіне өтіп, Boot.dev сайтына кіріңіз",
+      "Растамас бұрын соманы және ұзарту шарттарын тексеріңіз",
+      "Аяқталу күнін жазылым баптауларынан тексеріңіз"
+    ],
+    "en": [
+      "Open the GitHub Student Pack catalogue while signed in and find Boot.dev",
+      "Follow the offer link and sign in to Boot.dev",
+      "Before confirming, check the amount and renewal terms",
+      "Check the end date in your subscription settings"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты с активным GitHub Student Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Pack бар студенттер"
+    ],
+    "en": [
+      "Students with an active GitHub Student Pack"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Статус подтверждается через GitHub"
+    ],
+    "kz": [
+      "Мәртебе GitHub арқылы расталады"
+    ],
+    "en": [
+      "Your status is confirmed through GitHub"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Аккаунты GitHub и Boot.dev"
+    ],
+    "kz": [
+      "GitHub және Boot.dev аккаунттары"
+    ],
+    "en": [
+      "GitHub and Boot.dev accounts"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Нужна ли карта, открыто не указано"
+    ],
+    "kz": [
+      "Карта қажет пе, ашық көрсетілмеген"
+    ],
+    "en": [
+      "Whether a card is needed is not stated publicly"
+    ]
+  },
+  "duration": {
+    "ru": "3 месяца",
+    "kz": "3 ай",
+    "en": "3 months"
+  },
+  "renewal": {
+    "ru": "условия продления не опубликованы",
+    "kz": "ұзарту шарттары жарияланбаған",
+    "en": "renewal terms are not published"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  },
+  "sources": [
+    "https://education.github.com/pack",
+    "https://github.com/orgs/community/discussions/193652",
+    "https://www.boot.dev/pricing"
+  ],
+  "lastVerified": "2026-12-15"
+}

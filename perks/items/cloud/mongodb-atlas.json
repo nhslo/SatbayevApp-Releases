@@ -1,144 +1,144 @@
 {
   "id": "mongodb-atlas",
-  "name": "MongoDB Atlas",
-  "provider": "MongoDB",
+  "order": 250,
   "category": "cloud",
-  "kind": {
-    "ru": "Облачный сервис",
-    "kz": "Бұлттық сервис",
-    "en": "Cloud service"
-  },
-  "color": "#00684A",
-  "url": "https://www.mongodb.com/students",
-  "sources": [
-    "https://www.mongodb.com/students"
+  "regions": [
+    "online"
   ],
+  "name": {
+    "ru": "MongoDB для студентов",
+    "kz": "Студенттерге арналған MongoDB",
+    "en": "MongoDB for students"
+  },
+  "provider": "MongoDB",
+  "price": "free",
+  "priceNote": {
+    "ru": "Разовый кредит $50 и ваучер на экзамен, который обычно стоит $150",
+    "kz": "Бір реттік $50 кредит және әдетте $150 тұратын емтиханға ваучер",
+    "en": "One-time $50 credit and a voucher for an exam that normally costs $150"
+  },
+  "color": "#47A248",
+  "logo": "logos/mongodb.svg",
+  "url": "https://www.mongodb.com/students",
   "summary": {
-    "ru": "$50 кредитов на облачную базу данных",
-    "kz": "Бұлттық дерекқорға $50 кредит",
-    "en": "$50 cloud database credit"
+    "ru": "$50 на облачную базу данных и бесплатный экзамен",
+    "kz": "Бұлттық дерекқорға $50 және тегін емтихан",
+    "en": "$50 for a cloud database and a free exam"
   },
   "description": {
-    "ru": "Кредит для платных кластеров Atlas через GitHub Student Pack. Бесплатный кластер доступен и без льготы.",
-    "kz": "GitHub Student Pack арқылы ақылы Atlas кластерлеріне кредит. Тегін кластер жеңілдіксіз де бар.",
-    "en": "Credit for paid Atlas clusters via GitHub Student Pack. A free cluster is also available without the offer."
+    "ru": "Кредит для базы данных в облаке Atlas и ваучер на сертификационный экзамен. Для учебных проектов хватает и бесплатного кластера, кредит нужен для более мощного.",
+    "kz": "Atlas бұлтындағы дерекқорға кредит және сертификаттау емтиханына ваучер. Оқу жобаларына тегін кластер де жеткілікті, кредит қуаттырағына керек.",
+    "en": "Credit for a database in the Atlas cloud and a voucher for a certification exam. The free cluster is enough for coursework; the credit is for a bigger one."
   },
-  "priceNote": {
-    "ru": "$50 кредитов, не ежемесячно",
-    "kz": "$50 кредит, ай сайын емес",
-    "en": "$50 credit, not monthly"
-  },
-  "includes": [
-    "MongoDB Atlas"
-  ],
   "benefits": {
     "ru": [
-      "$50 на облачную базу данных; проверяйте срок ваучера при получении",
-      "Сертификация MongoDB — отдельное предложение с обязательным обучением и экзаменом"
+      "$50 на оплату кластеров Atlas",
+      "Ваучер на экзамен после курса подготовки в MongoDB University"
     ],
     "kz": [
-      "Бұлттық дерекқорға $50; ваучер мерзімін алған кезде тексеріңіз",
-      "MongoDB сертификаттауы — оқу мен емтихан қажет бөлек ұсыныс"
+      "Atlas кластерлерін төлеуге $50",
+      "MongoDB University дайындық курсынан кейін емтиханға ваучер"
     ],
     "en": [
-      "$50 for cloud database usage; check voucher expiry on redemption",
-      "MongoDB certification is a separate offer requiring coursework and an exam"
+      "$50 towards Atlas clusters",
+      "An exam voucher after a MongoDB University learning path"
     ]
   },
   "steps": {
     "ru": [
-      "Войдите в GitHub с одобренным студенческим статусом",
-      "Откройте MongoDB Student Pack и нажмите Sign in with GitHub",
-      "Разрешите проверку студенческого статуса и подтвердите получение льготы",
-      "Следуйте выданным инструкциям для Atlas credit; войдите в Atlas и проверьте баланс в Billing",
-      "Перед платным кластером проверьте карту, стоимость и срок кредита; удалите ненужные ресурсы"
+      "Создайте аккаунт Atlas на cloud.mongodb.com",
+      "Откройте mongodb.com/students и войдите через GitHub",
+      "Получите промокод, когда будете готовы его применить",
+      "В Atlas откройте Billing, привяжите карту или PayPal и введите код",
+      "Проверьте остаток кредита и настройте оповещение о расходах",
+      "Для экзамена пройдите курс на learn.mongodb.com и запросите ваучер на mongodb.com/students"
     ],
     "kz": [
-      "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
-      "MongoDB Student Pack ашып, Sign in with GitHub басыңыз",
-      "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
-      "Atlas credit нұсқауларын орындап, Atlas ішіне кіріп, Billing балансын тексеріңіз",
-      "Ақылы кластер алдында карта, баға және кредит мерзімін тексеріңіз; қажетсіз ресурстарды жойыңыз"
+      "cloud.mongodb.com сайтында Atlas аккаунтын жасаңыз",
+      "mongodb.com/students бетін ашып, GitHub арқылы кіріңіз",
+      "Қолдануға дайын болғанда промокод алыңыз",
+      "Atlas ішінде Billing ашып, карта немесе PayPal байланыстырыңыз да, кодты енгізіңіз",
+      "Кредит қалдығын тексеріп, шығын туралы ескерту орнатыңыз",
+      "Емтихан үшін learn.mongodb.com сайтында курстан өтіп, mongodb.com/students бетінде ваучер сұраңыз"
     ],
     "en": [
-      "Sign in to GitHub with approved student status",
-      "Open MongoDB Student Pack and choose Sign in with GitHub",
-      "Authorize student-status verification and confirm the offer",
-      "Follow the issued Atlas credit instructions; sign in to Atlas and check the Billing balance",
-      "Before a paid cluster check card, cost and expiry; remove unused resources"
-    ]
-  },
-  "duration": {
-    "ru": "Срок ваучера проверяется при активации",
-    "kz": "Ваучер мерзімі белсендіру кезінде тексеріледі",
-    "en": "Voucher expiry must be checked at redemption"
-  },
-  "renewal": {
-    "ru": "Повторная бесплатная активация не гарантирована",
-    "kz": "Қайта тегін қосылуға кепілдік берілмейді",
-    "en": "A second free redemption is not guaranteed"
-  },
-  "paymentRequired": "unknown",
-  "autoRenewal": "unknown",
-  "restrictions": {
-    "ru": [
-      "Не денежная выплата; платные кластеры могут начислять расходы после исчерпания кредита"
-    ],
-    "kz": [
-      "Ақша төлемі емес; кредит біткенде ақылы кластерлер шығын тудыруы мүмкін"
-    ],
-    "en": [
-      "Not cash; paid clusters may incur charges after credit is exhausted"
-    ]
-  },
-  "order": 150,
-  "regions": [
-    "online"
-  ],
-  "price": "free",
-  "logo": "logos/mongodb.svg",
-  "requirements": {
-    "ru": [
-      "Активный GitHub Student Developer Pack",
-      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
-    ],
-    "kz": [
-      "Белсенді GitHub Student Developer Pack",
-      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
-    ],
-    "en": [
-      "Active GitHub Student Developer Pack",
-      "Programme confirmed; Satbayev account eligibility is checked individually"
+      "Create an Atlas account at cloud.mongodb.com",
+      "Open mongodb.com/students and sign in with GitHub",
+      "Get the promo code when you are ready to use it",
+      "In Atlas open Billing, link a card or PayPal and enter the code",
+      "Check the credit balance and set up a spending alert",
+      "For the exam, finish a path at learn.mongodb.com and request the voucher at mongodb.com/students"
     ]
   },
   "eligibility": {
     "ru": [
-      "Активный GitHub Student Developer Pack",
-      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+      "Студенты с активным GitHub Student Pack"
     ],
     "kz": [
-      "Белсенді GitHub Student Developer Pack",
-      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+      "Белсенді GitHub Student Pack бар студенттер"
     ],
     "en": [
-      "Active GitHub Student Developer Pack",
-      "Programme confirmed; Satbayev account eligibility is checked individually"
+      "Students with an active GitHub Student Pack"
     ]
   },
   "verification": {
     "ru": [
-      "Авторизация через GitHub и проверка студенческого статуса"
+      "Статус подтверждается через GitHub"
     ],
     "kz": [
-      "GitHub арқылы кіру және студент мәртебесін тексеру"
+      "Мәртебе GitHub арқылы расталады"
     ],
     "en": [
-      "GitHub authorization and student-status check"
+      "Your status is confirmed through GitHub"
     ]
   },
-  "lastVerified": "2026-12-15",
+  "requirements": {
+    "ru": [
+      "Банковская карта или PayPal, чтобы получить кредит"
+    ],
+    "kz": [
+      "Кредит алу үшін банк картасы немесе PayPal"
+    ],
+    "en": [
+      "A bank card or PayPal to claim the credit"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Код действует 90 дней и применяется один раз к одной организации",
+      "Всё, что сверх кредита, спишется с карты",
+      "Пропущенный экзамен не компенсируют; перенести его можно не позже чем за 24 часа"
+    ],
+    "kz": [
+      "Код 90 күн жарамды және бір ұйымға бір рет қолданылады",
+      "Кредиттен асқан сома картадан алынады",
+      "Өткізіп алған емтихан өтелмейді; оны кемінде 24 сағат бұрын ауыстыруға болады"
+    ],
+    "en": [
+      "The code is valid for 90 days and works once for one organisation",
+      "Anything above the credit is charged to your card",
+      "A missed exam is not replaced; you can reschedule up to 24 hours ahead"
+    ]
+  },
+  "duration": {
+    "ru": "код нужно применить за 90 дней",
+    "kz": "кодты 90 күн ішінде қолдану керек",
+    "en": "apply the code within 90 days"
+  },
+  "renewal": {
+    "ru": "кредит даётся один раз, следующий ваучер после другого курса",
+    "kz": "кредит бір рет беріледі, келесі ваучер басқа курстан кейін",
+    "en": "the credit is given once; the next voucher comes after another path"
+  },
+  "paymentRequired": "yes",
+  "autoRenewal": "yes",
   "availability": {
     "kazakhstan": "conditional",
     "satbayev": "conditional"
-  }
+  },
+  "sources": [
+    "https://www.mongodb.com/students",
+    "https://learn.mongodb.com/pages/mongodb-associate-developer-exam"
+  ],
+  "lastVerified": "2026-12-15"
 }

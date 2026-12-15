@@ -11,43 +11,51 @@
       }
     },
     {
-      "id": "design",
-      "title": {
-        "ru": "Дизайн",
-        "kz": "Дизайн",
-        "en": "Design"
-      }
-    },
-    {
-      "id": "engineering",
-      "title": {
-        "ru": "Инженерия",
-        "kz": "Инженерия",
-        "en": "Engineering"
-      }
-    },
-    {
-      "id": "study",
-      "title": {
-        "ru": "Учёба",
-        "kz": "Оқу",
-        "en": "Study"
-      }
-    },
-    {
       "id": "cloud",
       "title": {
-        "ru": "Облако",
-        "kz": "Бұлт",
-        "en": "Cloud"
+        "ru": "Облако и домены",
+        "kz": "Бұлт және домендер",
+        "en": "Cloud & domains"
+      }
+    },
+    {
+      "id": "design",
+      "title": {
+        "ru": "Дизайн и проектирование",
+        "kz": "Дизайн және жобалау",
+        "en": "Design & CAD"
+      }
+    },
+    {
+      "id": "productivity",
+      "title": {
+        "ru": "Учёба и организация",
+        "kz": "Оқу және жоспарлау",
+        "en": "Study & planning"
+      }
+    },
+    {
+      "id": "education",
+      "title": {
+        "ru": "Курсы и экзамены",
+        "kz": "Курстар мен емтихандар",
+        "en": "Courses & exams"
+      }
+    },
+    {
+      "id": "research",
+      "title": {
+        "ru": "Библиотека и наука",
+        "kz": "Кітапхана және ғылым",
+        "en": "Library & research"
       }
     },
     {
       "id": "entertainment",
       "title": {
-        "ru": "Развлечения",
-        "kz": "Ойын-сауық",
-        "en": "Entertainment"
+        "ru": "Музыка и видео",
+        "kz": "Музыка және видео",
+        "en": "Music & video"
       }
     }
   ],
@@ -58,14 +66,6 @@
         "ru": "Онлайн",
         "kz": "Онлайн",
         "en": "Online"
-      }
-    },
-    {
-      "id": "almaty",
-      "title": {
-        "ru": "В Алматы",
-        "kz": "Алматыда",
-        "en": "In Almaty"
       }
     }
   ],
@@ -84,9 +84,9 @@
     },
     {
       "id": "microsoft-365-education",
-      "category": "study",
+      "category": "productivity",
       "order": 30,
-      "path": "items/study/microsoft-365-education.json"
+      "path": "items/productivity/microsoft-365-education.json"
     },
     {
       "id": "figma-education",
@@ -96,9 +96,9 @@
     },
     {
       "id": "autodesk-education",
-      "category": "engineering",
+      "category": "design",
       "order": 50,
-      "path": "items/engineering/autodesk-education.json"
+      "path": "items/design/autodesk-education.json"
     },
     {
       "id": "azure-for-students",
@@ -108,248 +108,224 @@
     },
     {
       "id": "notion-education",
-      "category": "study",
+      "category": "productivity",
       "order": 70,
-      "path": "items/study/notion-education.json"
+      "path": "items/productivity/notion-education.json"
     },
     {
-      "id": "github-pro",
-      "category": "dev",
+      "id": "ieee-xplore",
+      "category": "research",
       "order": 80,
-      "path": "items/dev/github-pro.json"
+      "path": "items/research/ieee-xplore.json"
     },
     {
-      "id": "github-codespaces",
-      "category": "dev",
+      "id": "scopus",
+      "category": "research",
       "order": 90,
-      "path": "items/dev/github-codespaces.json"
+      "path": "items/research/scopus.json"
+    },
+    {
+      "id": "web-of-science",
+      "category": "research",
+      "order": 100,
+      "path": "items/research/web-of-science.json"
+    },
+    {
+      "id": "lan-library",
+      "category": "research",
+      "order": 110,
+      "path": "items/research/lan-library.json"
+    },
+    {
+      "id": "ipr-smart",
+      "category": "research",
+      "order": 120,
+      "path": "items/research/ipr-smart.json"
+    },
+    {
+      "id": "wiley",
+      "category": "research",
+      "order": 130,
+      "path": "items/research/wiley.json"
+    },
+    {
+      "id": "epigraph",
+      "category": "research",
+      "order": 140,
+      "path": "items/research/epigraph.json"
+    },
+    {
+      "id": "overleaf-student",
+      "category": "research",
+      "order": 170,
+      "path": "items/research/overleaf-student.json"
+    },
+    {
+      "id": "obsidian",
+      "category": "productivity",
+      "order": 180,
+      "path": "items/productivity/obsidian.json"
+    },
+    {
+      "id": "asana-student",
+      "category": "productivity",
+      "order": 190,
+      "path": "items/productivity/asana-student.json"
+    },
+    {
+      "id": "1password",
+      "category": "productivity",
+      "order": 200,
+      "path": "items/productivity/1password.json"
     },
     {
       "id": "termius",
       "category": "dev",
-      "order": 100,
+      "order": 210,
       "path": "items/dev/termius.json"
-    },
-    {
-      "id": "browserstack",
-      "category": "dev",
-      "order": 110,
-      "path": "items/dev/browserstack.json"
     },
     {
       "id": "bootstrap-studio",
       "category": "dev",
-      "order": 120,
+      "order": 220,
       "path": "items/dev/bootstrap-studio.json"
+    },
+    {
+      "id": "browserstack",
+      "category": "dev",
+      "order": 230,
+      "path": "items/dev/browserstack.json"
     },
     {
       "id": "testmu-ai",
       "category": "dev",
-      "order": 130,
+      "order": 240,
       "path": "items/dev/testmu-ai.json"
-    },
-    {
-      "id": "heroku",
-      "category": "cloud",
-      "order": 140,
-      "path": "items/cloud/heroku.json"
     },
     {
       "id": "mongodb-atlas",
       "category": "cloud",
-      "order": 150,
+      "order": 250,
       "path": "items/cloud/mongodb-atlas.json"
+    },
+    {
+      "id": "heroku",
+      "category": "cloud",
+      "order": 260,
+      "path": "items/cloud/heroku.json"
     },
     {
       "id": "camber",
       "category": "cloud",
-      "order": 160,
+      "order": 270,
       "path": "items/cloud/camber.json"
-    },
-    {
-      "id": "1password",
-      "category": "dev",
-      "order": 170,
-      "path": "items/dev/1password.json"
     },
     {
       "id": "datadog",
       "category": "dev",
-      "order": 180,
+      "order": 280,
       "path": "items/dev/datadog.json"
     },
     {
       "id": "sentry",
       "category": "dev",
-      "order": 190,
+      "order": 290,
       "path": "items/dev/sentry.json"
     },
     {
       "id": "new-relic",
       "category": "dev",
-      "order": 200,
+      "order": 300,
       "path": "items/dev/new-relic.json"
     },
     {
       "id": "sketch-education",
       "category": "design",
-      "order": 210,
+      "order": 310,
       "path": "items/design/sketch-education.json"
     },
     {
       "id": "icons8",
       "category": "design",
-      "order": 220,
+      "order": 320,
       "path": "items/design/icons8.json"
     },
     {
       "id": "iconscout",
       "category": "design",
-      "order": 230,
+      "order": 330,
       "path": "items/design/iconscout.json"
     },
     {
       "id": "visme",
       "category": "design",
-      "order": 240,
+      "order": 340,
       "path": "items/design/visme.json"
     },
     {
-      "id": "asana-student",
-      "category": "study",
-      "order": 250,
-      "path": "items/study/asana-student.json"
-    },
-    {
-      "id": "obsidian",
-      "category": "study",
-      "order": 260,
-      "path": "items/study/obsidian.json"
-    },
-    {
       "id": "datacamp",
-      "category": "study",
-      "order": 270,
-      "path": "items/study/datacamp.json"
+      "category": "education",
+      "order": 350,
+      "path": "items/education/datacamp.json"
     },
     {
       "id": "educative",
-      "category": "study",
-      "order": 280,
-      "path": "items/study/educative.json"
+      "category": "education",
+      "order": 360,
+      "path": "items/education/educative.json"
     },
     {
       "id": "boot-dev",
-      "category": "study",
-      "order": 290,
-      "path": "items/study/boot-dev.json"
-    },
-    {
-      "id": "codedex",
-      "category": "study",
-      "order": 300,
-      "path": "items/study/codedex.json"
+      "category": "education",
+      "order": 370,
+      "path": "items/education/boot-dev.json"
     },
     {
       "id": "master-dev",
-      "category": "study",
-      "order": 310,
-      "path": "items/study/master-dev.json"
+      "category": "education",
+      "order": 380,
+      "path": "items/education/master-dev.json"
     },
     {
       "id": "scrimba",
-      "category": "study",
-      "order": 320,
-      "path": "items/study/scrimba.json"
+      "category": "education",
+      "order": 390,
+      "path": "items/education/scrimba.json"
     },
     {
-      "id": "mongodb-certification",
-      "category": "study",
-      "order": 330,
-      "path": "items/study/mongodb-certification.json"
+      "id": "codedex",
+      "category": "education",
+      "order": 400,
+      "path": "items/education/codedex.json"
     },
     {
       "id": "microsoft-certification",
-      "category": "study",
-      "order": 340,
-      "path": "items/study/microsoft-certification.json"
-    },
-    {
-      "id": "overleaf-student",
-      "category": "study",
-      "order": 350,
-      "path": "items/study/overleaf-student.json"
-    },
-    {
-      "id": "ieee-xplore",
-      "category": "study",
-      "order": 360,
-      "path": "items/study/ieee-xplore.json"
-    },
-    {
-      "id": "scopus",
-      "category": "study",
-      "order": 370,
-      "path": "items/study/scopus.json"
-    },
-    {
-      "id": "web-of-science",
-      "category": "study",
-      "order": 380,
-      "path": "items/study/web-of-science.json"
-    },
-    {
-      "id": "wiley",
-      "category": "study",
-      "order": 390,
-      "path": "items/study/wiley.json"
-    },
-    {
-      "id": "reaxys",
-      "category": "study",
-      "order": 400,
-      "path": "items/study/reaxys.json"
-    },
-    {
-      "id": "ipr-smart",
-      "category": "study",
-      "order": 410,
-      "path": "items/study/ipr-smart.json"
-    },
-    {
-      "id": "lan-library",
-      "category": "study",
+      "category": "education",
       "order": 420,
-      "path": "items/study/lan-library.json"
-    },
-    {
-      "id": "epigraph",
-      "category": "study",
-      "order": 430,
-      "path": "items/study/epigraph.json"
+      "path": "items/education/microsoft-certification.json"
     },
     {
       "id": "name-com",
-      "category": "dev",
-      "order": 440,
-      "path": "items/dev/name-com.json"
+      "category": "cloud",
+      "order": 430,
+      "path": "items/cloud/name-com.json"
     },
     {
       "id": "dot-tech",
-      "category": "dev",
-      "order": 450,
-      "path": "items/dev/dot-tech.json"
+      "category": "cloud",
+      "order": 440,
+      "path": "items/cloud/dot-tech.json"
     },
     {
       "id": "spotify-student",
       "category": "entertainment",
-      "order": 460,
+      "order": 450,
       "path": "items/entertainment/spotify-student.json"
     },
     {
       "id": "youtube-student",
       "category": "entertainment",
-      "order": 470,
+      "order": 460,
       "path": "items/entertainment/youtube-student.json"
     }
   ]

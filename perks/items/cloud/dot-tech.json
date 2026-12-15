@@ -1,0 +1,132 @@
+{
+  "id": "dot-tech",
+  "order": 440,
+  "category": "cloud",
+  "regions": [
+    "online"
+  ],
+  "name": {
+    "ru": "Домен .TECH",
+    "kz": ".TECH домені",
+    "en": ".TECH domain"
+  },
+  "provider": ".TECH",
+  "price": "free",
+  "priceNote": {
+    "ru": "Первый год бесплатно",
+    "kz": "Бірінші жыл тегін",
+    "en": "First year free"
+  },
+  "color": "#262626",
+  "logo": "logos/dot-tech.svg",
+  "url": "https://get.tech/github-student-developer-pack",
+  "summary": {
+    "ru": "Домен в зоне .tech на год",
+    "kz": ".tech аймағындағы домен бір жылға",
+    "en": "A .tech domain for a year"
+  },
+  "description": {
+    "ru": "Короткий адрес для портфолио, хакатона или стартапа. Подойдёт, если домен от Name.com уже занят под другой проект.",
+    "kz": "Портфолиоға, хакатонға немесе стартапқа арналған қысқа мекенжай. Name.com домені басқа жобаға кеткен болса, ыңғайлы.",
+    "en": "A short address for a portfolio, hackathon or startup. Handy if your Name.com domain is already used for another project."
+  },
+  "benefits": {
+    "ru": [
+      "Один стандартный домен .tech"
+    ],
+    "kz": [
+      "Бір стандартты .tech домені"
+    ],
+    "en": [
+      "One standard .tech domain"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте страницу предложения и найдите свободное имя",
+      "Добавьте домен в корзину и перейдите к оформлению",
+      "Подтвердите аккаунт GitHub и проверьте, что к оплате $0",
+      "В аккаунте проверьте дату и цену продления",
+      "Если проверка не проходит, напишите на support@get.tech"
+    ],
+    "kz": [
+      "Ұсыныс бетін ашып, бос атауды табыңыз",
+      "Доменді себетке қосып, рәсімдеуге өтіңіз",
+      "GitHub аккаунтын растап, төлем $0 екенін тексеріңіз",
+      "Аккаунттан ұзарту күні мен бағасын тексеріңіз",
+      "Тексеру өтпесе, support@get.tech мекенжайына жазыңыз"
+    ],
+    "en": [
+      "Open the offer page and search for a free name",
+      "Add the domain to your cart and go to checkout",
+      "Verify your GitHub account and check that the total is $0",
+      "Check the renewal date and price in your account",
+      "If verification fails, write to support@get.tech"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты с активным GitHub Student Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Pack бар студенттер"
+    ],
+    "en": [
+      "Students with an active GitHub Student Pack"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Статус подтверждается через GitHub при оформлении"
+    ],
+    "kz": [
+      "Рәсімдеу кезінде мәртебе GitHub арқылы расталады"
+    ],
+    "en": [
+      "Your status is confirmed through GitHub at checkout"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Аккаунт на get.tech"
+    ],
+    "kz": [
+      "get.tech сайтындағы аккаунт"
+    ],
+    "en": [
+      "An account on get.tech"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Цена второго года на странице не указана"
+    ],
+    "kz": [
+      "Екінші жылдың бағасы бетте көрсетілмеген"
+    ],
+    "en": [
+      "The page does not give the price of the second year"
+    ]
+  },
+  "duration": {
+    "ru": "1 год",
+    "kz": "1 жыл",
+    "en": "1 year"
+  },
+  "renewal": {
+    "ru": "платно, по цене регистратора",
+    "kz": "ақылы, тіркеуші бағасымен",
+    "en": "paid, at the registrar's price"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  },
+  "sources": [
+    "https://get.tech/github-student-developer-pack",
+    "https://get.tech/legal"
+  ],
+  "lastVerified": "2026-12-15"
+}
