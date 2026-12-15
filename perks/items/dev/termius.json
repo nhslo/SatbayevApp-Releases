@@ -1,0 +1,139 @@
+{
+  "id": "termius",
+  "name": "Termius",
+  "provider": "Termius",
+  "category": "dev",
+  "kind": {
+    "ru": "Инструмент разработки",
+    "kz": "Әзірлеу құралы",
+    "en": "Developer tool"
+  },
+  "color": "#000000",
+  "url": "https://termius.com/education",
+  "sources": [
+    "https://termius.com/education"
+  ],
+  "summary": {
+    "ru": "Termius Pro и Team на время учёбы",
+    "kz": "Оқу кезінде Termius Pro және Team",
+    "en": "Termius Pro and Team while studying"
+  },
+  "description": {
+    "ru": "SSH-клиент для управления серверами с синхронизацией между устройствами.",
+    "kz": "Құрылғылар арасында синхрондалатын сервер басқаруға арналған SSH клиенті.",
+    "en": "SSH client for server management with cross-device sync."
+  },
+  "includes": [
+    "SSH",
+    "SFTP",
+    "Termius Pro",
+    "Termius Team"
+  ],
+  "benefits": {
+    "ru": [
+      "Функции Pro и Team при активном GitHub Student Pack",
+      "Доступ с Windows, macOS, Linux, Android и iOS"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Pack кезінде Pro және Team мүмкіндіктері",
+      "Windows, macOS, Linux, Android және iOS жүйелерінде қолжетімді"
+    ],
+    "en": [
+      "Pro and Team features with active GitHub Student Pack",
+      "Available on Windows, macOS, Linux, Android and iOS"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с одобренным студенческим статусом",
+      "На странице Termius Education нажмите Link your GitHub account",
+      "Разрешите проверку студенческого статуса и подтвердите получение льготы",
+      "Установите Termius и войдите тем же аккаунтом; проверьте план"
+    ],
+    "kz": [
+      "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "Termius Education бетінде Link your GitHub account батырмасын басыңыз",
+      "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
+      "Termius орнатып, сол аккаунтпен кіріп, жоспарды тексеріңіз"
+    ],
+    "en": [
+      "Sign in to GitHub with approved student status",
+      "On Termius Education choose Link your GitHub account",
+      "Authorize student-status verification and confirm the offer",
+      "Install Termius, sign in with the same account and check the plan"
+    ]
+  },
+  "duration": {
+    "ru": "Пока сохраняется студенческий статус",
+    "kz": "Студент мәртебесі сақталғанша",
+    "en": "While student eligibility remains valid"
+  },
+  "renewal": {
+    "ru": "Продлите студенческий статус GitHub; проверьте льготу у партнёра",
+    "kz": "GitHub студент мәртебесін ұзартып, серіктестегі жеңілдікті тексеріңіз",
+    "en": "Renew GitHub student status and check the partner entitlement"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "restrictions": {
+    "ru": [
+      "Действуют условия сервиса; платные дополнения не включены автоматически"
+    ],
+    "kz": [
+      "Сервис шарттары қолданылады; ақылы қосымшалар автоматты түрде кірмейді"
+    ],
+    "en": [
+      "Service terms apply; paid extras are not automatically included"
+    ]
+  },
+  "order": 100,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/termius.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Авторизация через GitHub и проверка студенческого статуса"
+    ],
+    "kz": [
+      "GitHub арқылы кіру және студент мәртебесін тексеру"
+    ],
+    "en": [
+      "GitHub authorization and student-status check"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

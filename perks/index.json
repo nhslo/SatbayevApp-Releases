@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "categories": [
     {
       "id": "dev",
@@ -103,6 +103,66 @@
       "category": "study",
       "order": 70,
       "path": "items/study/notion-education.json"
+    },
+    {
+      "id": "github-pro",
+      "category": "dev",
+      "order": 80,
+      "path": "items/dev/github-pro.json"
+    },
+    {
+      "id": "github-codespaces",
+      "category": "dev",
+      "order": 90,
+      "path": "items/dev/github-codespaces.json"
+    },
+    {
+      "id": "termius",
+      "category": "dev",
+      "order": 100,
+      "path": "items/dev/termius.json"
+    },
+    {
+      "id": "browserstack",
+      "category": "dev",
+      "order": 110,
+      "path": "items/dev/browserstack.json"
+    },
+    {
+      "id": "bootstrap-studio",
+      "category": "dev",
+      "order": 120,
+      "path": "items/dev/bootstrap-studio.json"
+    },
+    {
+      "id": "testmu-ai",
+      "category": "dev",
+      "order": 130,
+      "path": "items/dev/testmu-ai.json"
+    },
+    {
+      "id": "heroku",
+      "category": "cloud",
+      "order": 140,
+      "path": "items/cloud/heroku.json"
+    },
+    {
+      "id": "mongodb-atlas",
+      "category": "cloud",
+      "order": 150,
+      "path": "items/cloud/mongodb-atlas.json"
+    },
+    {
+      "id": "camber",
+      "category": "cloud",
+      "order": 160,
+      "path": "items/cloud/camber.json"
+    },
+    {
+      "id": "1password",
+      "category": "dev",
+      "order": 170,
+      "path": "items/dev/1password.json"
     }
   ]
 }
