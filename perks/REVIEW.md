@@ -1,5 +1,9 @@
 # Проверка предложений
 
+## Полный аудит — 2026-12-15
+
+Актуальное состояние каталога описано в [AUDIT_REPORT.md](AUDIT_REPORT.md): источники, противоречия, убранные карточки и то, что осталось проверить лично. Записи ниже сохранены как история; при расхождении верен отчёт.
+
 ## Партия 1 — 2026-12-15
 
 Добавлены 10 карточек: GitHub Pro, GitHub Codespaces, Termius, BrowserStack, Bootstrap Studio, TestMu AI (LambdaTest), Heroku, MongoDB Atlas, Camber, 1Password.

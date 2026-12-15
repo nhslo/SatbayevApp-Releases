@@ -1,0 +1,142 @@
+{
+  "id": "ipr-smart",
+  "order": 120,
+  "category": "research",
+  "regions": [
+    "online"
+  ],
+  "name": "IPR SMART",
+  "provider": "IPR SMART",
+  "price": "free",
+  "priceNote": {
+    "ru": "Бесплатно в сети университета",
+    "kz": "Университет желісінде тегін",
+    "en": "Free on the university network"
+  },
+  "color": "#FF8906",
+  "logo": "logos/ipr-smart.svg",
+  "url": "https://library.satbayev.university/ru/resources",
+  "summary": {
+    "ru": "Учебники и монографии на русском языке",
+    "kz": "Орыс тіліндегі оқулықтар мен монографиялар",
+    "en": "Textbooks and monographs in Russian"
+  },
+  "description": {
+    "ru": "Электронная библиотека на русском языке: учебники, монографии и журналы по программам вузов.",
+    "kz": "Орыс тіліндегі электрондық кітапхана: ЖОО бағдарламалары бойынша оқулықтар, монографиялар және журналдар.",
+    "en": "A Russian-language electronic library with textbooks, monographs and journals for university courses."
+  },
+  "includes": {
+    "ru": [
+      "Учебники",
+      "Монографии",
+      "Журналы"
+    ],
+    "kz": [
+      "Оқулықтар",
+      "Монографиялар",
+      "Журналдар"
+    ],
+    "en": [
+      "Textbooks",
+      "Monographs",
+      "Journals"
+    ]
+  },
+  "benefits": {
+    "ru": [
+      "Чтение изданий, на которые подписан университет"
+    ],
+    "kz": [
+      "Университет жазылған басылымдарды оқу"
+    ],
+    "en": [
+      "Read the titles the university subscribes to"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Подключитесь к сети университета на кампусе",
+      "Откройте www.iprbookshop.ru и проверьте, открываются ли издания",
+      "Если сайт просит вход, получите данные в библиотеке: lib@satbayev.university"
+    ],
+    "kz": [
+      "Кампуста университет желісіне қосылыңыз",
+      "www.iprbookshop.ru сайтын ашып, басылымдардың ашылатынын тексеріңіз",
+      "Сайт кіруді сұраса, деректерді кітапханадан алыңыз: lib@satbayev.university"
+    ],
+    "en": [
+      "Connect to the university network on campus",
+      "Open www.iprbookshop.ru and check whether publications open",
+      "If the site asks you to sign in, get the details from the library: lib@satbayev.university"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты и сотрудники Satbayev University"
+    ],
+    "kz": [
+      "Satbayev University студенттері мен қызметкерлері"
+    ],
+    "en": [
+      "Satbayev University students and staff"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "По сети университета или через библиотеку"
+    ],
+    "kz": [
+      "Университет желісі немесе кітапхана арқылы"
+    ],
+    "en": [
+      "Through the university network or the library"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Подключение к сети университета"
+    ],
+    "kz": [
+      "Университет желісіне қосылу"
+    ],
+    "en": [
+      "A connection to the university network"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Доступна только часть каталога, купленная университетом",
+      "Инструкция по ссылке библиотеки не открывалась 15.12.2026"
+    ],
+    "kz": [
+      "Каталогтың университет сатып алған бөлігі ғана қолжетімді",
+      "Кітапхана сілтемесіндегі нұсқаулық 15.12.2026 ашылмады"
+    ],
+    "en": [
+      "Only the part of the catalogue bought by the university is open",
+      "The guide linked by the library did not open on 15.12.2026"
+    ]
+  },
+  "duration": {
+    "ru": "пока действует подписка университета",
+    "kz": "университет жазылымы күшінде тұрғанда",
+    "en": "while the university subscription is active"
+  },
+  "renewal": {
+    "ru": "подписку продлевает университет",
+    "kz": "жазылымды университет ұзартады",
+    "en": "the university renews the subscription"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "confirmed"
+  },
+  "sources": [
+    "https://library.satbayev.university/ru/resources",
+    "https://www.iprbookshop.ru/"
+  ],
+  "lastVerified": "2026-12-15"
+}

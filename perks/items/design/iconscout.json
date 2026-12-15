@@ -1,63 +1,125 @@
 {
   "id": "iconscout",
-  "name": "IconScout",
+  "order": 330,
   "category": "design",
-  "kind": {
-    "ru": "Дизайн",
-    "kz": "Дизайн",
-    "en": "Design"
-  },
-  "color": "#0092E4",
-  "url": "https://iconscout.com/github-students",
-  "sources": [
-    "https://iconscout.com/github-students",
-    "https://help.iconscout.com/how-can-i-get-a-student-plan"
+  "regions": [
+    "online"
   ],
+  "name": {
+    "ru": "IconScout для студентов",
+    "kz": "Студенттерге арналған IconScout",
+    "en": "IconScout for students"
+  },
+  "provider": "IconScout",
+  "price": "free",
+  "priceNote": {
+    "ru": "Бесплатно на 1 год",
+    "kz": "1 жылға тегін",
+    "en": "Free for 1 year"
+  },
+  "color": "#00C6FF",
+  "logo": "logos/iconscout.color.svg",
+  "url": "https://iconscout.com/github-students",
   "summary": {
-    "ru": "60 премиальных иконок ежемесячно на год",
-    "kz": "Бір жыл бойы айына 60 премиум белгіше",
-    "en": "60 premium icons per month for one year"
+    "ru": "60 премиум-иконок в месяц на год",
+    "kz": "Бір жыл бойы айына 60 премиум иконка",
+    "en": "60 premium icons a month for a year"
   },
   "description": {
-    "ru": "Коллекция иконок для учебных презентаций и интерфейсов; действует только на выбранных авторов.",
-    "kz": "Оқу презентациялары мен интерфейстерге белгішелер жинағы; тек таңдалған авторлар.",
-    "en": "Icon collection for coursework and interfaces; selected contributors only."
+    "ru": "Каталог иконок, иллюстраций и 3D-графики. По льготе премиум-иконки доступны от выбранных авторов, бесплатная часть каталога без ограничений.",
+    "kz": "Иконкалар, иллюстрациялар және 3D графика каталогы. Жеңілдік бойынша премиум иконкалар таңдалған авторлардан беріледі, каталогтың тегін бөлігі шектеусіз.",
+    "en": "A catalogue of icons, illustrations and 3D graphics. The perk covers premium icons from selected contributors; the free part of the catalogue is unlimited."
   },
-  "includes": [
-    "Premium icons"
-  ],
-  "benefits": {
+  "includes": {
     "ru": [
-      "60 премиальных иконок в месяц, 12 месяцев; предложение не распространяется на весь каталог 3D, Lottie и иллюстраций"
+      "Иконки",
+      "Unicons Pro"
     ],
     "kz": [
-      "12 ай бойы айына 60 премиум белгіше; бүкіл 3D, Lottie және иллюстрация каталогына таралмайды"
+      "Иконкалар",
+      "Unicons Pro"
     ],
     "en": [
-      "60 premium icons monthly for 12 months; not the entire 3D, Lottie or illustration catalogue"
+      "Icons",
+      "Unicons Pro"
+    ]
+  },
+  "benefits": {
+    "ru": [
+      "60 премиум-иконок в месяц от выбранных авторов",
+      "Бесплатные иконки, иллюстрации и 3D без лимита"
+    ],
+    "kz": [
+      "Таңдалған авторлардан айына 60 премиум иконка",
+      "Тегін иконкалар, иллюстрациялар және 3D шектеусіз"
+    ],
+    "en": [
+      "60 premium icons a month from selected contributors",
+      "Unlimited free icons, illustrations and 3D assets"
     ]
   },
   "steps": {
     "ru": [
-      "Войдите в GitHub с подтверждённым статусом студента",
-      "Откройте IconScout GitHub Students и начните активацию через GitHub",
-      "Разрешите проверку статуса и завершите оформление предложения",
-      "Проверьте Student Plan в аккаунте и выбирайте ресурсы включённых авторов",
-      "Перед скачиванием проверьте доступный остаток и лицензию"
+      "Откройте iconscout.com/github-students и нажмите «Sign up with GitHub»",
+      "Войдите в GitHub, после этого план включится автоматически",
+      "Проверьте в аккаунте план для студентов и остаток скачиваний",
+      "Если план не появился, напишите на support@iconscout.com"
     ],
     "kz": [
-      "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
-      "IconScout GitHub Students ашып, GitHub арқылы белсендіруді бастаңыз",
-      "Мәртебені тексеруге рұқсат беріп, ұсынысты рәсімдеуді аяқтаңыз",
-      "Аккаунтта Student Plan тексеріп, қамтылған авторлардың ресурстарын таңдаңыз",
-      "Жүктемей тұрып қалдық пен лицензияны тексеріңіз"
+      "iconscout.com/github-students бетін ашып, «Sign up with GitHub» түймесін басыңыз",
+      "GitHub-қа кіріңіз, содан кейін жоспар автоматты түрде қосылады",
+      "Аккаунттан студенттік жоспарды және жүктеу қалдығын тексеріңіз",
+      "Жоспар шықпаса, support@iconscout.com мекенжайына жазыңыз"
     ],
     "en": [
-      "Sign in to GitHub with verified student status",
-      "Open IconScout GitHub Students and start GitHub redemption",
-      "Authorize status verification and complete the redemption",
-      "Check Student Plan and select assets from included contributors",
-      "Check remaining quota and licence before downloading"
+      "Open iconscout.com/github-students and press “Sign up with GitHub”",
+      "Log in to GitHub; the plan then switches on automatically",
+      "Check the student plan and remaining downloads in your account",
+      "If the plan does not appear, write to support@iconscout.com"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты с активным GitHub Student Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Pack бар студенттер"
+    ],
+    "en": [
+      "Students with an active GitHub Student Pack"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Статус подтверждается через GitHub"
+    ],
+    "kz": [
+      "Мәртебе GitHub арқылы расталады"
+    ],
+    "en": [
+      "Your status is confirmed through GitHub"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Аккаунт GitHub"
+    ],
+    "kz": [
+      "GitHub аккаунты"
+    ],
+    "en": [
+      "A GitHub account"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Премиум-иллюстрации и 3D в льготу не входят"
+    ],
+    "kz": [
+      "Премиум иллюстрациялар мен 3D жеңілдікке кірмейді"
+    ],
+    "en": [
+      "Premium illustrations and 3D are not included"
     ]
   },
   "duration": {
@@ -66,72 +128,19 @@
     "en": "1 year"
   },
   "renewal": {
-    "ru": "Повторная бесплатная активация не гарантирована",
-    "kz": "Қайта тегін белсендіруге кепілдік жоқ",
-    "en": "Repeat free redemption is not guaranteed"
+    "ru": "условия продления на сайте не описаны",
+    "kz": "ұзарту шарттары сайтта сипатталмаған",
+    "en": "the site does not describe renewal"
   },
   "paymentRequired": "unknown",
   "autoRenewal": "unknown",
-  "restrictions": {
-    "ru": [
-      "Только выбранные премиальные иконки; не универсальная подписка на все ресурсы"
-    ],
-    "kz": [
-      "Тек таңдалған премиум белгішелер; барлық ресурстарға жазылым емес"
-    ],
-    "en": [
-      "Selected premium icons only; not an all-assets subscription"
-    ]
-  },
-  "provider": "IconScout",
-  "order": 230,
-  "regions": [
-    "online"
-  ],
-  "price": "free",
-  "logo": "logos/iconscout.svg",
-  "requirements": {
-    "ru": [
-      "Активный GitHub Student Developer Pack",
-      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
-    ],
-    "kz": [
-      "Белсенді GitHub Student Developer Pack",
-      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
-    ],
-    "en": [
-      "Active GitHub Student Developer Pack",
-      "Successful activation for an individual account depends on provider verification"
-    ]
-  },
-  "eligibility": {
-    "ru": [
-      "Активный GitHub Student Developer Pack",
-      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
-    ],
-    "kz": [
-      "Белсенді GitHub Student Developer Pack",
-      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
-    ],
-    "en": [
-      "Active GitHub Student Developer Pack",
-      "Successful activation for an individual account depends on provider verification"
-    ]
-  },
-  "verification": {
-    "ru": [
-      "Активный GitHub Student Developer Pack"
-    ],
-    "kz": [
-      "Белсенді GitHub Student Developer Pack"
-    ],
-    "en": [
-      "Active GitHub Student Developer Pack"
-    ]
-  },
-  "lastVerified": "2026-12-15",
   "availability": {
     "kazakhstan": "conditional",
     "satbayev": "conditional"
-  }
+  },
+  "sources": [
+    "https://iconscout.com/github-students",
+    "https://help.iconscout.com/how-can-i-get-a-student-plan"
+  ],
+  "lastVerified": "2026-12-15"
 }

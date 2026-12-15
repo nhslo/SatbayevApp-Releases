@@ -1,141 +1,135 @@
 {
   "id": "camber",
-  "name": "Camber",
-  "provider": "Camber",
+  "order": 270,
   "category": "cloud",
-  "kind": {
-    "ru": "Облачный сервис",
-    "kz": "Бұлттық сервис",
-    "en": "Cloud service"
-  },
-  "color": "#334155",
-  "url": "https://www.cambercloud.com/github-student-pack",
-  "sources": [
-    "https://www.cambercloud.com/github-student-pack",
-    "https://education.github.com/pack?tag=Cloud"
+  "regions": [
+    "online"
   ],
+  "name": {
+    "ru": "Camber для студентов",
+    "kz": "Студенттерге арналған Camber",
+    "en": "Camber for students"
+  },
+  "provider": "Camber",
+  "price": "free",
+  "priceNote": {
+    "ru": "Бесплатно, пока вы учитесь",
+    "kz": "Оқып жүрген кезде тегін",
+    "en": "Free while you study"
+  },
+  "color": "#3DA8FF",
+  "logo": "logos/camber.svg",
+  "url": "https://www.cambercloud.com/github-student-pack",
   "summary": {
-    "ru": "Облачные вычисления и AI для исследований",
-    "kz": "Зерттеулерге бұлттық есептеу және AI",
-    "en": "Cloud compute and AI for research"
+    "ru": "40 часов облачных вычислений в месяц для анализа данных",
+    "kz": "Деректерді талдауға айына 40 сағат бұлттық есептеу",
+    "en": "40 hours of cloud computing a month for data analysis"
   },
   "description": {
-    "ru": "Студенческий план для анализа данных, научного кода и запуска вычислений в облаке.",
-    "kz": "Деректер талдауы, ғылыми код және бұлтта есептеулер жүргізуге студенттік жоспар.",
-    "en": "Student plan for data analysis, scientific code and cloud compute."
+    "ru": "Среда для расчётов и анализа данных в облаке с ИИ-помощником Nova. Подходит для задач, которые не тянет ноутбук.",
+    "kz": "Nova ЖИ көмекшісі бар, есептеулер мен деректерді талдауға арналған бұлттық орта. Ноутбук көтере алмайтын тапсырмаларға қолайлы.",
+    "en": "A cloud environment for computing and data analysis with the Nova AI assistant. It suits tasks too heavy for a laptop."
   },
-  "includes": [
-    "Camber Student",
-    "Nova"
-  ],
   "benefits": {
     "ru": [
-      "40 часов вычислений, 50 ГБ хранения и 50 сообщений агента ежемесячно по текущему GitHub Pack",
-      "Тип вычислений и дополнительные GPU-квоты проверяйте в аккаунте"
+      "40 часов вычислений в месяц",
+      "50 ГБ хранилища",
+      "50 сообщений ИИ-помощнику в месяц"
     ],
     "kz": [
-      "Қазіргі GitHub Pack бойынша айына 40 есептеу сағаты, 50 ГБ сақтау және агенттің 50 хабарламасы",
-      "Есептеу түрін және қосымша GPU квоталарын аккаунттан тексеріңіз"
+      "Айына 40 сағат есептеу",
+      "50 ГБ сақтау орны",
+      "ЖИ көмекшісіне айына 50 хабарлама"
     ],
     "en": [
-      "40 compute hours, 50 GB storage and 50 agent messages monthly per current GitHub Pack",
-      "Check compute types and any extra GPU quotas in your account"
+      "40 compute hours a month",
+      "50 GB of storage",
+      "50 messages to the AI assistant a month"
     ]
   },
   "steps": {
     "ru": [
-      "Войдите в GitHub с одобренным студенческим статусом",
-      "На странице Camber GitHub Student Pack нажмите Sign-up with GitHub",
-      "Разрешите проверку студенческого статуса и подтвердите получение льготы",
-      "Проверьте название плана, срок и условия оплаты в аккаунте до использования",
-      "Создайте учебный проект, загрузите данные без персональных сведений и проверьте квоты перед запуском"
+      "Откройте страницу Camber для студентов и нажмите «Sign-up with GitHub»",
+      "Разрешите проверить статус студента",
+      "В настройках аккаунта убедитесь, что включён план для студентов",
+      "Если план не включился, напишите на info@cambercloud.com"
     ],
     "kz": [
-      "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
-      "Camber GitHub Student Pack бетінде Sign-up with GitHub басыңыз",
-      "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
-      "Пайдаланар алдында аккаунттағы жоспар атауын, мерзімін және төлем шарттарын тексеріңіз",
-      "Оқу жобасын жасап, дербес мәліметсіз деректерді жүктеп, іске қосар алдында квотаны тексеріңіз"
+      "Camber-дің студенттер бетін ашып, «Sign-up with GitHub» түймесін басыңыз",
+      "Студент мәртебесін тексеруге рұқсат беріңіз",
+      "Аккаунт баптауларында студенттік жоспар қосылғанына көз жеткізіңіз",
+      "Жоспар қосылмаса, info@cambercloud.com мекенжайына жазыңыз"
     ],
     "en": [
-      "Sign in to GitHub with approved student status",
-      "On Camber GitHub Student Pack choose Sign-up with GitHub",
-      "Authorize student-status verification and confirm the offer",
-      "Check the plan name, expiry and billing terms in your account before use",
-      "Create a study project, upload non-personal data and review quotas before running"
-    ]
-  },
-  "duration": {
-    "ru": "Пока сохраняется студенческий статус",
-    "kz": "Студент мәртебесі сақталғанша",
-    "en": "While student eligibility remains valid"
-  },
-  "renewal": {
-    "ru": "Продлите студенческий статус GitHub; проверьте льготу у партнёра",
-    "kz": "GitHub студент мәртебесін ұзартып, серіктестегі жеңілдікті тексеріңіз",
-    "en": "Renew GitHub student status and check the partner entitlement"
-  },
-  "paymentRequired": "unknown",
-  "autoRenewal": "unknown",
-  "restrictions": {
-    "ru": [
-      "Действуют условия сервиса; платные дополнения не включены автоматически"
-    ],
-    "kz": [
-      "Сервис шарттары қолданылады; ақылы қосымшалар автоматты түрде кірмейді"
-    ],
-    "en": [
-      "Service terms apply; paid extras are not automatically included"
-    ]
-  },
-  "order": 160,
-  "regions": [
-    "online"
-  ],
-  "price": "free",
-  "logo": "logos/camber.svg",
-  "requirements": {
-    "ru": [
-      "Активный GitHub Student Developer Pack",
-      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
-    ],
-    "kz": [
-      "Белсенді GitHub Student Developer Pack",
-      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
-    ],
-    "en": [
-      "Active GitHub Student Developer Pack",
-      "Programme confirmed; Satbayev account eligibility is checked individually"
+      "Open the Camber students page and press “Sign-up with GitHub”",
+      "Allow the student status check",
+      "In your account settings make sure the student plan is on",
+      "If it is not, write to info@cambercloud.com"
     ]
   },
   "eligibility": {
     "ru": [
-      "Активный GitHub Student Developer Pack",
-      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+      "Студенты с активным GitHub Student Pack"
     ],
     "kz": [
-      "Белсенді GitHub Student Developer Pack",
-      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+      "Белсенді GitHub Student Pack бар студенттер"
     ],
     "en": [
-      "Active GitHub Student Developer Pack",
-      "Programme confirmed; Satbayev account eligibility is checked individually"
+      "Students with an active GitHub Student Pack"
     ]
   },
   "verification": {
     "ru": [
-      "Авторизация через GitHub и проверка студенческого статуса"
+      "Статус подтверждается через GitHub"
     ],
     "kz": [
-      "GitHub арқылы кіру және студент мәртебесін тексеру"
+      "Мәртебе GitHub арқылы расталады"
     ],
     "en": [
-      "GitHub authorization and student-status check"
+      "Your status is confirmed through GitHub"
     ]
   },
-  "lastVerified": "2026-12-15",
+  "requirements": {
+    "ru": [
+      "Аккаунт GitHub"
+    ],
+    "kz": [
+      "GitHub аккаунты"
+    ],
+    "en": [
+      "A GitHub account"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Нужна ли карта и что будет сверх лимита, на сайте не указано"
+    ],
+    "kz": [
+      "Карта қажет пе және лимиттен асса не болатыны сайтта көрсетілмеген"
+    ],
+    "en": [
+      "The site does not say whether a card is needed or what happens above the limits"
+    ]
+  },
+  "duration": {
+    "ru": "пока активен GitHub Student Pack",
+    "kz": "GitHub Student Pack белсенді кезде",
+    "en": "while your GitHub Student Pack is active"
+  },
+  "renewal": {
+    "ru": "вместе со статусом GitHub Education",
+    "kz": "GitHub Education мәртебесімен бірге",
+    "en": "together with your GitHub Education status"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
   "availability": {
     "kazakhstan": "conditional",
     "satbayev": "conditional"
-  }
+  },
+  "sources": [
+    "https://www.cambercloud.com/github-student-pack",
+    "https://education.github.com/pack"
+  ],
+  "lastVerified": "2026-12-15"
 }

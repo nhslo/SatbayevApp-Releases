@@ -1,0 +1,135 @@
+{
+  "id": "asana-student",
+  "order": 190,
+  "category": "productivity",
+  "regions": [
+    "online"
+  ],
+  "name": {
+    "ru": "Asana для студентов",
+    "kz": "Студенттерге арналған Asana",
+    "en": "Asana for students"
+  },
+  "provider": "Asana",
+  "price": "free",
+  "priceNote": {
+    "ru": "12 месяцев бесплатно, затем $10,99/мес. за человека при оплате за год",
+    "kz": "12 ай тегін, кейін жылдық төлеммен әр адамға айына $10,99",
+    "en": "Free for 12 months, then $10.99/month per user billed annually"
+  },
+  "color": "#F06A6A",
+  "logo": "logos/asana.svg",
+  "url": "https://asana.com/industry/students",
+  "summary": {
+    "ru": "План Starter для командных проектов на 12 месяцев",
+    "kz": "Командалық жобаларға арналған Starter жоспары 12 айға",
+    "en": "Starter plan for team projects for 12 months"
+  },
+  "description": {
+    "ru": "Доска задач, сроки и диаграмма Ганта для курсовых и стартапов. Первый год бесплатный, но при оформлении нужна банковская карта.",
+    "kz": "Курстық жұмыстар мен стартаптарға арналған тапсырмалар тақтасы, мерзімдер және Гант диаграммасы. Бірінші жыл тегін, бірақ рәсімдегенде банк картасы қажет.",
+    "en": "Task boards, deadlines and a Gantt chart for coursework and startups. The first year is free, but you need a bank card at checkout."
+  },
+  "benefits": {
+    "ru": [
+      "До 50 участников в рабочем пространстве",
+      "После льготы: $131,88/год за человека или $13,49 помесячно"
+    ],
+    "kz": [
+      "Жұмыс кеңістігінде 50 қатысушыға дейін",
+      "Жеңілдіктен кейін: әр адамға жылына $131,88 немесе ай сайын $13,49"
+    ],
+    "en": [
+      "Up to 50 members in the workspace",
+      "Afterwards: $131.88/year per user, or $13.49 month to month"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Зарегистрируйтесь на asana.com с учебной почтой и укажите роль студента",
+      "На странице для студентов нажмите «Apply» и заполните анкету Goodstack",
+      "Загрузите студенческий, справку или квитанцию об оплате обучения",
+      "После одобрения получите код в консоли администратора и введите его при оформлении",
+      "Проверьте, что к оплате $0, и запишите дату продления, чтобы вовремя отменить подписку"
+    ],
+    "kz": [
+      "asana.com сайтында оқу поштасымен тіркеліп, студент рөлін көрсетіңіз",
+      "Студенттер бетінде «Apply» басып, Goodstack сауалнамасын толтырыңыз",
+      "Студенттік билетті, анықтаманы немесе оқу ақысының түбіртегін жүктеңіз",
+      "Мақұлданған соң әкімші консолінен код алып, рәсімдеу кезінде енгізіңіз",
+      "Төлем $0 екенін тексеріп, жазылымды уақытында тоқтату үшін ұзарту күнін жазып алыңыз"
+    ],
+    "en": [
+      "Sign up at asana.com with your university email and give your role as student",
+      "On the students page press “Apply” and fill in the Goodstack form",
+      "Upload a student ID, enrolment letter or tuition receipt",
+      "Once approved, get the code in the admin console and enter it at checkout",
+      "Check that the total is $0 and note the renewal date so you can cancel in time"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты вузов от 18 лет, программа действует по всему миру"
+    ],
+    "kz": [
+      "18 жастан асқан ЖОО студенттері, бағдарлама бүкіл әлемде жұмыс істейді"
+    ],
+    "en": [
+      "University students aged 18 or over; the programme is worldwide"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Goodstack: документ за текущий семестр или последние 6 месяцев"
+    ],
+    "kz": [
+      "Goodstack: ағымдағы семестрдің немесе соңғы 6 айдың құжаты"
+    ],
+    "en": [
+      "Goodstack: a document from the current term or the last 6 months"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Аккаунт Asana и банковская карта"
+    ],
+    "kz": [
+      "Asana аккаунты және банк картасы"
+    ],
+    "en": [
+      "An Asana account and a bank card"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Через 12 месяцев подписка станет платной, если её не отменить"
+    ],
+    "kz": [
+      "Тоқтатпасаңыз, 12 айдан кейін жазылым ақылы болады"
+    ],
+    "en": [
+      "After 12 months the subscription becomes paid unless you cancel"
+    ]
+  },
+  "duration": {
+    "ru": "12 месяцев",
+    "kz": "12 ай",
+    "en": "12 months"
+  },
+  "renewal": {
+    "ru": "автоматически по полной цене",
+    "kz": "толық бағамен автоматты түрде",
+    "en": "automatic at full price"
+  },
+  "paymentRequired": "yes",
+  "autoRenewal": "yes",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "conditional"
+  },
+  "sources": [
+    "https://asana.com/industry/students",
+    "https://asana.com/pricing"
+  ],
+  "lastVerified": "2026-12-15"
+}

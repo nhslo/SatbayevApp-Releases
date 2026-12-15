@@ -1,158 +1,136 @@
 {
   "id": "spotify-student",
-  "name": "Spotify Premium Student",
-  "provider": "Spotify",
-  "color": "#1DB954",
-  "kind": {
-    "ru": "Студенческая подписка",
-    "kz": "Студенттік жазылым",
-    "en": "Student subscription"
-  },
+  "order": 450,
   "category": "entertainment",
-  "url": "https://www.spotify.com/kz-ru/student/",
-  "sources": [
-    "https://www.spotify.com/kz-ru/student/",
-    "https://support.spotify.com/kz-ru/article/premium-student/",
-    "https://support.spotify.com/kz-ru/article/renew-student-discount/",
-    "https://www.spotify.com/kz-en/premium/",
-    "https://www.spotify.com/kz-en/student/"
+  "regions": [
+    "online"
   ],
-  "summary": {
-    "ru": "Premium для студентов за $2,49 в месяц",
-    "kz": "Студенттерге Premium айына $2,49",
-    "en": "Student Premium for $2.49/month"
+  "name": {
+    "ru": "Spotify Premium для студентов",
+    "kz": "Студенттерге арналған Spotify Premium",
+    "en": "Spotify Premium Student"
   },
-  "description": {
-    "ru": "Музыка без рекламы и офлайн-прослушивание по студенческому тарифу Казахстана. Требуется подтверждение SheerID.",
-    "kz": "Қазақстандағы студенттік тарифпен жарнамасыз музыка және офлайн тыңдау. SheerID растауы қажет.",
-    "en": "Ad-free music and offline listening under Kazakhstan's student plan. SheerID verification required."
-  },
+  "provider": "Spotify",
   "price": "discount",
   "priceNote": {
-    "ru": "$2,49/мес. вместо $4,99 (Казахстан)",
-    "kz": "$4,99 орнына $2,49/ай (Қазақстан)",
-    "en": "$2.49/mo vs $4.99 (Kazakhstan)"
+    "ru": "$2,49/мес. для Казахстана, первый месяц бесплатно",
+    "kz": "Қазақстан үшін айына $2,49, бірінші ай тегін",
+    "en": "$2.49/month in Kazakhstan, first month free"
   },
-  "includes": [
-    "Ad-free music",
-    "Offline listening"
-  ],
+  "color": "#1ED760",
+  "logo": "logos/spotify.svg",
+  "url": "https://www.spotify.com/kz-ru/student/",
+  "summary": {
+    "ru": "Музыка без рекламы: $2,49/мес. вместо $4,99",
+    "kz": "Жарнамасыз музыка: айына $4,99 орнына $2,49",
+    "en": "Ad-free music: $2.49/month instead of $4.99"
+  },
+  "description": {
+    "ru": "Обычный план Premium для одного человека вдвое дешевле: треки без рекламы, в любом порядке и без интернета.",
+    "kz": "Бір адамға арналған кәдімгі Premium жоспары екі есе арзан: тректер жарнамасыз, кез келген ретпен және интернетсіз.",
+    "en": "The regular one-person Premium plan at half price: music without ads, in any order and offline."
+  },
   "benefits": {
     "ru": [
-      "$2,49 вместо $4,99 в месяц по казахстанской странице; первый месяц бесплатно только для подходящих новых пользователей Premium",
-      "Проверка каждые 12 месяцев, максимум четыре года; без повторной проверки переход на обычную цену",
-      "Оплата через оператора или другого посредника не поддерживается; используйте доступный местный способ оплаты"
+      "Экономия $2,50 в месяц, или $30 за год"
     ],
     "kz": [
-      "Қазақстан беті бойынша айына $4,99 орнына $2,49; бірінші ай тек талапқа сай жаңа Premium пайдаланушыларына тегін",
-      "Әр 12 ай сайын тексеру, ең көбі төрт жыл; қайта тексерусіз қалыпты бағаға өтеді",
-      "Оператор немесе басқа делдал арқылы төлем қолдау таппайды; қолжетімді жергілікті төлем әдісін қолданыңыз"
+      "Айына $2,50 немесе жылына $30 үнем"
     ],
     "en": [
-      "$2.49 instead of $4.99 monthly on Kazakhstan page; free first month only for eligible new Premium users",
-      "Verify every 12 months, up to four years; without reverification switches to standard price",
-      "Carrier or third-party billing unsupported; use an available local payment method"
+      "You save $2.50 a month, or $30 a year"
     ]
   },
   "steps": {
     "ru": [
-      "Войдите в Spotify на казахстанской странице Student",
-      "Заполните форму SheerID и найдите Satbayev University; если вуз отсутствует, льгота недоступна",
-      "Подтвердите обучение через портал вуза или документ; дождитесь результата по email",
-      "Примените скидку к аккаунту и выберите местный способ оплаты, проверьте сумму",
-      "Ежегодно подтверждайте статус либо отмените подписку до перехода на полную цену"
+      "Откройте spotify.com/kz-ru/student и войдите в свой аккаунт",
+      "Пройдите проверку SheerID: укажите университет, при запросе загрузите документ",
+      "Добавьте карту и проверьте цену до подтверждения",
+      "Через 12 месяцев подтвердите статус снова",
+      "Отменить подписку можно в любой момент на странице аккаунта"
     ],
     "kz": [
-      "Қазақстандық Spotify Student бетінде аккаунтқа кіріңіз",
-      "SheerID нысанын толтырып, Satbayev University табыңыз; ЖОО болмаса жеңілдік қолжетімсіз",
-      "Оқуды ЖОО порталы немесе құжат арқылы растап, email нәтижесін күтіңіз",
-      "Жеңілдікті аккаунтқа қолданып, жергілікті төлем әдісін таңдаңыз, соманы тексеріңіз",
-      "Мәртебені жыл сайын растаңыз немесе толық бағаға өтпей жазылымды тоқтатыңыз"
+      "spotify.com/kz-ru/student бетін ашып, аккаунтыңызға кіріңіз",
+      "SheerID тексеруінен өтіңіз: университетті көрсетіп, сұралса құжат жүктеңіз",
+      "Картаны қосып, растамас бұрын бағаны тексеріңіз",
+      "12 айдан кейін мәртебені қайта растаңыз",
+      "Жазылымды аккаунт бетінде кез келген уақытта тоқтатуға болады"
     ],
     "en": [
-      "Sign in on Kazakhstan's Spotify Student page",
-      "Complete SheerID and find Satbayev University; if missing, the discount is unavailable",
-      "Verify enrolment via school portal or document; await email result",
-      "Apply discount to the account and choose a local payment method; verify amount",
-      "Reverify annually or cancel before conversion to full price"
+      "Open spotify.com/kz-ru/student and log in",
+      "Complete the SheerID check: enter your university and upload a document if asked",
+      "Add a card and check the price before you confirm",
+      "Verify your status again after 12 months",
+      "You can cancel at any time on your account page"
     ]
   },
-  "requirements": {
-    "ru": [
-      "Возраст старше 18 лет по казахстанской странице; аккредитованный вуз в SheerID",
-      "Активация конкретного аккаунта Satbayev не проверена",
-      "Поддерживаемый способ оплаты"
-    ],
-    "kz": [
-      "Қазақстан беті бойынша 18 жастан асқан; SheerID тізіміндегі аккредиттелген ЖОО",
-      "Нақты Satbayev аккаунтын белсендіру тексерілмеген",
-      "Қолдау көрсетілетін төлем әдісі"
-    ],
-    "en": [
-      "Over 18 per Kazakhstan page; accredited institution in SheerID",
-      "Individual Satbayev account redemption has not been tested",
-      "Supported payment method"
-    ]
-  },
-  "duration": {
-    "ru": "12 месяцев на одну проверку, до 4 лет",
-    "kz": "Бір тексеруге 12 ай, 4 жылға дейін",
-    "en": "12 months per verification, up to 4 years"
-  },
-  "renewal": {
-    "ru": "Ежегодно подтверждайте статус студента",
-    "kz": "Студент мәртебесін жыл сайын растаңыз",
-    "en": "Reverify student status annually"
-  },
-  "paymentRequired": "yes",
-  "autoRenewal": "yes",
-  "order": 460,
-  "regions": [
-    "online"
-  ],
-  "logo": "logos/spotify.svg",
   "eligibility": {
     "ru": [
-      "Возраст старше 18 лет по казахстанской странице; аккредитованный вуз в SheerID",
-      "Активация конкретного аккаунта Satbayev не проверена",
-      "Поддерживаемый способ оплаты"
+      "Студенты аккредитованных вузов старше 18 лет"
     ],
     "kz": [
-      "Қазақстан беті бойынша 18 жастан асқан; SheerID тізіміндегі аккредиттелген ЖОО",
-      "Нақты Satbayev аккаунтын белсендіру тексерілмеген",
-      "Қолдау көрсетілетін төлем әдісі"
+      "Аккредиттелген ЖОО-ның 18 жастан асқан студенттері"
     ],
     "en": [
-      "Over 18 per Kazakhstan page; accredited institution in SheerID",
-      "Individual Satbayev account redemption has not been tested",
-      "Supported payment method"
+      "Students over 18 at accredited universities"
     ]
   },
   "verification": {
     "ru": [
-      "SheerID — проверка статуса студента"
+      "SheerID, раз в 12 месяцев"
     ],
     "kz": [
-      "SheerID — студент мәртебесін тексеру"
+      "SheerID, 12 айда бір рет"
     ],
     "en": [
-      "SheerID student verification"
+      "SheerID, once every 12 months"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Банковская карта"
+    ],
+    "kz": [
+      "Банк картасы"
+    ],
+    "en": [
+      "A bank card"
     ]
   },
   "restrictions": {
     "ru": [
-      "Не семейный тариф; проверка конкретного вуза и итоговой цены обязательна"
+      "Бесплатный месяц только для тех, кто никогда не пробовал Premium",
+      "Без повторной проверки цена станет обычной"
     ],
     "kz": [
-      "Отбасылық тариф емес; нақты ЖОО мен соңғы бағаны тексеру міндетті"
+      "Тегін ай тек Premium-ды ешқашан қолданбағандарға",
+      "Қайта растамасаңыз, баға әдеттегіге ауысады"
     ],
     "en": [
-      "Not a family plan; verify institution and checkout price"
+      "The free month is only for people who have never had Premium",
+      "Without a new check the price returns to normal"
     ]
   },
-  "lastVerified": "2026-12-15",
+  "duration": {
+    "ru": "12 месяцев, всего до 4 лет",
+    "kz": "12 ай, барлығы 4 жылға дейін",
+    "en": "12 months, up to 4 years in total"
+  },
+  "renewal": {
+    "ru": "списание каждый месяц автоматически",
+    "kz": "төлем ай сайын автоматты түрде алынады",
+    "en": "charged automatically every month"
+  },
+  "paymentRequired": "yes",
+  "autoRenewal": "yes",
   "availability": {
     "kazakhstan": "confirmed",
     "satbayev": "conditional"
-  }
+  },
+  "sources": [
+    "https://www.spotify.com/kz-ru/student/",
+    "https://www.spotify.com/kz-ru/premium/",
+    "https://support.spotify.com/kz-ru/article/premium-student/"
+  ],
+  "lastVerified": "2026-12-15"
 }

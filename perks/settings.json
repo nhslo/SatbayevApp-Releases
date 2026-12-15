@@ -3,10 +3,11 @@
   "updated": "2026-12-15",
   "categoryOrder": [
     "dev",
-    "design",
-    "engineering",
-    "study",
     "cloud",
+    "design",
+    "productivity",
+    "education",
+    "research",
     "entertainment"
   ],
   "regions": [
@@ -16,14 +17,6 @@
         "ru": "Онлайн",
         "kz": "Онлайн",
         "en": "Online"
-      }
-    },
-    {
-      "id": "almaty",
-      "title": {
-        "ru": "В Алматы",
-        "kz": "Алматыда",
-        "en": "In Almaty"
       }
     }
   ]

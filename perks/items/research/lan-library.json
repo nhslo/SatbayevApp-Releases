@@ -1,0 +1,153 @@
+{
+  "id": "lan-library",
+  "order": 110,
+  "category": "research",
+  "regions": [
+    "online"
+  ],
+  "name": {
+    "ru": "ЭБС «Лань»",
+    "kz": "«Лань» ЭКЖ",
+    "en": "Lan e-library"
+  },
+  "provider": "Лань",
+  "price": "free",
+  "priceNote": {
+    "ru": "Бесплатно в сети университета",
+    "kz": "Университет желісінде тегін",
+    "en": "Free on the university network"
+  },
+  "color": "#3769F5",
+  "logo": "logos/lan-library.color.svg",
+  "url": "https://library.satbayev.university/ru/resources",
+  "summary": {
+    "ru": "Учебники по инженерным и естественным наукам",
+    "kz": "Инженерлік және жаратылыстану ғылымдары оқулықтары",
+    "en": "Textbooks in engineering and natural sciences"
+  },
+  "description": {
+    "ru": "Электронная библиотека с учебниками по инженерным и естественным наукам. Открывается в браузере и в мобильном приложении.",
+    "kz": "Инженерлік және жаратылыстану ғылымдары бойынша оқулықтары бар электрондық кітапхана. Браузерде және мобильді қолданбада ашылады.",
+    "en": "An electronic library of textbooks in engineering and natural sciences. It opens in a browser and in a mobile app."
+  },
+  "includes": {
+    "ru": [
+      "Учебники",
+      "Учебные пособия",
+      "Журналы"
+    ],
+    "kz": [
+      "Оқулықтар",
+      "Оқу құралдары",
+      "Журналдар"
+    ],
+    "en": [
+      "Textbooks",
+      "Study guides",
+      "Journals"
+    ]
+  },
+  "benefits": {
+    "ru": [
+      "Чтение книг онлайн, цитаты и закладки"
+    ],
+    "kz": [
+      "Кітаптарды онлайн оқу, дәйексөздер мен бетбелгілер"
+    ],
+    "en": [
+      "Read books online, with quotes and bookmarks"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Подключитесь к сети университета на кампусе",
+      "Откройте e.lanbook.com, нажмите «Войти» и зарегистрируйте личный кабинет",
+      "Проверьте, что в кабинете указан Satbayev University",
+      "Выберите книгу; если она закрыта, она не входит в подписку университета",
+      "По вопросам доступа пишите в библиотеку: lib@satbayev.university"
+    ],
+    "kz": [
+      "Кампуста университет желісіне қосылыңыз",
+      "e.lanbook.com сайтын ашып, «Войти» түймесін басыңыз да, жеке кабинет тіркеңіз",
+      "Кабинетте Satbayev University көрсетілгенін тексеріңіз",
+      "Кітапты таңдаңыз; жабық болса, ол университет жазылымына кірмейді",
+      "Қолжетімділік жөнінде кітапханаға жазыңыз: lib@satbayev.university"
+    ],
+    "en": [
+      "Connect to the university network on campus",
+      "Open e.lanbook.com, press «Войти» (Sign in) and register an account",
+      "Check that your account shows Satbayev University",
+      "Choose a book; if it is locked, it is outside the university subscription",
+      "For access questions write to the library: lib@satbayev.university"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты и сотрудники Satbayev University"
+    ],
+    "kz": [
+      "Satbayev University студенттері мен қызметкерлері"
+    ],
+    "en": [
+      "Satbayev University students and staff"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "По IP-адресу сети университета"
+    ],
+    "kz": [
+      "Университет желісінің IP мекенжайы бойынша"
+    ],
+    "en": [
+      "By the IP address of the university network"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Подключение к сети университета и личный кабинет"
+    ],
+    "kz": [
+      "Университет желісіне қосылу және жеке кабинет"
+    ],
+    "en": [
+      "A connection to the university network and a personal account"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Доступна только часть каталога, купленная университетом",
+      "Условия удалённого входа уточняйте в библиотеке"
+    ],
+    "kz": [
+      "Каталогтың университет сатып алған бөлігі ғана қолжетімді",
+      "Қашықтан кіру шартын кітапханадан нақтылаңыз"
+    ],
+    "en": [
+      "Only the part of the catalogue bought by the university is open",
+      "Ask the library about remote sign-in"
+    ]
+  },
+  "duration": {
+    "ru": "пока действует подписка университета",
+    "kz": "университет жазылымы күшінде тұрғанда",
+    "en": "while the university subscription is active"
+  },
+  "renewal": {
+    "ru": "подписку продлевает университет",
+    "kz": "жазылымды университет ұзартады",
+    "en": "the university renews the subscription"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "confirmed"
+  },
+  "sources": [
+    "https://library.satbayev.university/ru/resources",
+    "https://library.satbayev.university/ru/instructions",
+    "https://e.lanbook.com/"
+  ],
+  "lastVerified": "2026-12-15"
+}

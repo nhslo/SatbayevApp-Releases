@@ -1,70 +1,114 @@
 {
   "id": "sketch-education",
-  "name": "Sketch Education",
-  "provider": "Sketch",
+  "order": 310,
   "category": "design",
-  "kind": {
-    "ru": "Дизайн",
-    "kz": "Дизайн",
-    "en": "Design"
+  "regions": [
+    "online"
+  ],
+  "name": {
+    "ru": "Sketch для учёбы",
+    "kz": "Оқуға арналған Sketch",
+    "en": "Sketch for Education"
+  },
+  "provider": "Sketch",
+  "price": "free",
+  "priceNote": {
+    "ru": "Бесплатно на год; обычно $12/мес. при оплате за год",
+    "kz": "Бір жылға тегін; әдетте жылдық төлеммен айына $12",
+    "en": "Free for a year; normally $12/month billed annually"
   },
   "color": "#F7B500",
+  "logo": "logos/sketch.svg",
   "url": "https://www.sketch.com/store/education/",
-  "sources": [
-    "https://www.sketch.com/store/education/",
-    "https://www.sketch.com/support/subscriptions/education/whats-an-education-plan/",
-    "https://www.sketch.com/support/subscriptions/manage/free-plan/"
-  ],
   "summary": {
-    "ru": "Профессиональный UI-редактор для Mac бесплатно",
-    "kz": "Mac үшін кәсіби UI редакторы тегін",
-    "en": "Free professional UI editor for Mac"
+    "ru": "Редактор интерфейсов для Mac на год",
+    "kz": "Mac-қа арналған интерфейс редакторы бір жылға",
+    "en": "Interface design app for Mac for a year"
   },
   "description": {
-    "ru": "Образовательное рабочее пространство для дизайна интерфейсов и прототипов. Редактор работает на macOS; веб-версия для просмотра и совместной работы.",
-    "kz": "Интерфейс пен прототип дизайнына білім беру жұмыс кеңістігі. Редактор macOS-та; веб-нұсқа қарау және бірлескен жұмыс үшін.",
-    "en": "Education workspace for interface design and prototypes. Editor runs on macOS; web access for viewing and collaboration."
+    "ru": "Профессиональная программа для дизайна интерфейсов и прототипов. Редактирование работает только на Mac, просматривать макеты можно в браузере.",
+    "kz": "Интерфейстер мен прототиптер жасауға арналған кәсіби бағдарлама. Өңдеу тек Mac-та жұмыс істейді, макеттерді браузерде көруге болады.",
+    "en": "A professional app for interface design and prototyping. Editing works only on a Mac; designs can be viewed in a browser."
   },
-  "includes": [
-    "Sketch Mac app",
-    "Workspace",
-    "Prototyping"
-  ],
   "benefits": {
     "ru": [
-      "Один Editor seat и 50 ГБ хранилища на год, бесплатно для учебных проектов",
-      "Заявка требует личный аккаунт без SSO; документы до 15 МБ каждый. Обычно рассмотрение занимает 2–3 рабочих дня."
+      "Одно место редактора и приложение для Mac",
+      "50 ГБ для документов"
     ],
     "kz": [
-      "Оқу жобалары үшін бір Editor орны және 50 ГБ қойма бір жылға тегін",
-      "Өтінімге SSO-сыз жеке аккаунт қажет; әр құжат 15 МБ дейін. Әдетте 2–3 жұмыс күні қаралады."
+      "Бір редактор орны және Mac қолданбасы",
+      "Құжаттарға 50 ГБ"
     ],
     "en": [
-      "One Editor seat and 50 GB storage for one year, free for study projects",
-      "Application requires a personal non-SSO account; documents up to 15 MB each. Typical review is 2–3 business days."
+      "One editor seat and the Mac app",
+      "50 GB for documents"
     ]
   },
   "steps": {
     "ru": [
-      "Создайте обычный аккаунт Sketch и собственный Workspace, не используйте SSO",
-      "На странице Education выберите Student и своё рабочее пространство",
-      "Заполните данные Satbayev University, Казахстан, контакты, адрес и курсы",
-      "Загрузите действующий студенческий или справку о зачислении; отправьте заявку",
-      "После одобрения войдите в Mac-приложение и проверьте срок Education"
+      "Создайте аккаунт Sketch и своё рабочее пространство",
+      "Откройте страницу Education и выберите вариант для студентов",
+      "Укажите университет, страну Kazakhstan и приложите документ об обучении",
+      "Дождитесь ответа, обычно 2–3 рабочих дня",
+      "Войдите в приложение на Mac и проверьте срок плана в настройках пространства"
     ],
     "kz": [
-      "SSO қолданбай, кәдімгі Sketch аккаунтын және өз Workspace жасаңыз",
-      "Education бетінде Student және өз жұмыс кеңістігіңізді таңдаңыз",
-      "Satbayev University, Қазақстан, байланыс, мекенжай және курстар туралы деректерді толтырыңыз",
-      "Қолданыстағы студенттік билет немесе оқу анықтамасын жүктеп, өтінімді жіберіңіз",
-      "Мақұлданған соң Mac қолданбасына кіріп, Education мерзімін тексеріңіз"
+      "Sketch аккаунтын және өз жұмыс кеңістігіңізді жасаңыз",
+      "Education бетін ашып, студенттерге арналған нұсқаны таңдаңыз",
+      "Университетті, Kazakhstan елін көрсетіп, оқу құжатын тіркеңіз",
+      "Жауапты күтіңіз, әдетте 2–3 жұмыс күні",
+      "Mac-тағы қолданбаға кіріп, жоспар мерзімін кеңістік баптауларынан тексеріңіз"
     ],
     "en": [
-      "Create a normal Sketch account and your own Workspace, without SSO",
-      "On the Education page select Student and your workspace",
-      "Enter Satbayev University, Kazakhstan, contacts, address and courses",
-      "Upload a valid student ID or enrolment letter and submit the request",
-      "After approval sign in to the Mac app and confirm Education expiry"
+      "Create a Sketch account and your own Workspace",
+      "Open the Education page and choose the student option",
+      "Enter your university and Kazakhstan, and attach an enrolment document",
+      "Wait for a reply, usually 2–3 business days",
+      "Sign in to the Mac app and check the plan end date in the Workspace settings"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты и преподаватели; Казахстан есть в списке стран"
+    ],
+    "kz": [
+      "Студенттер мен оқытушылар; Қазақстан елдер тізімінде бар"
+    ],
+    "en": [
+      "Students and teachers; Kazakhstan is on the country list"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Студенческий билет или справка, проверка вручную"
+    ],
+    "kz": [
+      "Студенттік билет немесе анықтама, қолмен тексеріледі"
+    ],
+    "en": [
+      "Student ID or enrolment letter, reviewed by hand"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Компьютер Mac и собственное рабочее пространство без SSO"
+    ],
+    "kz": [
+      "Mac компьютері және SSO-сыз жеке жұмыс кеңістігі"
+    ],
+    "en": [
+      "A Mac and your own Workspace without SSO"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Только для учёбы"
+    ],
+    "kz": [
+      "Тек оқу үшін"
+    ],
+    "en": [
+      "For study only"
     ]
   },
   "duration": {
@@ -73,77 +117,20 @@
     "en": "1 year"
   },
   "renewal": {
-    "ru": "Подайте заявку повторно, пока учитесь",
-    "kz": "Оқып жүргенде қайта өтінім беріңіз",
-    "en": "Reapply while eligible"
+    "ru": "новая заявка, если вы ещё учитесь",
+    "kz": "әлі оқып жүрсеңіз, жаңа өтінім",
+    "en": "a new application if you are still studying"
   },
-  "paymentRequired": "unknown",
+  "paymentRequired": "no",
   "autoRenewal": "unknown",
-  "restrictions": {
-    "ru": [
-      "Только учебное использование; полноценного редактора Windows нет"
-    ],
-    "kz": [
-      "Тек оқу үшін; Windows толық редакторы жоқ"
-    ],
-    "en": [
-      "For educational use; no full Windows editor"
-    ]
-  },
-  "order": 210,
-  "regions": [
-    "online"
-  ],
-  "price": "free",
-  "logo": "logos/sketch.svg",
-  "requirements": {
-    "ru": [
-      "Действующее обучение в подходящем учебном заведении",
-      "Mac для полноценного редактирования; личный аккаунт без SSO",
-      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
-    ],
-    "kz": [
-      "Талаптарға сай оқу орнында білім алу",
-      "Толық өңдеуге Mac; SSO-сыз жеке аккаунт",
-      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
-    ],
-    "en": [
-      "Current enrolment at an eligible institution",
-      "Mac for full editing; non-SSO personal account",
-      "Successful activation for an individual account depends on provider verification"
-    ]
-  },
-  "eligibility": {
-    "ru": [
-      "Действующее обучение в подходящем учебном заведении",
-      "Mac для полноценного редактирования; личный аккаунт без SSO",
-      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
-    ],
-    "kz": [
-      "Талаптарға сай оқу орнында білім алу",
-      "Толық өңдеуге Mac; SSO-сыз жеке аккаунт",
-      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
-    ],
-    "en": [
-      "Current enrolment at an eligible institution",
-      "Mac for full editing; non-SSO personal account",
-      "Successful activation for an individual account depends on provider verification"
-    ]
-  },
-  "verification": {
-    "ru": [
-      "Проверка обучения по инструкции сервиса"
-    ],
-    "kz": [
-      "Сервис нұсқаулығымен оқуды растау"
-    ],
-    "en": [
-      "Verify student status using provider instructions"
-    ]
-  },
-  "lastVerified": "2026-12-15",
   "availability": {
-    "kazakhstan": "conditional",
+    "kazakhstan": "confirmed",
     "satbayev": "conditional"
-  }
+  },
+  "sources": [
+    "https://www.sketch.com/store/education/",
+    "https://www.sketch.com/support/subscriptions/education/whats-an-education-plan/",
+    "https://www.sketch.com/pricing/"
+  ],
+  "lastVerified": "2026-12-15"
 }

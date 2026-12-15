@@ -1,0 +1,138 @@
+{
+  "id": "master-dev",
+  "order": 380,
+  "category": "education",
+  "regions": [
+    "online"
+  ],
+  "name": {
+    "ru": "Master.dev (бывший Frontend Masters)",
+    "kz": "Master.dev (бұрынғы Frontend Masters)",
+    "en": "Master.dev (formerly Frontend Masters)"
+  },
+  "provider": "Master.dev",
+  "price": "free",
+  "priceNote": {
+    "ru": "6 месяцев бесплатно; обычно $39/мес., для Казахстана $24/мес.",
+    "kz": "6 ай тегін; әдетте айына $39, Қазақстан үшін $24",
+    "en": "Free for 6 months; normally $39/month, $24/month in Kazakhstan"
+  },
+  "color": "#C02D28",
+  "logo": "logos/master-dev.color.svg",
+  "url": "https://master.dev/welcome/github-student-developers/",
+  "summary": {
+    "ru": "Курсы по фронтенду и веб-разработке на 6 месяцев",
+    "kz": "Фронтенд және веб-әзірлеу курстары 6 айға",
+    "en": "Front-end and web development courses for 6 months"
+  },
+  "description": {
+    "ru": "Видеокурсы практикующих разработчиков: HTML, CSS, JavaScript, TypeScript, React и бэкенд.",
+    "kz": "Тәжірибелі әзірлеушілердің бейнекурстары: HTML, CSS, JavaScript, TypeScript, React және бэкенд.",
+    "en": "Video courses by working developers: HTML, CSS, JavaScript, TypeScript, React and back end."
+  },
+  "includes": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "CSS"
+  ],
+  "benefits": {
+    "ru": [
+      "Все курсы и учебные траектории",
+      "Просмотр без интернета в приложениях для iOS и Android"
+    ],
+    "kz": [
+      "Барлық курстар мен оқу траекториялары",
+      "iOS және Android қолданбаларында интернетсіз көру"
+    ],
+    "en": [
+      "All courses and learning paths",
+      "Offline viewing in the iOS and Android apps"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте страницу предложения и создайте аккаунт или войдите в свой",
+      "Подтвердите почту кодом из письма",
+      "Подключите GitHub, чтобы подтвердить статус студента",
+      "Проверьте дату окончания в настройках; по вопросам пишите на support@master.dev"
+    ],
+    "kz": [
+      "Ұсыныс бетін ашып, аккаунт жасаңыз немесе өзіңіздікіне кіріңіз",
+      "Поштаны хаттағы кодпен растаңыз",
+      "Студент мәртебесін растау үшін GitHub-ты қосыңыз",
+      "Аяқталу күнін баптаулардан тексеріңіз; сұрақтарды support@master.dev мекенжайына жазыңыз"
+    ],
+    "en": [
+      "Open the offer page and create an account or sign in",
+      "Confirm your email with the code you receive",
+      "Connect GitHub to confirm your student status",
+      "Check the end date in settings; questions go to support@master.dev"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты с активным GitHub Student Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Pack бар студенттер"
+    ],
+    "en": [
+      "Students with an active GitHub Student Pack"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Статус подтверждается через GitHub"
+    ],
+    "kz": [
+      "Мәртебе GitHub арқылы расталады"
+    ],
+    "en": [
+      "Your status is confirmed through GitHub"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Аккаунт Master.dev, карта не нужна"
+    ],
+    "kz": [
+      "Master.dev аккаунты, карта қажет емес"
+    ],
+    "en": [
+      "A Master.dev account, no card needed"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "В каталоге GitHub может стоять старое название Frontend Masters"
+    ],
+    "kz": [
+      "GitHub каталогында бұрынғы Frontend Masters атауы тұруы мүмкін"
+    ],
+    "en": [
+      "GitHub's catalogue may still use the old name, Frontend Masters"
+    ]
+  },
+  "duration": {
+    "ru": "6 месяцев",
+    "kz": "6 ай",
+    "en": "6 months"
+  },
+  "renewal": {
+    "ru": "бесплатное продление не описано; деньги не списываются, карту не просят",
+    "kz": "тегін ұзарту сипатталмаған; карта сұралмайды, ақша алынбайды",
+    "en": "free renewal is not described; no card is requested, so nothing is charged"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  },
+  "sources": [
+    "https://master.dev/welcome/github-student-developers/",
+    "https://master.dev/join/"
+  ],
+  "lastVerified": "2026-12-15"
+}

@@ -1,142 +1,129 @@
 {
   "id": "bootstrap-studio",
+  "order": 220,
+  "category": "dev",
+  "regions": [
+    "online"
+  ],
   "name": "Bootstrap Studio",
   "provider": "Bootstrap Studio",
-  "category": "dev",
-  "kind": {
-    "ru": "Инструмент разработки",
-    "kz": "Әзірлеу құралы",
-    "en": "Developer tool"
+  "price": "free",
+  "priceNote": {
+    "ru": "Бесплатная студенческая лицензия",
+    "kz": "Тегін студенттік лицензия",
+    "en": "Free student licence"
   },
   "color": "#7952B3",
-  "url": "https://bootstrapstudio.io/pages/student-license",
-  "sources": [
-    "https://bootstrapstudio.io/contact-us",
-    "https://bootstrapstudio.io/pages/license",
-    "https://education.github.com/pack"
-  ],
+  "logo": "logos/bootstrap-studio.color.svg",
+  "url": "https://bootstrapstudio.io/student-pack",
   "summary": {
-    "ru": "Редактор адаптивных сайтов бесплатно",
-    "kz": "Бейімделгіш сайттар редакторы тегін",
-    "en": "Free responsive website editor"
+    "ru": "Программа для сборки сайтов из готовых блоков",
+    "kz": "Дайын блоктардан сайт құрастыру бағдарламасы",
+    "en": "An app for building websites from ready blocks"
   },
   "description": {
-    "ru": "Настольный визуальный редактор сайтов на Bootstrap для учебных и личных некоммерческих проектов.",
-    "kz": "Оқу және жеке коммерциялық емес жобаларға арналған Bootstrap визуалды редакторы.",
-    "en": "Desktop visual Bootstrap website editor for educational and non-commercial projects."
+    "ru": "Программа для сборки адаптивных страниц из готовых блоков с чистым HTML и CSS на выходе.",
+    "kz": "Дайын блоктардан бейімделетін беттер құрастырып, таза HTML мен CSS шығаратын бағдарлама.",
+    "en": "A desktop app for building responsive pages from ready blocks, with clean HTML and CSS as output."
   },
-  "includes": [
-    "Bootstrap Studio",
-    "Bootstrap"
-  ],
   "benefits": {
     "ru": [
-      "Бесплатная студенческая лицензия на период обучения",
-      "Лицензия некоммерческая"
+      "Полная версия для Windows, macOS и Linux",
+      "Экспорт сайта в обычные HTML, CSS и JavaScript"
     ],
     "kz": [
-      "Оқу кезеңіне тегін студенттік лицензия",
-      "Лицензия коммерциялық емес"
+      "Windows, macOS және Linux жүйелеріне арналған толық нұсқа",
+      "Сайтты кәдімгі HTML, CSS және JavaScript түрінде экспорттау"
     ],
     "en": [
-      "Free student licence for the duration of studies",
-      "Non-commercial licence"
+      "The full version for Windows, macOS and Linux",
+      "Export to plain HTML, CSS and JavaScript"
     ]
   },
   "steps": {
     "ru": [
-      "Откройте страницу Student License; выберите GitHub Student Pack или учебную почту",
-      "Войдите в GitHub с одобренным студенческим статусом",
-      "Следуйте форме заявки и получите ключ лицензии",
-      "Скачайте Bootstrap Studio и активируйте полученный ключ",
-      "При окончании срока проверьте возможность продления в студенческом портале"
+      "Откройте bootstrapstudio.io/student-pack и нажмите «Sign in with GitHub»",
+      "Скопируйте ключ лицензии: он понадобится при каждой установке",
+      "Скачайте программу и введите ключ при первом запуске",
+      "Без GitHub Pack подайте заявку на bootstrapstudio.io/pages/student-license с учебной почты"
     ],
     "kz": [
-      "Student License бетін ашып, GitHub Student Pack немесе оқу поштасын таңдаңыз",
-      "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
-      "Өтінім нысанын толтырып, лицензия кілтін алыңыз",
-      "Bootstrap Studio жүктеп, алынған кілтті белсендіріңіз",
-      "Мерзім біткенде студент порталында ұзарту мүмкіндігін тексеріңіз"
+      "bootstrapstudio.io/student-pack бетін ашып, «Sign in with GitHub» түймесін басыңыз",
+      "Лицензия кілтін көшіріп алыңыз: ол әр орнатқан сайын қажет болады",
+      "Бағдарламаны жүктеп, алғаш іске қосқанда кілтті енгізіңіз",
+      "GitHub Pack болмаса, bootstrapstudio.io/pages/student-license бетінде оқу поштасымен өтінім беріңіз"
     ],
     "en": [
-      "Open Student License; choose GitHub Student Pack or academic email",
-      "Sign in to GitHub with approved student status",
-      "Follow the application form to obtain the licence key",
-      "Download Bootstrap Studio and activate the issued key",
-      "When it expires, check renewal in the student portal"
-    ]
-  },
-  "duration": {
-    "ru": "Пока сохраняется студенческий статус",
-    "kz": "Студент мәртебесі сақталғанша",
-    "en": "While student eligibility remains valid"
-  },
-  "renewal": {
-    "ru": "Продлите студенческий статус GitHub; проверьте льготу у партнёра",
-    "kz": "GitHub студент мәртебесін ұзартып, серіктестегі жеңілдікті тексеріңіз",
-    "en": "Renew GitHub student status and check the partner entitlement"
-  },
-  "paymentRequired": "unknown",
-  "autoRenewal": "unknown",
-  "restrictions": {
-    "ru": [
-      "Не использовать студенческую лицензию для коммерческой работы"
-    ],
-    "kz": [
-      "Студенттік лицензияны коммерциялық жұмысқа қолданбаңыз"
-    ],
-    "en": [
-      "Do not use the student licence for commercial work"
-    ]
-  },
-  "order": 120,
-  "regions": [
-    "online"
-  ],
-  "price": "free",
-  "logo": "logos/bootstrap-studio.svg",
-  "requirements": {
-    "ru": [
-      "Активный GitHub Student Developer Pack",
-      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
-    ],
-    "kz": [
-      "Белсенді GitHub Student Developer Pack",
-      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
-    ],
-    "en": [
-      "Active GitHub Student Developer Pack",
-      "Programme confirmed; Satbayev account eligibility is checked individually"
+      "Open bootstrapstudio.io/student-pack and press “Sign in with GitHub”",
+      "Copy the licence key: you need it every time you install the app",
+      "Download the app and enter the key on first launch",
+      "Without the GitHub Pack, apply at bootstrapstudio.io/pages/student-license with your university email"
     ]
   },
   "eligibility": {
     "ru": [
-      "Активный GitHub Student Developer Pack",
-      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+      "Студенты с GitHub Student Pack или учебной почтой"
     ],
     "kz": [
-      "Белсенді GitHub Student Developer Pack",
-      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+      "GitHub Student Pack немесе оқу поштасы бар студенттер"
     ],
     "en": [
-      "Active GitHub Student Developer Pack",
-      "Programme confirmed; Satbayev account eligibility is checked individually"
+      "Students with GitHub Student Pack or a university email"
     ]
   },
   "verification": {
     "ru": [
-      "Авторизация через GitHub и проверка студенческого статуса"
+      "Через GitHub или по учебной почте"
     ],
     "kz": [
-      "GitHub арқылы кіру және студент мәртебесін тексеру"
+      "GitHub немесе оқу поштасы арқылы"
     ],
     "en": [
-      "GitHub authorization and student-status check"
+      "Through GitHub or a university email"
     ]
   },
-  "lastVerified": "2026-12-15",
+  "requirements": {
+    "ru": [
+      "Компьютер с Windows, macOS или Linux"
+    ],
+    "kz": [
+      "Windows, macOS немесе Linux орнатылған компьютер"
+    ],
+    "en": [
+      "A Windows, macOS or Linux computer"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Лицензия по учебной почте: один компьютер, только некоммерческие проекты"
+    ],
+    "kz": [
+      "Оқу поштасымен алынған лицензия: бір компьютер, тек коммерциялық емес жобалар"
+    ],
+    "en": [
+      "The licence by university email covers one computer and non-commercial projects only"
+    ]
+  },
+  "duration": {
+    "ru": "1 год по учебной почте; через GitHub, пока вы студент",
+    "kz": "оқу поштасымен 1 жыл; GitHub арқылы студент болып жүргенде",
+    "en": "1 year by university email; through GitHub, while you are a student"
+  },
+  "renewal": {
+    "ru": "условия продления на сайте не описаны",
+    "kz": "ұзарту шарттары сайтта сипатталмаған",
+    "en": "the site does not describe renewal"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
   "availability": {
     "kazakhstan": "conditional",
     "satbayev": "conditional"
-  }
+  },
+  "sources": [
+    "https://bootstrapstudio.io/student-pack",
+    "https://bootstrapstudio.io/pages/student-license",
+    "https://education.github.com/pack"
+  ],
+  "lastVerified": "2026-12-15"
 }
