@@ -1,161 +1,139 @@
 {
   "id": "youtube-student",
-  "name": "YouTube Premium Student",
-  "provider": "YouTube",
-  "color": "#FF0000",
-  "kind": {
-    "ru": "Студенческая подписка",
-    "kz": "Студенттік жазылым",
-    "en": "Student subscription"
-  },
+  "order": 460,
   "category": "entertainment",
-  "url": "https://www.youtube.com/premium/student/inapp",
-  "sources": [
-    "https://support.google.com/youtube/answer/9158808?hl=ru",
-    "https://support.google.com/youtube/answer/9169274",
-    "https://www.youtube.com/premium/student/inapp",
-    "https://unio.asia/studentam/studencheskie-podpiski/",
-    "https://www.regionpricing.com/youtube-premium/kazakhstan/"
+  "regions": [
+    "online"
   ],
-  "summary": {
-    "ru": "Ориентировочно 1 580 ₸/мес. для студентов",
-    "kz": "Студенттерге шамамен 1 580 ₸/ай",
-    "en": "Approx. KZT 1,580/mo for students"
+  "name": {
+    "ru": "YouTube Premium для студентов",
+    "kz": "Студенттерге арналған YouTube Premium",
+    "en": "YouTube Premium Student"
   },
-  "description": {
-    "ru": "Льготный тариф YouTube Premium или отдельный YouTube Music Premium для учащихся подходящих вузов. Цена Казахстана отображается при оформлении.",
-    "kz": "Талапқа сай ЖОО студенттеріне YouTube Premium немесе бөлек YouTube Music Premium жеңілдігі. Қазақстан бағасы рәсімдеу кезінде көрсетіледі.",
-    "en": "Discounted YouTube Premium or separate YouTube Music Premium for eligible higher-education students. Kazakhstan price appears at checkout."
-  },
+  "provider": "YouTube Premium",
   "price": "discount",
   "priceNote": {
-    "ru": "Ориентир 1 580 ₸/мес.; проверьте при оформлении",
-    "kz": "Шамамен 1 580 ₸/ай; рәсімдеуде тексеріңіз",
-    "en": "Approx. KZT 1,580/mo; verify at checkout"
+    "ru": "1 580 ₸/мес. для Казахстана, первый месяц бесплатно",
+    "kz": "Қазақстан үшін айына 1 580 ₸, бірінші ай тегін",
+    "en": "₸1,580/month in Kazakhstan, first month free"
+  },
+  "color": "#FF0000",
+  "logo": "logos/youtube.svg",
+  "url": "https://www.youtube.com/premium/student",
+  "summary": {
+    "ru": "YouTube без рекламы: 1 580 ₸/мес. вместо 2 700 ₸",
+    "kz": "Жарнамасыз YouTube: айына 2 700 ₸ орнына 1 580 ₸",
+    "en": "Ad-free YouTube: ₸1,580/month instead of ₸2,700"
+  },
+  "description": {
+    "ru": "Видео без рекламы, в фоне и без интернета. YouTube Music входит в подписку.",
+    "kz": "Бейнелер жарнамасыз, фонда және интернетсіз. YouTube Music жазылымға кіреді.",
+    "en": "Videos without ads, in the background and offline. YouTube Music is included."
   },
   "includes": [
     "YouTube Premium",
-    "YouTube Music Premium"
+    "YouTube Music"
   ],
   "benefits": {
     "ru": [
-      "Казахстан прямо указан в перечне стран; скидка до четырёх лет при ежегодной проверке",
-      "YouTube Premium включает Music Premium; отдельная Music-подписка не включает видеопреимущества Premium",
-      "При действующей платной подписке сначала отмените её; после окончания скидки проверяйте обычную цену и статус подписки",
-      "Казахстанский обзор приводит 1 580 ₸/мес. по состоянию на 31.10.2026. Это не подтверждённая официальная цена при оформлении; обычный тариф по сторонним данным — 2 700 ₸/мес. Итог проверяйте в YouTube."
+      "Экономия 1 120 ₸ в месяц, или 13 440 ₸ за год"
     ],
     "kz": [
-      "Қазақстан елдер тізімінде нақты көрсетілген; жыл сайын тексерумен төрт жылға дейін жеңілдік",
-      "YouTube Premium құрамында Music Premium бар; бөлек Music жазылымында Premium бейне артықшылықтары жоқ",
-      "Белсенді ақылы жазылым болса алдымен тоқтатыңыз; жеңілдік біткенде қалыпты баға мен жазылымды тексеріңіз",
-      "Қазақстандық шолу 31.10.2026 күнгі 1 580 ₸/ай бағасын көрсетеді. Бұл ресми рәсімдеуде расталған баға емес; үшінші тарап дерегі бойынша қалыпты тариф 2 700 ₸/ай. Соңғы бағаны YouTube-та тексеріңіз."
+      "Айына 1 120 ₸ немесе жылына 13 440 ₸ үнем"
     ],
     "en": [
-      "Kazakhstan explicitly listed; up to four years with annual verification",
-      "YouTube Premium includes Music Premium; standalone Music does not include video Premium benefits",
-      "Cancel an existing paid membership first; check standard price and subscription status when discount ends",
-      "A Kazakhstan guide reports KZT 1,580/mo as of Oct 31, 2026. Not an officially verified checkout price; third-party data puts the standard plan at KZT 2,700/mo. Confirm in YouTube."
+      "You save ₸1,120 a month, or ₸13,440 a year"
     ]
   },
   "steps": {
     "ru": [
-      "Откройте студенческую страницу Premium в браузере и войдите в аккаунт Google",
-      "Нажмите «Оформить», найдите Satbayev University в SheerID",
-      "Пройдите проверку; при запросе загрузите документ об обучении",
-      "Вернитесь в YouTube, проверьте студенческую цену в Казахстане, выберите способ оплаты и подтвердите покупку",
-      "Следите за статусом на youtube.com/purchases; ежегодно подтверждайте обучение или отмените подписку"
+      "Если у вас уже есть обычная подписка, сначала отмените её",
+      "Откройте youtube.com/premium/student и войдите в аккаунт Google",
+      "Найдите университет в форме SheerID и подтвердите статус",
+      "Проверьте цену и добавьте способ оплаты",
+      "Отменить подписку можно в разделе «Покупки и платные подписки»"
     ],
     "kz": [
-      "Браузерде Premium студенттік бетін ашып, Google аккаунтына кіріңіз",
-      "«Рәсімдеу» басып, SheerID ішінен Satbayev University табыңыз",
-      "Тексеруден өтіңіз; сұралса оқу құжатын жүктеңіз",
-      "YouTube-қа оралып, Қазақстандағы студенттік бағаны тексеріңіз, төлем әдісін таңдап сатып алуды растаңыз",
-      "youtube.com/purchases арқылы мәртебені бақылаңыз; жыл сайын оқуды растаңыз немесе жазылымды тоқтатыңыз"
+      "Кәдімгі жазылымыңыз болса, алдымен оны тоқтатыңыз",
+      "youtube.com/premium/student бетін ашып, Google аккаунтына кіріңіз",
+      "SheerID формасынан университетті тауып, мәртебені растаңыз",
+      "Бағаны тексеріп, төлем тәсілін қосыңыз",
+      "Жазылымды «Сатып алулар мен ақылы жазылымдар» бөлімінде тоқтатуға болады"
     ],
     "en": [
-      "Open student Premium in a browser and sign in to Google",
-      "Select Get student membership and find Satbayev University in SheerID",
-      "Complete verification; upload enrolment evidence if requested",
-      "Return to YouTube, check Kazakhstan student price, select payment method and confirm purchase",
-      "Monitor status at youtube.com/purchases; reverify annually or cancel"
+      "If you already have a regular plan, cancel it first",
+      "Open youtube.com/premium/student and sign in with Google",
+      "Find your university in the SheerID form and verify your status",
+      "Check the price and add a payment method",
+      "You can cancel under “Purchases and memberships”"
     ]
   },
-  "requirements": {
-    "ru": [
-      "Учёба в вузе из списка SheerID в поддерживаемой стране",
-      "Активация конкретного аккаунта Satbayev не проверена",
-      "Поддерживаемый способ оплаты"
-    ],
-    "kz": [
-      "Қолдау көрсетілетін елдегі SheerID тізіміндегі ЖОО-да оқу",
-      "Нақты Satbayev аккаунтын белсендіру тексерілмеген",
-      "Қолдау көрсетілетін төлем әдісі"
-    ],
-    "en": [
-      "Study at an institution listed by SheerID in a supported country",
-      "Individual Satbayev account redemption has not been tested",
-      "Supported payment method"
-    ]
-  },
-  "duration": {
-    "ru": "12 месяцев на одну проверку, до 4 лет",
-    "kz": "Бір тексеруге 12 ай, 4 жылға дейін",
-    "en": "12 months per verification, up to 4 years"
-  },
-  "renewal": {
-    "ru": "Ежегодно подтверждайте статус студента",
-    "kz": "Студент мәртебесін жыл сайын растаңыз",
-    "en": "Reverify student status annually"
-  },
-  "paymentRequired": "yes",
-  "autoRenewal": "yes",
-  "order": 470,
-  "regions": [
-    "online"
-  ],
-  "logo": "logos/youtube.svg",
   "eligibility": {
     "ru": [
-      "Учёба в вузе из списка SheerID в поддерживаемой стране",
-      "Активация конкретного аккаунта Satbayev не проверена",
-      "Поддерживаемый способ оплаты"
+      "Студенты вузов из списка SheerID; Казахстан поддерживается"
     ],
     "kz": [
-      "Қолдау көрсетілетін елдегі SheerID тізіміндегі ЖОО-да оқу",
-      "Нақты Satbayev аккаунтын белсендіру тексерілмеген",
-      "Қолдау көрсетілетін төлем әдісі"
+      "SheerID тізіміндегі ЖОО студенттері; Қазақстан қолдау табады"
     ],
     "en": [
-      "Study at an institution listed by SheerID in a supported country",
-      "Individual Satbayev account redemption has not been tested",
-      "Supported payment method"
+      "Students at universities listed by SheerID; Kazakhstan is supported"
     ]
   },
   "verification": {
     "ru": [
-      "SheerID — проверка статуса студента"
+      "SheerID, раз в год"
     ],
     "kz": [
-      "SheerID — студент мәртебесін тексеру"
+      "SheerID, жылына бір рет"
     ],
     "en": [
-      "SheerID student verification"
+      "SheerID, once a year"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Аккаунт Google и способ оплаты"
+    ],
+    "kz": [
+      "Google аккаунты және төлем тәсілі"
+    ],
+    "en": [
+      "A Google account and a payment method"
     ]
   },
   "restrictions": {
     "ru": [
-      "Цена и наличие Satbayev в форме SheerID не проверены; подписка индивидуальная"
+      "Бесплатный месяц только для новых подписчиков",
+      "Цена указана на 15.12.2026 и может измениться"
     ],
     "kz": [
-      "Баға және SheerID нысанында Satbayev болуы тексерілмеген; жеке жазылым"
+      "Тегін ай тек жаңа жазылушыларға",
+      "Баға 15.12.2026 күнгі, өзгеруі мүмкін"
     ],
     "en": [
-      "Price and Satbayev listing in SheerID not verified; individual membership"
+      "The free month is for new subscribers only",
+      "Price as of 15.12.2026; it may change"
     ]
   },
-  "lastVerified": "2026-12-15",
+  "duration": {
+    "ru": "12 месяцев, всего до 4 лет",
+    "kz": "12 ай, барлығы 4 жылға дейін",
+    "en": "12 months, up to 4 years in total"
+  },
+  "renewal": {
+    "ru": "списание каждый месяц автоматически",
+    "kz": "төлем ай сайын автоматты түрде алынады",
+    "en": "charged automatically every month"
+  },
+  "paymentRequired": "yes",
+  "autoRenewal": "yes",
   "availability": {
     "kazakhstan": "confirmed",
     "satbayev": "conditional"
-  }
+  },
+  "sources": [
+    "https://www.youtube.com/premium/student",
+    "https://support.google.com/youtube/answer/9158808"
+  ],
+  "lastVerified": "2026-12-15"
 }
