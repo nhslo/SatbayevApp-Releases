@@ -2357,6 +2357,883 @@
           "Successful activation for an individual account depends on provider verification"
         ]
       }
+    },
+    {
+      "id": "educative",
+      "name": "Educative",
+      "color": "#4957B8",
+      "url": "https://www.educative.io/github-students",
+      "summary": {
+        "ru": "70+ курсов на 6 месяцев и скидка 30%",
+        "kz": "70+ курс 6 айға және 30% жеңілдік",
+        "en": "70+ courses for 6 months and 30% off"
+      },
+      "description": {
+        "ru": "Интерактивные текстовые курсы с кодом в браузере по Python, Go, React, AI и Kubernetes.",
+        "kz": "Python, Go, React, AI және Kubernetes бойынша браузердегі кодпен интерактивті мәтіндік курстар.",
+        "en": "Interactive text-based courses with browser coding in Python, Go, React, AI and Kubernetes."
+      },
+      "includes": [
+        "Python",
+        "Go",
+        "React",
+        "AI",
+        "Kubernetes"
+      ],
+      "benefits": {
+        "ru": [
+          "6 месяцев доступа к выбранным 70+ курсам, не ко всей библиотеке",
+          "30% скидка на Standard, Premium и Premium Plus; банковская карта для бесплатного предложения не нужна"
+        ],
+        "kz": [
+          "Таңдалған 70+ курсқа 6 ай, бүкіл кітапханаға емес",
+          "Standard, Premium және Premium Plus үшін 30% жеңілдік; тегін ұсынысқа банк картасы қажет емес"
+        ],
+        "en": [
+          "Six months of access to 70+ selected courses, not the whole library",
+          "30% off Standard, Premium and Premium Plus; no card needed for the free offer"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "В том же браузере войдите в аккаунт Educative",
+          "Откройте страницу GitHub Students, нажмите Claim Offer и разрешите проверку GitHub",
+          "В My Courses откройте курсы студенческой подборки",
+          "Проверяйте срок доступа; платные планы оформляйте только по желанию"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "Сол браузерде Educative аккаунтына кіріңіз",
+          "GitHub Students бетін ашып, Claim Offer басыңыз және GitHub тексерісіне рұқсат беріңіз",
+          "My Courses бөлімінде студенттік жинақ курстарын ашыңыз",
+          "Қолжетімділік мерзімін тексеріңіз; ақылы жоспарларды тек қалауыңызбен алыңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Sign in to Educative in the same browser",
+          "Open GitHub Students, select Claim Offer and authorize GitHub verification",
+          "Open the student collection in My Courses",
+          "Check expiry; buy paid plans only if desired"
+        ]
+      },
+      "provider": "Educative",
+      "kind": {
+        "ru": "Онлайн-курсы",
+        "kz": "Онлайн курстар",
+        "en": "Online courses"
+      },
+      "category": "study",
+      "order": 280,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/educative.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Индивидуальная активация зависит от проверки сервиса"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Жеке белсендіру сервис тексерісіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Individual redemption depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "boot-dev",
+      "name": "Boot.dev",
+      "color": "#2563EB",
+      "url": "https://education.github.com/pack",
+      "summary": {
+        "ru": "3 месяца интерактивного обучения backend",
+        "kz": "Backend интерактивті оқу 3 айға",
+        "en": "3 months of interactive backend learning"
+      },
+      "description": {
+        "ru": "Практические курсы backend, DevOps и анализа данных с игровыми элементами.",
+        "kz": "Ойын элементтері бар backend, DevOps және деректерді талдау курстары.",
+        "en": "Hands-on backend, DevOps and data analysis courses with gamified learning."
+      },
+      "includes": [
+        "Python",
+        "Go",
+        "TypeScript",
+        "Backend",
+        "DevOps"
+      ],
+      "benefits": {
+        "ru": [
+          "3 месяца полного интерактивного доступа по GitHub Pack",
+          "Карта и условия последующего продления не подтверждены без оформления"
+        ],
+        "kz": [
+          "GitHub Pack бойынша 3 ай толық интерактивті қолжетімділік",
+          "Карта мен кейінгі ұзарту шарттары рәсімдеусіз расталмаған"
+        ],
+        "en": [
+          "Three months of full interactive membership via GitHub Pack",
+          "Card and renewal requirements not verified without checkout"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "В GitHub Pack найдите Boot.dev и перейдите по ссылке Redeem",
+          "Создайте аккаунт или войдите в Boot.dev; используйте полученную льготу по инструкции",
+          "Убедитесь, что льготный срок и цена отображаются правильно; проверьте условия оплаты",
+          "Начните учебный трек; если предлагается подписка, проверьте её отмену до окончания льготы"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "GitHub Pack ішінен Boot.dev тауып, Redeem сілтемесін ашыңыз",
+          "Boot.dev аккаунтын жасаңыз немесе кіріңіз; жеңілдікті нұсқаулықпен қолданыңыз",
+          "Жеңілдік мерзімі мен баға дұрыс көрсетілгенін және төлем шарттарын тексеріңіз",
+          "Оқу трегін бастаңыз; жазылым ұсынылса, жеңілдік біткенге дейін тоқтату шартын тексеріңіз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Find Boot.dev in GitHub Pack and follow Redeem",
+          "Create or sign in to Boot.dev and redeem the offer as instructed",
+          "Confirm the promotional term and price; review billing terms",
+          "Start a learning path; if a subscription is offered, check cancellation before expiry"
+        ]
+      },
+      "provider": "Boot.dev",
+      "kind": {
+        "ru": "Онлайн-курсы",
+        "kz": "Онлайн курстар",
+        "en": "Online courses"
+      },
+      "category": "study",
+      "order": 290,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/boot-dev.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Индивидуальная активация зависит от проверки сервиса"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Жеке белсендіру сервис тексерісіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Individual redemption depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "codedex",
+      "name": "Codédex",
+      "color": "#29395D",
+      "url": "https://education.github.com/pack",
+      "summary": {
+        "ru": "1 месяц Codédex Club бесплатно",
+        "kz": "Codédex Club 1 ай тегін",
+        "en": "One free month of Codédex Club"
+      },
+      "description": {
+        "ru": "Игровое обучение основам программирования для начинающих. С 1 ноября 2026 срок льготы сокращён с 6 до 1 месяца.",
+        "kz": "Бастаушыларға ойын түрінде бағдарламалау. 2026 жылғы 1 қарашадан жеңілдік 6 айдан 1 айға қысқарған.",
+        "en": "Gamified beginner programming. From November 1, 2026, the offer changed from six months to one."
+      },
+      "includes": [
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Git"
+      ],
+      "benefits": {
+        "ru": [
+          "Один месяц Club по актуальному предложению; старые описания на 6 месяцев не применяются к новым активациям",
+          "Подходит новичкам; банковская карта и автоматическое продление не подтверждены"
+        ],
+        "kz": [
+          "Қазіргі ұсыныс бойынша Club бір ай; жаңа белсендіруге ескі 6 ай шарты қолданылмайды",
+          "Бастаушыларға жарайды; карта мен автоматты ұзарту расталмаған"
+        ],
+        "en": [
+          "One month of Club under current offer; old six-month terms do not apply to new redemptions",
+          "Useful for beginners; card and automatic renewal not verified"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "В GitHub Pack найдите Codédex и откройте ссылку получения льготы",
+          "Войдите или зарегистрируйтесь в Codédex, подтвердите статус через GitHub",
+          "Убедитесь, что льготный срок и цена отображаются правильно; проверьте условия оплаты",
+          "Пройдите выбранные уроки до истечения месяца; проверьте условия окончания Club"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "GitHub Pack ішінен Codédex тауып, жеңілдік алу сілтемесін ашыңыз",
+          "Codédex-ке кіріңіз немесе тіркеліңіз, мәртебені GitHub арқылы растаңыз",
+          "Жеңілдік мерзімі мен баға дұрыс көрсетілгенін және төлем шарттарын тексеріңіз",
+          "Бір ай біткенге дейін таңдалған сабақтарды өтіңіз; Club аяқталу шарттарын тексеріңіз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Find Codédex in GitHub Pack and open its redemption link",
+          "Sign in or register at Codédex and verify through GitHub",
+          "Confirm the promotional term and price; review billing terms",
+          "Finish selected lessons before the month expires; check Club expiry terms"
+        ]
+      },
+      "provider": "Codédex",
+      "kind": {
+        "ru": "Онлайн-курсы",
+        "kz": "Онлайн курстар",
+        "en": "Online courses"
+      },
+      "category": "study",
+      "order": 300,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/codedex.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Индивидуальная активация зависит от проверки сервиса"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Жеке белсендіру сервис тексерісіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Individual redemption depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "master-dev",
+      "name": "Master.dev (Frontend Masters)",
+      "provider": "Master.dev",
+      "color": "#D32F2F",
+      "url": "https://master.dev/welcome/github-student-developers/",
+      "summary": {
+        "ru": "Все курсы и вебинары на 6 месяцев",
+        "kz": "Барлық курс пен вебинар 6 айға",
+        "en": "All courses and workshops for 6 months"
+      },
+      "description": {
+        "ru": "Библиотека профессиональных курсов по frontend, full-stack и AI. Ранее сервис назывался Frontend Masters.",
+        "kz": "Frontend, full-stack және AI кәсіби курстары. Бұрын Frontend Masters деп аталған.",
+        "en": "Professional frontend, full-stack and AI courses. Formerly Frontend Masters."
+      },
+      "includes": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Learning Paths",
+        "Live Workshops"
+      ],
+      "benefits": {
+        "ru": [
+          "6 месяцев полного каталога и живых занятий; карта не требуется",
+          "Прогресс, заметки и закладки сохраняются после окончания"
+        ],
+        "kz": [
+          "Толық каталог пен тікелей сабақтарға 6 ай; карта қажет емес",
+          "Мерзім соңында прогресс, жазбалар мен бетбелгілер сақталады"
+        ],
+        "en": [
+          "Six months of full catalogue and live workshops; no card required",
+          "Progress, notes and bookmarks are retained after expiry"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "Откройте студенческую страницу Master.dev",
+          "Войдите или создайте аккаунт, подтвердите email кодом и пройдите проверку Pack",
+          "Проверьте шесть бесплатных месяцев и выберите Learning Path",
+          "При проблеме обратитесь в support@master.dev; покупка после окончания добровольна"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "Master.dev студенттік бетін ашыңыз",
+          "Кіріңіз немесе аккаунт жасаңыз, email кодпен растаңыз және Pack тексерісінен өтіңіз",
+          "Алты тегін айды тексеріп, Learning Path таңдаңыз",
+          "Мәселе болса support@master.dev жазыңыз; мерзім соңында сатып алу ерікті"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Open the Master.dev student page",
+          "Sign in or create an account, verify email by code and complete Pack verification",
+          "Confirm six free months and select a Learning Path",
+          "Contact support@master.dev if needed; purchase after expiry is optional"
+        ]
+      },
+      "kind": {
+        "ru": "Онлайн-курсы",
+        "kz": "Онлайн курстар",
+        "en": "Online courses"
+      },
+      "category": "study",
+      "order": 310,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/master-dev.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Индивидуальная активация зависит от проверки сервиса"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Жеке белсендіру сервис тексерісіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Individual redemption depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "scrimba",
+      "name": "Scrimba",
+      "color": "#6555A8",
+      "url": "https://scrimba.helpscoutdocs.com/article/46-how-do-i-access-the-student-github-free-access",
+      "summary": {
+        "ru": "30 дней Scrimba Pro бесплатно",
+        "kz": "Scrimba Pro 30 күн тегін",
+        "en": "30 days of Scrimba Pro free"
+      },
+      "description": {
+        "ru": "Интерактивные курсы веб-разработки. Студенческая льгота оформляется как пробный период платной подписки.",
+        "kz": "Веб-әзірлеудің интерактивті курстары. Студенттік жеңілдік ақылы жазылым сынақ мерзімі ретінде рәсімделеді.",
+        "en": "Interactive web development courses. Student offer is a trial of a paid subscription."
+      },
+      "includes": [
+        "JavaScript",
+        "React",
+        "CSS",
+        "Python",
+        "Pro Discord"
+      ],
+      "benefits": {
+        "ru": [
+          "30 дней Pro, 40+ курсов и задачи по GitHub Pack; только один раз на аккаунт",
+          "Обычное оформление может требовать карту и продлеваться платно; без карты обратитесь в поддержку Scrimba"
+        ],
+        "kz": [
+          "GitHub Pack бойынша Pro 30 күн, 40+ курс пен тапсырма; аккаунтқа бір рет",
+          "Қалыпты рәсімдеу карта сұрап, ақылы ұзартылуы мүмкін; картасыз Scrimba қолдауына жүгініңіз"
+        ],
+        "en": [
+          "30 days of Pro, 40+ courses and challenges per GitHub Pack; once per account",
+          "Standard checkout may require a card and renew; without a card contact Scrimba support"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "Откройте scrimba.com и войдите через Continue with GitHub",
+          "Нажмите Upgrade и проверьте наличие GitHub Student 30-Day Trial",
+          "Если льгота отсутствует или нет карты, напишите help@scrimba.com с GitHub username; решение зависит от поддержки",
+          "Если подключили подписку с картой, отмените продление в настройках до даты списания, если не хотите платить"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "scrimba.com ашып, Continue with GitHub арқылы кіріңіз",
+          "Upgrade басып, GitHub Student 30-Day Trial барын тексеріңіз",
+          "Жеңілдік жоқ немесе карта болмаса, GitHub username көрсетіп help@scrimba.com жазыңыз; шешім қолдауға байланысты",
+          "Картамен жазылым қоссаңыз, төлем қаламасаңыз, есептен шығару күніне дейін баптаудан ұзартуды тоқтатыңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Open scrimba.com and sign in using Continue with GitHub",
+          "Select Upgrade and confirm GitHub Student 30-Day Trial",
+          "If the offer is missing or you lack a card, email help@scrimba.com with your GitHub username; support decides",
+          "If subscribed with a card, cancel renewal in settings before billing if you do not wish to pay"
+        ]
+      },
+      "provider": "Scrimba",
+      "kind": {
+        "ru": "Онлайн-курсы",
+        "kz": "Онлайн курстар",
+        "en": "Online courses"
+      },
+      "category": "study",
+      "order": 320,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/scrimba.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Индивидуальная активация зависит от проверки сервиса"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Жеке белсендіру сервис тексерісіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Individual redemption depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "mongodb-certification",
+      "name": "MongoDB Certification",
+      "provider": "MongoDB",
+      "kind": {
+        "ru": "Сертификация",
+        "kz": "Сертификаттау",
+        "en": "Certification"
+      },
+      "color": "#00684A",
+      "url": "https://www.mongodb.com/students",
+      "summary": {
+        "ru": "Бесплатный экзамен MongoDB стоимостью $150",
+        "kz": "Құны $150 MongoDB емтиханы тегін",
+        "en": "Free MongoDB exam worth $150"
+      },
+      "description": {
+        "ru": "Профессиональная сертификация MongoDB после завершения соответствующего учебного трека. Сертификат получают только после сдачи экзамена.",
+        "kz": "Тиісті оқу трегін аяқтағаннан кейін MongoDB кәсіби сертификаттауы. Сертификат емтихан тапсырғаннан кейін ғана беріледі.",
+        "en": "Professional MongoDB certification after completing the relevant learning path. Certificate requires passing the exam."
+      },
+      "includes": [
+        "MongoDB University",
+        "Certification exam",
+        "Learning paths"
+      ],
+      "benefits": {
+        "ru": [
+          "Ваучер на экзамен стоимостью $150; все курсы выбранного трека нужно пройти и сдать",
+          "Можно получить ваучеры за разные завершённые треки; сначала закончите трек первого ваучера",
+          "Перенос или отмена экзамена без штрафа не позднее чем за 24 часа; за пропуск новый бесплатный ваучер не выдают"
+        ],
+        "kz": [
+          "Құны $150 емтихан ваучері; таңдалған тректің барлық курсын өтіп, тапсыру керек",
+          "Әртүрлі аяқталған тректер үшін ваучер алуға болады; алдымен бірінші ваучер трегін аяқтаңыз",
+          "Емтиханды айыпсыз ауыстыру не тоқтату кемінде 24 сағат бұрын; өткізіп алсаңыз жаңа тегін ваучер берілмейді"
+        ],
+        "en": [
+          "$150 exam voucher; complete and pass all courses in the selected path",
+          "Vouchers can be earned for different completed paths; finish the first voucher's path before claiming another",
+          "Reschedule or cancel at least 24 hours ahead without penalty; no replacement free voucher for a missed exam"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с подтверждённым статусом студента",
+          "На mongodb.com/students подтвердите GitHub Education и следуйте инструкции получения ваучера",
+          "В MongoDB University выберите нужный certification learning path и успешно завершите все курсы",
+          "Получите ваучер, проверьте его срок, требования к удостоверению личности и прокторингу",
+          "Запишитесь на экзамен через панель обучения, примените ваучер и сдайте экзамен; при необходимости перенесите заранее"
+        ],
+        "kz": [
+          "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "mongodb.com/students сайтында GitHub Education растаңыз және ваучер нұсқаулығын орындаңыз",
+          "MongoDB University-де тиісті certification learning path таңдап, барлық курсты сәтті аяқтаңыз",
+          "Ваучер алып, мерзімін, жеке куәлік пен прокторинг талаптарын тексеріңіз",
+          "Оқу панелінде емтиханға жазылып, ваучер қолданыңыз және тапсырыңыз; қажет болса алдын ала ауыстырыңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with verified student status",
+          "Verify GitHub Education at mongodb.com/students and follow voucher instructions",
+          "Choose a certification learning path in MongoDB University and pass all courses",
+          "Obtain the voucher and check expiry, ID and proctoring requirements",
+          "Book through the learner dashboard, apply the voucher and pass the exam; reschedule early if needed"
+        ]
+      },
+      "category": "study",
+      "order": 330,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/mongodb.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Индивидуальная активация зависит от проверки сервиса"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Жеке белсендіру сервис тексерісіне байланысты"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Individual redemption depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "microsoft-certification",
+      "name": "Microsoft Certification",
+      "provider": "Microsoft",
+      "kind": {
+        "ru": "Сертификация",
+        "kz": "Сертификаттау",
+        "en": "Certification"
+      },
+      "color": "#0078D4",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/student-discounts",
+      "summary": {
+        "ru": "Академические цены на экзамены Microsoft",
+        "kz": "Microsoft емтихандарына академиялық баға",
+        "en": "Academic pricing for Microsoft exams"
+      },
+      "description": {
+        "ru": "Скидка на подходящие сертификационные экзамены Microsoft. Размер зависит от страны и экзамена; обучение Microsoft Learn бесплатно и без льготы.",
+        "kz": "Microsoft сертификаттау емтихандарына жеңілдік. Мөлшері ел мен емтиханға байланысты; Microsoft Learn оқу материалдары жеңілдіксіз де тегін.",
+        "en": "Discount on eligible Microsoft certification exams. Amount depends on country and exam; Microsoft Learn training is free without the offer."
+      },
+      "price": "discount",
+      "priceNote": {
+        "ru": "Итоговая цена при регистрации на экзамен",
+        "kz": "Емтиханға тіркелудегі соңғы баға",
+        "en": "Final price at exam registration"
+      },
+      "includes": [
+        "Microsoft Certification",
+        "Azure",
+        "Microsoft Learn"
+      ],
+      "benefits": {
+        "ru": [
+          "Академическая цена в большинстве стран, кроме Индии и Китая; точная скидка для Казахстана не указана",
+          "Подтверждение до покупки; экзамен не становится автоматически бесплатным"
+        ],
+        "kz": [
+          "Үндістан мен Қытайдан басқа көп елде академиялық баға; Қазақстандағы нақты жеңілдік көрсетілмеген",
+          "Сатып алуға дейін растау; емтихан автоматты түрде тегін болмайды"
+        ],
+        "en": [
+          "Academic pricing in most countries except India and China; exact Kazakhstan discount not published",
+          "Verify before purchase; exams are not automatically free"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в личный профиль Microsoft Learn",
+          "Откройте Interest Survey → Career Paths → Student, завершите анкету",
+          "Пройдите проверку академического статуса по инструкции в профиле",
+          "Выберите экзамен и Казахстан, начните регистрацию и проверьте отображение академической цены до оплаты",
+          "Если скидка не отображается, обратитесь в Credentials Support до покупки"
+        ],
+        "kz": [
+          "Microsoft Learn жеке профиліне кіріңіз",
+          "Interest Survey → Career Paths → Student ашып, сауалнаманы аяқтаңыз",
+          "Профиль нұсқаулығымен академиялық мәртебені растаңыз",
+          "Емтихан мен Қазақстанды таңдап, тіркелуді бастаңыз, төлемге дейін академиялық бағаны тексеріңіз",
+          "Жеңілдік көрсетілмесе, сатып алуға дейін Credentials Support қызметіне жүгініңіз"
+        ],
+        "en": [
+          "Sign in to your personal Microsoft Learn profile",
+          "Open Interest Survey → Career Paths → Student and finish the survey",
+          "Complete academic verification as instructed in your profile",
+          "Select exam and Kazakhstan, start registration and check academic price before paying",
+          "If discount does not appear, contact Credentials Support before purchase"
+        ]
+      },
+      "category": "study",
+      "order": 340,
+      "regions": [
+        "online"
+      ],
+      "logo": "logos/microsoft.color.svg",
+      "requirements": {
+        "ru": [
+          "Действующий статус студента",
+          "Индивидуальная активация зависит от проверки сервиса"
+        ],
+        "kz": [
+          "Белсенді студент мәртебесі",
+          "Жеке белсендіру сервис тексерісіне байланысты"
+        ],
+        "en": [
+          "Current student status",
+          "Individual redemption depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "overleaf-student",
+      "name": "Overleaf Student",
+      "provider": "Overleaf",
+      "kind": {
+        "ru": "Научные документы",
+        "kz": "Ғылыми құжаттар",
+        "en": "Academic writing"
+      },
+      "color": "#47A141",
+      "url": "https://www.overleaf.com/user/subscription/plans?period=annual&plan=student",
+      "summary": {
+        "ru": "Льготный тариф LaTeX для студентов",
+        "kz": "Студенттерге LaTeX жеңілдік тарифі",
+        "en": "Discounted LaTeX student plan"
+      },
+      "description": {
+        "ru": "Облачный редактор LaTeX для дипломных работ, статей и формул. Базовая версия бесплатна всем, Student — платный план.",
+        "kz": "Диплом, мақала және формулаларға бұлттық LaTeX редакторы. Базалық нұсқа тегін, Student ақылы жоспар.",
+        "en": "Cloud LaTeX editor for theses, papers and equations. Free basic plan for all; Student is paid."
+      },
+      "price": "discount",
+      "priceNote": {
+        "ru": "Цена зависит от страны и периода оплаты",
+        "kz": "Баға елге және төлем кезеңіне байланысты",
+        "en": "Price depends on country and billing period"
+      },
+      "includes": [
+        "LaTeX",
+        "Collaboration",
+        "Track changes",
+        "AI Assistant"
+      ],
+      "benefits": {
+        "ru": [
+          "До 10 соавторов на проект, лимит компиляции в 24 раза выше Basic, история и отслеживание правок",
+          "5 использований AI в день по текущему тарифу; это не безлимитный AI",
+          "На открытой европейской странице €87/год или €9/месяц; цена Казахстана не подтверждена, проверьте при оформлении"
+        ],
+        "kz": [
+          "Жобаға 10 бірлескен авторға дейін, Basic-тен 24 есе ұзақ компиляция, тарих пен түзетулерді бақылау",
+          "Қазіргі тарифте күніне 5 AI пайдалану; шектеусіз AI емес",
+          "Ашық Еуропа бетінде €87/жыл немесе €9/ай; Қазақстан бағасы расталмаған, рәсімдеуде тексеріңіз"
+        ],
+        "en": [
+          "Up to 10 collaborators per project, 24× Basic compile timeout, history and tracked changes",
+          "Five AI uses per day under current plan; not unlimited AI",
+          "Public European page shows €87/year or €9/month; Kazakhstan price not verified, check checkout"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Зарегистрируйтесь или войдите в Overleaf",
+          "Откройте Plans and Pricing → Student, выберите период оплаты",
+          "Нажмите Get Student и пройдите проверку статуса по инструкции",
+          "Проверьте локальную цену, налоги и условия продления перед оплатой",
+          "После подключения создайте проект LaTeX; при необходимости отключите продление в настройках подписки"
+        ],
+        "kz": [
+          "Overleaf-ке тіркеліңіз немесе кіріңіз",
+          "Plans and Pricing → Student ашып, төлем кезеңін таңдаңыз",
+          "Get Student басып, нұсқаулықпен мәртебені растаңыз",
+          "Төлемге дейін жергілікті баға, салық пен ұзарту шарттарын тексеріңіз",
+          "Қосылғаннан кейін LaTeX жобасын жасаңыз; қажет болса жазылым баптауында ұзартуды өшіріңіз"
+        ],
+        "en": [
+          "Register or sign in to Overleaf",
+          "Open Plans and Pricing → Student and choose billing period",
+          "Select Get Student and complete student verification as instructed",
+          "Check local price, taxes and renewal terms before paying",
+          "After activation create a LaTeX project; disable renewal in subscription settings if needed"
+        ]
+      },
+      "category": "study",
+      "order": 350,
+      "regions": [
+        "online"
+      ],
+      "logo": "logos/overleaf.svg",
+      "requirements": {
+        "ru": [
+          "Действующий статус студента",
+          "Индивидуальная активация зависит от проверки сервиса"
+        ],
+        "kz": [
+          "Белсенді студент мәртебесі",
+          "Жеке белсендіру сервис тексерісіне байланысты"
+        ],
+        "en": [
+          "Current student status",
+          "Individual redemption depends on provider verification"
+        ]
+      }
+    },
+    {
+      "id": "ieee-xplore",
+      "name": "IEEE Xplore",
+      "provider": "IEEE",
+      "kind": {
+        "ru": "Научная база данных",
+        "kz": "Ғылыми дерекқор",
+        "en": "Research database"
+      },
+      "color": "#00629B",
+      "url": "https://library.satbayev.university/ru/resources",
+      "summary": {
+        "ru": "Научные публикации через библиотеку Satbayev",
+        "kz": "Satbayev кітапханасы арқылы ғылыми жарияланымдар",
+        "en": "Research papers through Satbayev library"
+      },
+      "description": {
+        "ru": "Университетский доступ к IEEE Xplore: электроника, инженерия, IT, робототехника и телекоммуникации. Объём зависит от подписки.",
+        "kz": "IEEE Xplore университеттік қолжетімділігі: электроника, инженерия, IT, робототехника және телекоммуникация. Көлемі жазылымға байланысты.",
+        "en": "University IEEE Xplore access for electronics, engineering, IT, robotics and telecom. Coverage depends on subscription."
+      },
+      "includes": [
+        "IEEE Xplore",
+        "Journal articles",
+        "Conference papers"
+      ],
+      "benefits": {
+        "ru": [
+          "Библиотека официально указывает IEEE Xplore среди подписных ресурсов",
+          "Доступ по IP кампуса; полный текст только в рамках подписки, не весь каталог стандартов и журналов"
+        ],
+        "kz": [
+          "Кітапхана IEEE Xplore-ды жазылым ресурстары арасында ресми көрсетеді",
+          "Кампус IP арқылы кіру; толық мәтін тек жазылым шеңберінде, барлық стандарт пен журнал емес"
+        ],
+        "en": [
+          "Library officially lists IEEE Xplore among subscribed resources",
+          "Campus IP access; full text only within subscription coverage, not every standard or journal"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте сайт научной библиотеки → Ресурсы, находясь в сети университета",
+          "В списке баз найдите IEEE Xplore и нажмите ссылку доступа",
+          "Выполните поиск по теме, DOI или названию статьи",
+          "Откройте доступный PDF или HTML; не покупайте статью, не проверив университетский доступ",
+          "При отсутствии доступа обратитесь в информационно-ресурсный центр, ГМК, каб. 181; уточните удалённый доступ"
+        ],
+        "kz": [
+          "Университет желісінде ғылыми кітапхана сайты → Ресурстар бөлімін ашыңыз",
+          "Дерекқор тізімінен IEEE Xplore тауып, кіру сілтемесін басыңыз",
+          "Тақырып, DOI немесе мақала атауымен іздеңіз",
+          "Қолжетімді PDF немесе HTML ашыңыз; университет қолжетімділігін тексермей мақала сатып алмаңыз",
+          "Қолжетімділік болмаса ақпараттық-ресурстық орталыққа, ГМК, 181 кабинетке хабарласыңыз; қашықтан кіруді нақтылаңыз"
+        ],
+        "en": [
+          "On the university network open the Scientific Library website → Resources",
+          "Find IEEE Xplore in the database list and follow its access link",
+          "Search by topic, DOI or paper title",
+          "Open available PDF or HTML; check institutional access before purchasing an article",
+          "If access fails contact the Information Resource Centre, room 181, and ask about remote access"
+        ]
+      },
+      "regions": [
+        "almaty"
+      ],
+      "category": "study",
+      "order": 360,
+      "price": "free",
+      "logo": "logos/ieee.svg",
+      "requirements": {
+        "ru": [
+          "Студент или преподаватель Satbayev University; доступ по IP университета",
+          "Удалённый доступ уточняйте в библиотеке, ГМК, кабинет 181"
+        ],
+        "kz": [
+          "Satbayev University студенті немесе оқытушысы; университет IP арқылы кіру",
+          "Қашықтан кіруді кітапханадан нақтылаңыз, ГМК, 181 кабинет"
+        ],
+        "en": [
+          "Satbayev University student or faculty; campus IP access",
+          "Ask the library about remote access, Main Mining Building, room 181"
+        ]
+      }
+    },
+    {
+      "id": "scopus",
+      "name": "Scopus",
+      "provider": "Elsevier",
+      "kind": {
+        "ru": "Научная база данных",
+        "kz": "Ғылыми дерекқор",
+        "en": "Research database"
+      },
+      "color": "#E9711C",
+      "url": "https://library.satbayev.university/ru/resources",
+      "summary": {
+        "ru": "Поиск научных статей и цитирований через Satbayev",
+        "kz": "Satbayev арқылы ғылыми мақалалар мен дәйексөздерді іздеу",
+        "en": "Research and citation search through Satbayev"
+      },
+      "description": {
+        "ru": "Реферативная и библиографическая база для поиска литературы, авторов, журналов и анализа цитируемости. Не является полнотекстовой библиотекой.",
+        "kz": "Әдебиет, автор, журнал іздеу және дәйексөзді талдау үшін библиографиялық база. Толық мәтін кітапханасы емес.",
+        "en": "Abstract and citation database for literature, authors, journals and citation analysis. Not a full-text library."
+      },
+      "includes": [
+        "Document search",
+        "Author search",
+        "Citation analysis"
+      ],
+      "benefits": {
+        "ru": [
+          "Лицензионный доступ подтверждён официальной страницей библиотеки Satbayev",
+          "Удобен для обзора литературы к диплому; наличие записи не означает доступ к полному тексту"
+        ],
+        "kz": [
+          "Лицензиялық қолжетімділік Satbayev кітапханасының ресми бетімен расталған",
+          "Дипломға әдебиет шолуына ыңғайлы; жазбаның болуы толық мәтінге қолжетімділік емес"
+        ],
+        "en": [
+          "Licensed access listed on Satbayev library's official page",
+          "Useful for thesis literature reviews; an indexed record does not guarantee full text"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте сайт научной библиотеки → Ресурсы, находясь в сети университета",
+          "В разделе Scopus выберите «Лицензионный доступ»",
+          "Проверьте наличие университетского доступа; откройте поиск документов",
+          "Введите ключевые слова, используйте фильтры года и области, экспортируйте нужные библиографические данные",
+          "При отсутствии доступа обратитесь в информационно-ресурсный центр, ГМК, каб. 181; уточните удалённый доступ"
+        ],
+        "kz": [
+          "Университет желісінде ғылыми кітапхана сайты → Ресурстар бөлімін ашыңыз",
+          "Scopus бөлімінде «Лицензиялық қолжетімділік» таңдаңыз",
+          "Университет қолжетімділігін тексеріп, құжат іздеуді ашыңыз",
+          "Кілт сөздерді енгізіп, жыл мен сала сүзгілерін қолданыңыз, библиографиялық деректерді экспорттаңыз",
+          "Қолжетімділік болмаса ақпараттық-ресурстық орталыққа, ГМК, 181 кабинетке хабарласыңыз; қашықтан кіруді нақтылаңыз"
+        ],
+        "en": [
+          "On the university network open the Scientific Library website → Resources",
+          "Under Scopus select the licensed access link",
+          "Confirm institutional access and open document search",
+          "Enter keywords, filter by year and field, export needed bibliographic data",
+          "If access fails contact the Information Resource Centre, room 181, and ask about remote access"
+        ]
+      },
+      "regions": [
+        "almaty"
+      ],
+      "category": "study",
+      "order": 370,
+      "price": "free",
+      "logo": "logos/scopus.svg",
+      "requirements": {
+        "ru": [
+          "Студент или преподаватель Satbayev University; доступ по IP университета",
+          "Удалённый доступ уточняйте в библиотеке, ГМК, кабинет 181"
+        ],
+        "kz": [
+          "Satbayev University студенті немесе оқытушысы; университет IP арқылы кіру",
+          "Қашықтан кіруді кітапханадан нақтылаңыз, ГМК, 181 кабинет"
+        ],
+        "en": [
+          "Satbayev University student or faculty; campus IP access",
+          "Ask the library about remote access, Main Mining Building, room 181"
+        ]
+      }
     }
   ]
 }

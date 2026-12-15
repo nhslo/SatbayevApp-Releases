@@ -1,0 +1,143 @@
+{
+  "id": "ieee-xplore",
+  "name": "IEEE Xplore",
+  "provider": "IEEE",
+  "kind": {
+    "ru": "Научная база данных",
+    "kz": "Ғылыми дерекқор",
+    "en": "Research database"
+  },
+  "color": "#00629B",
+  "url": "https://library.satbayev.university/ru/resources",
+  "sources": [
+    "https://library.satbayev.university/ru/resources",
+    "https://library.satbayev.university/ru",
+    "https://ieeexplore.ieee.org/"
+  ],
+  "summary": {
+    "ru": "Научные публикации через библиотеку Satbayev",
+    "kz": "Satbayev кітапханасы арқылы ғылыми жарияланымдар",
+    "en": "Research papers through Satbayev library"
+  },
+  "description": {
+    "ru": "Университетский доступ к IEEE Xplore: электроника, инженерия, IT, робототехника и телекоммуникации. Объём зависит от подписки.",
+    "kz": "IEEE Xplore университеттік қолжетімділігі: электроника, инженерия, IT, робототехника және телекоммуникация. Көлемі жазылымға байланысты.",
+    "en": "University IEEE Xplore access for electronics, engineering, IT, robotics and telecom. Coverage depends on subscription."
+  },
+  "includes": [
+    "IEEE Xplore",
+    "Journal articles",
+    "Conference papers"
+  ],
+  "benefits": {
+    "ru": [
+      "Библиотека официально указывает IEEE Xplore среди подписных ресурсов",
+      "Доступ по IP кампуса; полный текст только в рамках подписки, не весь каталог стандартов и журналов"
+    ],
+    "kz": [
+      "Кітапхана IEEE Xplore-ды жазылым ресурстары арасында ресми көрсетеді",
+      "Кампус IP арқылы кіру; толық мәтін тек жазылым шеңберінде, барлық стандарт пен журнал емес"
+    ],
+    "en": [
+      "Library officially lists IEEE Xplore among subscribed resources",
+      "Campus IP access; full text only within subscription coverage, not every standard or journal"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте сайт научной библиотеки → Ресурсы, находясь в сети университета",
+      "В списке баз найдите IEEE Xplore и нажмите ссылку доступа",
+      "Выполните поиск по теме, DOI или названию статьи",
+      "Откройте доступный PDF или HTML; не покупайте статью, не проверив университетский доступ",
+      "При отсутствии доступа обратитесь в информационно-ресурсный центр, ГМК, каб. 181; уточните удалённый доступ"
+    ],
+    "kz": [
+      "Университет желісінде ғылыми кітапхана сайты → Ресурстар бөлімін ашыңыз",
+      "Дерекқор тізімінен IEEE Xplore тауып, кіру сілтемесін басыңыз",
+      "Тақырып, DOI немесе мақала атауымен іздеңіз",
+      "Қолжетімді PDF немесе HTML ашыңыз; университет қолжетімділігін тексермей мақала сатып алмаңыз",
+      "Қолжетімділік болмаса ақпараттық-ресурстық орталыққа, ГМК, 181 кабинетке хабарласыңыз; қашықтан кіруді нақтылаңыз"
+    ],
+    "en": [
+      "On the university network open the Scientific Library website → Resources",
+      "Find IEEE Xplore in the database list and follow its access link",
+      "Search by topic, DOI or paper title",
+      "Open available PDF or HTML; check institutional access before purchasing an article",
+      "If access fails contact the Information Resource Centre, room 181, and ask about remote access"
+    ]
+  },
+  "duration": {
+    "ru": "Пока действует подписка университета",
+    "kz": "Университет жазылымы жарамды болғанша",
+    "en": "While the university subscription is active"
+  },
+  "renewal": {
+    "ru": "Продление зависит от университета, не от студента",
+    "kz": "Ұзарту студентке емес, университетке байланысты",
+    "en": "Renewal depends on the university, not the student"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "regions": [
+    "almaty"
+  ],
+  "restrictions": {
+    "ru": [
+      "Только лицензированный контент; удалённый доступ для IEEE отдельно не подтверждён"
+    ],
+    "kz": [
+      "Тек лицензияланған контент; IEEE қашықтан кіруі бөлек расталмаған"
+    ],
+    "en": [
+      "Licensed content only; remote IEEE access not separately confirmed"
+    ]
+  },
+  "category": "study",
+  "order": 360,
+  "price": "free",
+  "logo": "logos/ieee.svg",
+  "requirements": {
+    "ru": [
+      "Студент или преподаватель Satbayev University; доступ по IP университета",
+      "Удалённый доступ уточняйте в библиотеке, ГМК, кабинет 181"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы; университет IP арқылы кіру",
+      "Қашықтан кіруді кітапханадан нақтылаңыз, ГМК, 181 кабинет"
+    ],
+    "en": [
+      "Satbayev University student or faculty; campus IP access",
+      "Ask the library about remote access, Main Mining Building, room 181"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студент или преподаватель Satbayev University; доступ по IP университета",
+      "Удалённый доступ уточняйте в библиотеке, ГМК, кабинет 181"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы; университет IP арқылы кіру",
+      "Қашықтан кіруді кітапханадан нақтылаңыз, ГМК, 181 кабинет"
+    ],
+    "en": [
+      "Satbayev University student or faculty; campus IP access",
+      "Ask the library about remote access, Main Mining Building, room 181"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Студент или преподаватель Satbayev University; доступ по IP университета"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы; университет IP арқылы кіру"
+    ],
+    "en": [
+      "Satbayev University student or faculty; campus IP access"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "confirmed"
+  }
+}

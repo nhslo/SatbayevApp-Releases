@@ -1,0 +1,144 @@
+{
+  "id": "codedex",
+  "name": "Codédex",
+  "color": "#29395D",
+  "url": "https://education.github.com/pack",
+  "sources": [
+    "https://education.github.com/pack",
+    "https://www.codedex.io/blog/github-student-developer-pack-update"
+  ],
+  "summary": {
+    "ru": "1 месяц Codédex Club бесплатно",
+    "kz": "Codédex Club 1 ай тегін",
+    "en": "One free month of Codédex Club"
+  },
+  "description": {
+    "ru": "Игровое обучение основам программирования для начинающих. С 1 ноября 2026 срок льготы сокращён с 6 до 1 месяца.",
+    "kz": "Бастаушыларға ойын түрінде бағдарламалау. 2026 жылғы 1 қарашадан жеңілдік 6 айдан 1 айға қысқарған.",
+    "en": "Gamified beginner programming. From November 1, 2026, the offer changed from six months to one."
+  },
+  "includes": [
+    "Python",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Git"
+  ],
+  "benefits": {
+    "ru": [
+      "Один месяц Club по актуальному предложению; старые описания на 6 месяцев не применяются к новым активациям",
+      "Подходит новичкам; банковская карта и автоматическое продление не подтверждены"
+    ],
+    "kz": [
+      "Қазіргі ұсыныс бойынша Club бір ай; жаңа белсендіруге ескі 6 ай шарты қолданылмайды",
+      "Бастаушыларға жарайды; карта мен автоматты ұзарту расталмаған"
+    ],
+    "en": [
+      "One month of Club under current offer; old six-month terms do not apply to new redemptions",
+      "Useful for beginners; card and automatic renewal not verified"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с подтверждённым статусом студента",
+      "В GitHub Pack найдите Codédex и откройте ссылку получения льготы",
+      "Войдите или зарегистрируйтесь в Codédex, подтвердите статус через GitHub",
+      "Убедитесь, что льготный срок и цена отображаются правильно; проверьте условия оплаты",
+      "Пройдите выбранные уроки до истечения месяца; проверьте условия окончания Club"
+    ],
+    "kz": [
+      "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "GitHub Pack ішінен Codédex тауып, жеңілдік алу сілтемесін ашыңыз",
+      "Codédex-ке кіріңіз немесе тіркеліңіз, мәртебені GitHub арқылы растаңыз",
+      "Жеңілдік мерзімі мен баға дұрыс көрсетілгенін және төлем шарттарын тексеріңіз",
+      "Бір ай біткенге дейін таңдалған сабақтарды өтіңіз; Club аяқталу шарттарын тексеріңіз"
+    ],
+    "en": [
+      "Sign in to GitHub with verified student status",
+      "Find Codédex in GitHub Pack and open its redemption link",
+      "Sign in or register at Codédex and verify through GitHub",
+      "Confirm the promotional term and price; review billing terms",
+      "Finish selected lessons before the month expires; check Club expiry terms"
+    ]
+  },
+  "duration": {
+    "ru": "1 месяц",
+    "kz": "1 ай",
+    "en": "1 month"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "restrictions": {
+    "ru": [
+      "Не обещается прежний шестимесячный срок"
+    ],
+    "kz": [
+      "Бұрынғы алты ай мерзіміне кепілдік жоқ"
+    ],
+    "en": [
+      "Former six-month period is not guaranteed"
+    ]
+  },
+  "provider": "Codédex",
+  "kind": {
+    "ru": "Онлайн-курсы",
+    "kz": "Онлайн курстар",
+    "en": "Online courses"
+  },
+  "category": "study",
+  "order": 300,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/codedex.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Индивидуальная активация зависит от проверки сервиса"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Жеке белсендіру сервис тексерісіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Individual redemption depends on provider verification"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Индивидуальная активация зависит от проверки сервиса"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Жеке белсендіру сервис тексерісіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Individual redemption depends on provider verification"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Активный GitHub Student Developer Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack"
+    ]
+  },
+  "renewal": {
+    "ru": "Повторная льготная активация не гарантирована",
+    "kz": "Қайта жеңілдікпен белсендіруге кепілдік жоқ",
+    "en": "Repeat redemption is not guaranteed"
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}
