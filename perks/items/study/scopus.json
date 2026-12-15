@@ -1,0 +1,143 @@
+{
+  "id": "scopus",
+  "name": "Scopus",
+  "provider": "Elsevier",
+  "kind": {
+    "ru": "Научная база данных",
+    "kz": "Ғылыми дерекқор",
+    "en": "Research database"
+  },
+  "color": "#E9711C",
+  "url": "https://library.satbayev.university/ru/resources",
+  "sources": [
+    "https://library.satbayev.university/ru/resources",
+    "https://library.satbayev.university/ru",
+    "https://www.scopus.com/"
+  ],
+  "summary": {
+    "ru": "Поиск научных статей и цитирований через Satbayev",
+    "kz": "Satbayev арқылы ғылыми мақалалар мен дәйексөздерді іздеу",
+    "en": "Research and citation search through Satbayev"
+  },
+  "description": {
+    "ru": "Реферативная и библиографическая база для поиска литературы, авторов, журналов и анализа цитируемости. Не является полнотекстовой библиотекой.",
+    "kz": "Әдебиет, автор, журнал іздеу және дәйексөзді талдау үшін библиографиялық база. Толық мәтін кітапханасы емес.",
+    "en": "Abstract and citation database for literature, authors, journals and citation analysis. Not a full-text library."
+  },
+  "includes": [
+    "Document search",
+    "Author search",
+    "Citation analysis"
+  ],
+  "benefits": {
+    "ru": [
+      "Лицензионный доступ подтверждён официальной страницей библиотеки Satbayev",
+      "Удобен для обзора литературы к диплому; наличие записи не означает доступ к полному тексту"
+    ],
+    "kz": [
+      "Лицензиялық қолжетімділік Satbayev кітапханасының ресми бетімен расталған",
+      "Дипломға әдебиет шолуына ыңғайлы; жазбаның болуы толық мәтінге қолжетімділік емес"
+    ],
+    "en": [
+      "Licensed access listed on Satbayev library's official page",
+      "Useful for thesis literature reviews; an indexed record does not guarantee full text"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте сайт научной библиотеки → Ресурсы, находясь в сети университета",
+      "В разделе Scopus выберите «Лицензионный доступ»",
+      "Проверьте наличие университетского доступа; откройте поиск документов",
+      "Введите ключевые слова, используйте фильтры года и области, экспортируйте нужные библиографические данные",
+      "При отсутствии доступа обратитесь в информационно-ресурсный центр, ГМК, каб. 181; уточните удалённый доступ"
+    ],
+    "kz": [
+      "Университет желісінде ғылыми кітапхана сайты → Ресурстар бөлімін ашыңыз",
+      "Scopus бөлімінде «Лицензиялық қолжетімділік» таңдаңыз",
+      "Университет қолжетімділігін тексеріп, құжат іздеуді ашыңыз",
+      "Кілт сөздерді енгізіп, жыл мен сала сүзгілерін қолданыңыз, библиографиялық деректерді экспорттаңыз",
+      "Қолжетімділік болмаса ақпараттық-ресурстық орталыққа, ГМК, 181 кабинетке хабарласыңыз; қашықтан кіруді нақтылаңыз"
+    ],
+    "en": [
+      "On the university network open the Scientific Library website → Resources",
+      "Under Scopus select the licensed access link",
+      "Confirm institutional access and open document search",
+      "Enter keywords, filter by year and field, export needed bibliographic data",
+      "If access fails contact the Information Resource Centre, room 181, and ask about remote access"
+    ]
+  },
+  "duration": {
+    "ru": "Пока действует подписка университета",
+    "kz": "Университет жазылымы жарамды болғанша",
+    "en": "While the university subscription is active"
+  },
+  "renewal": {
+    "ru": "Продление зависит от университета, не от студента",
+    "kz": "Ұзарту студентке емес, университетке байланысты",
+    "en": "Renewal depends on the university, not the student"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "regions": [
+    "almaty"
+  ],
+  "restrictions": {
+    "ru": [
+      "Не даёт автоматически полного текста статей; удалённый доступ уточняется отдельно"
+    ],
+    "kz": [
+      "Мақалалардың толық мәтінін автоматты бермейді; қашықтан кіру бөлек нақтыланады"
+    ],
+    "en": [
+      "Does not automatically grant article full text; remote access requires separate confirmation"
+    ]
+  },
+  "category": "study",
+  "order": 370,
+  "price": "free",
+  "logo": "logos/scopus.svg",
+  "requirements": {
+    "ru": [
+      "Студент или преподаватель Satbayev University; доступ по IP университета",
+      "Удалённый доступ уточняйте в библиотеке, ГМК, кабинет 181"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы; университет IP арқылы кіру",
+      "Қашықтан кіруді кітапханадан нақтылаңыз, ГМК, 181 кабинет"
+    ],
+    "en": [
+      "Satbayev University student or faculty; campus IP access",
+      "Ask the library about remote access, Main Mining Building, room 181"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студент или преподаватель Satbayev University; доступ по IP университета",
+      "Удалённый доступ уточняйте в библиотеке, ГМК, кабинет 181"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы; университет IP арқылы кіру",
+      "Қашықтан кіруді кітапханадан нақтылаңыз, ГМК, 181 кабинет"
+    ],
+    "en": [
+      "Satbayev University student or faculty; campus IP access",
+      "Ask the library about remote access, Main Mining Building, room 181"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Студент или преподаватель Satbayev University; доступ по IP университета"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы; университет IP арқылы кіру"
+    ],
+    "en": [
+      "Satbayev University student or faculty; campus IP access"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "confirmed"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "id": "mongodb-certification",
+  "name": "MongoDB Certification",
+  "provider": "MongoDB",
+  "kind": {
+    "ru": "Сертификация",
+    "kz": "Сертификаттау",
+    "en": "Certification"
+  },
+  "color": "#00684A",
+  "url": "https://www.mongodb.com/students",
+  "sources": [
+    "https://www.mongodb.com/students",
+    "https://learn.mongodb.com/pages/mongodb-associate-developer-exam"
+  ],
+  "summary": {
+    "ru": "Бесплатный экзамен MongoDB стоимостью $150",
+    "kz": "Құны $150 MongoDB емтиханы тегін",
+    "en": "Free MongoDB exam worth $150"
+  },
+  "description": {
+    "ru": "Профессиональная сертификация MongoDB после завершения соответствующего учебного трека. Сертификат получают только после сдачи экзамена.",
+    "kz": "Тиісті оқу трегін аяқтағаннан кейін MongoDB кәсіби сертификаттауы. Сертификат емтихан тапсырғаннан кейін ғана беріледі.",
+    "en": "Professional MongoDB certification after completing the relevant learning path. Certificate requires passing the exam."
+  },
+  "includes": [
+    "MongoDB University",
+    "Certification exam",
+    "Learning paths"
+  ],
+  "benefits": {
+    "ru": [
+      "Ваучер на экзамен стоимостью $150; все курсы выбранного трека нужно пройти и сдать",
+      "Можно получить ваучеры за разные завершённые треки; сначала закончите трек первого ваучера",
+      "Перенос или отмена экзамена без штрафа не позднее чем за 24 часа; за пропуск новый бесплатный ваучер не выдают"
+    ],
+    "kz": [
+      "Құны $150 емтихан ваучері; таңдалған тректің барлық курсын өтіп, тапсыру керек",
+      "Әртүрлі аяқталған тректер үшін ваучер алуға болады; алдымен бірінші ваучер трегін аяқтаңыз",
+      "Емтиханды айыпсыз ауыстыру не тоқтату кемінде 24 сағат бұрын; өткізіп алсаңыз жаңа тегін ваучер берілмейді"
+    ],
+    "en": [
+      "$150 exam voucher; complete and pass all courses in the selected path",
+      "Vouchers can be earned for different completed paths; finish the first voucher's path before claiming another",
+      "Reschedule or cancel at least 24 hours ahead without penalty; no replacement free voucher for a missed exam"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с подтверждённым статусом студента",
+      "На mongodb.com/students подтвердите GitHub Education и следуйте инструкции получения ваучера",
+      "В MongoDB University выберите нужный certification learning path и успешно завершите все курсы",
+      "Получите ваучер, проверьте его срок, требования к удостоверению личности и прокторингу",
+      "Запишитесь на экзамен через панель обучения, примените ваучер и сдайте экзамен; при необходимости перенесите заранее"
+    ],
+    "kz": [
+      "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "mongodb.com/students сайтында GitHub Education растаңыз және ваучер нұсқаулығын орындаңыз",
+      "MongoDB University-де тиісті certification learning path таңдап, барлық курсты сәтті аяқтаңыз",
+      "Ваучер алып, мерзімін, жеке куәлік пен прокторинг талаптарын тексеріңіз",
+      "Оқу панелінде емтиханға жазылып, ваучер қолданыңыз және тапсырыңыз; қажет болса алдын ала ауыстырыңыз"
+    ],
+    "en": [
+      "Sign in to GitHub with verified student status",
+      "Verify GitHub Education at mongodb.com/students and follow voucher instructions",
+      "Choose a certification learning path in MongoDB University and pass all courses",
+      "Obtain the voucher and check expiry, ID and proctoring requirements",
+      "Book through the learner dashboard, apply the voucher and pass the exam; reschedule early if needed"
+    ]
+  },
+  "duration": {
+    "ru": "До срока действия выданного ваучера",
+    "kz": "Берілген ваучер мерзіміне дейін",
+    "en": "Until the issued voucher expires"
+  },
+  "renewal": {
+    "ru": "Новые ваучеры за другие завершённые треки; пропущенный экзамен не заменяется бесплатно",
+    "kz": "Басқа аяқталған тректер үшін жаңа ваучерлер; өткізіп алған емтихан тегін ауыстырылмайды",
+    "en": "Additional vouchers for other completed paths; missed exams not replaced free"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "no",
+  "restrictions": {
+    "ru": [
+      "Ваучер не является сертификатом; результат зависит от сдачи экзамена"
+    ],
+    "kz": [
+      "Ваучер сертификат емес; нәтиже емтиханға байланысты"
+    ],
+    "en": [
+      "Voucher is not a certificate; passing the exam is required"
+    ]
+  },
+  "category": "study",
+  "order": 330,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/mongodb.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Индивидуальная активация зависит от проверки сервиса"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Жеке белсендіру сервис тексерісіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Individual redemption depends on provider verification"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Индивидуальная активация зависит от проверки сервиса"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Жеке белсендіру сервис тексерісіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Individual redemption depends on provider verification"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Активный GitHub Student Developer Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}
