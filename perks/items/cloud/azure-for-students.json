@@ -1,82 +1,140 @@
 {
   "id": "azure-for-students",
   "order": 60,
-  "name": "Azure for Students",
-  "provider": "Microsoft Azure",
-  "kind": {
-    "ru": "Облачный кредит",
-    "kz": "Бұлттық кредит",
-    "en": "Cloud credit"
-  },
   "category": "cloud",
   "regions": [
     "online"
   ],
+  "name": "Azure for Students",
+  "provider": "Microsoft Azure",
   "price": "free",
   "priceNote": {
-    "ru": "Кредит $100 на 12 месяцев",
-    "kz": "12 айға $100 кредит",
-    "en": "$100 credit for 12 months"
+    "ru": "Кредит $100 на 12 месяцев, карта не нужна",
+    "kz": "12 айға $100 кредит, карта қажет емес",
+    "en": "$100 credit for 12 months, no card needed"
   },
   "color": "#0078D4",
-  "logo": "logos/microsoft.color.svg",
-  "url": "https://azure.microsoft.com/free/students/",
+  "logo": "logos/azure.color.svg",
+  "url": "https://azure.microsoft.com/en-us/free/students/",
   "summary": {
-    "ru": "Облачный кредит без банковской карты",
-    "kz": "Банк картасынсыз бұлттық кредит",
-    "en": "Cloud credit with no credit card"
+    "ru": "$100 на облачные сервисы на год без банковской карты",
+    "kz": "Бұлттық сервистерге бір жылға $100, банк картасынсыз",
+    "en": "$100 for cloud services for a year, no bank card"
   },
   "description": {
-    "ru": "Кредит на облачные сервисы Azure для учебных проектов, без банковской карты.",
-    "kz": "Оқу жобаларына Azure бұлттық сервистеріне кредит, банк картасынсыз.",
-    "en": "Credit for Azure cloud services for your projects, no credit card needed."
+    "ru": "Кредит можно тратить на виртуальные машины, базы данных, хостинг и ИИ-сервисы Azure. Часть сервисов бесплатна сверх кредита.",
+    "kz": "Кредитті Azure виртуалды машиналарына, дерекқорларына, хостингіне және ЖИ сервистеріне жұмсауға болады. Кей сервистер кредиттен тыс тегін.",
+    "en": "Spend the credit on Azure virtual machines, databases, hosting and AI services. Some services are free on top of the credit."
   },
+  "includes": [
+    "Virtual Machines",
+    "App Service",
+    "Azure SQL",
+    "Azure Functions"
+  ],
   "benefits": {
     "ru": [
-      "Кредит на облачные сервисы Azure",
-      "Набор популярных сервисов бесплатно",
-      "Банковская карта не нужна"
+      "$100 на любые подходящие сервисы Azure",
+      "Более 65 сервисов с постоянным бесплатным лимитом"
     ],
     "kz": [
-      "Azure бұлттық сервистеріне кредит",
-      "Танымал сервистер жинағы тегін",
-      "Банк картасы қажет емес"
+      "Azure-дің сәйкес сервистеріне $100",
+      "Тұрақты тегін лимиті бар 65-тен астам сервис"
     ],
     "en": [
-      "Credit for Azure cloud services",
-      "A set of popular services for free",
-      "No credit card needed"
+      "$100 for eligible Azure services",
+      "More than 65 services with an always-free allowance"
     ]
   },
   "steps": {
     "ru": [
       "Откройте страницу Azure for Students и нажмите «Start free»",
-      "Войдите университетской почтой",
-      "Подтвердите статус студента"
+      "Войдите в аккаунт Microsoft",
+      "Выберите университет, введите учебную почту и откройте ссылку из письма",
+      "Проверьте остаток и срок кредита в портале Azure, раздел «Education»",
+      "Удаляйте ненужные ресурсы, чтобы кредит не закончился раньше срока"
     ],
     "kz": [
-      "Azure for Students бетін ашып, «Start free» басыңыз",
-      "Университет поштасымен кіріңіз",
-      "Студент мәртебесін растаңыз"
+      "Azure for Students бетін ашып, «Start free» түймесін басыңыз",
+      "Microsoft аккаунтына кіріңіз",
+      "Университетті таңдап, оқу поштасын енгізіңіз және хаттағы сілтемені ашыңыз",
+      "Кредит қалдығы мен мерзімін Azure порталының «Education» бөлімінен тексеріңіз",
+      "Кредит мерзімінен бұрын таусылмауы үшін қажетсіз ресурстарды жойыңыз"
     ],
     "en": [
-      "Open Azure for Students and press “Start free”",
-      "Sign in with your university email",
-      "Confirm that you are a student"
+      "Open the Azure for Students page and press “Start free”",
+      "Sign in to your Microsoft account",
+      "Choose your university, enter your university email and open the link in the message",
+      "Check the remaining credit and end date in the Azure portal under “Education”",
+      "Delete resources you no longer need so the credit lasts"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты очной формы от 18 лет"
+    ],
+    "kz": [
+      "18 жастан асқан күндізгі бөлім студенттері"
+    ],
+    "en": [
+      "Full-time students aged 18 or over"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Адрес учебной почты"
+    ],
+    "kz": [
+      "Оқу поштасының мекенжайы"
+    ],
+    "en": [
+      "Your university email address"
     ]
   },
   "requirements": {
     "ru": [
-      "Студент от 18 лет",
-      "Университетская почта"
+      "Аккаунт Microsoft"
     ],
     "kz": [
-      "18 жастан асқан студент",
-      "Университет поштасы"
+      "Microsoft аккаунты"
     ],
     "en": [
-      "A student aged 18 or over",
-      "A university email"
+      "A Microsoft account"
     ]
-  }
+  },
+  "restrictions": {
+    "ru": [
+      "Одна подписка на студента, остаток не переносится",
+      "Когда кредит или срок закончится, сервисы остановятся, пока вы не перейдёте на оплату"
+    ],
+    "kz": [
+      "Бір студентке бір жазылым, қалдық келесі жылға өтпейді",
+      "Кредит немесе мерзім аяқталса, ақылы тарифке көшкенше сервистер тоқтайды"
+    ],
+    "en": [
+      "One subscription per student, unused credit does not roll over",
+      "When the credit or term ends, services stop until you switch to a paid plan"
+    ]
+  },
+  "duration": {
+    "ru": "12 месяцев",
+    "kz": "12 ай",
+    "en": "12 months"
+  },
+  "renewal": {
+    "ru": "раз в год с новым кредитом $100, пока вы учитесь",
+    "kz": "оқып жүргенде жылына бір рет жаңа $100 кредитпен",
+    "en": "once a year with a new $100 credit while you study"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "conditional"
+  },
+  "sources": [
+    "https://azure.microsoft.com/en-us/free/students/",
+    "https://learn.microsoft.com/en-us/azure/education-hub/about-azure-for-students"
+  ],
+  "lastVerified": "2026-12-15"
 }
