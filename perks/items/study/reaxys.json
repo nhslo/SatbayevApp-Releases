@@ -1,0 +1,152 @@
+{
+  "id": "reaxys",
+  "name": "Reaxys",
+  "provider": "Elsevier",
+  "color": "#EB6500",
+  "kind": {
+    "ru": "Научная база данных",
+    "kz": "Ғылыми дерекқор",
+    "en": "Research database"
+  },
+  "summary": {
+    "ru": "Данные о химических соединениях и реакциях",
+    "kz": "Химиялық қосылыстар мен реакциялар деректері",
+    "en": "Chemical compound and reaction data"
+  },
+  "description": {
+    "ru": "Специализированная база для химии и химической технологии: свойства веществ, реакции и научные источники.",
+    "kz": "Химия және химиялық технологияға арналған база: зат қасиеттері, реакциялар мен ғылыми дереккөздер.",
+    "en": "Specialized chemistry and chemical engineering database: compound properties, reactions and research references."
+  },
+  "includes": [
+    "Compound search",
+    "Reaction search",
+    "Chemical literature"
+  ],
+  "benefits": {
+    "ru": [
+      "Reaxys прямо указан среди подписных баз библиотеки Satbayev",
+      "Особенно полезен студентам химии, материаловедения и химической технологии"
+    ],
+    "kz": [
+      "Reaxys Satbayev кітапханасының жазылым базалары арасында көрсетілген",
+      "Химия, материалтану және химиялық технология студенттеріне пайдалы"
+    ],
+    "en": [
+      "Reaxys is explicitly listed among Satbayev library subscriptions",
+      "Especially useful for chemistry, materials science and chemical engineering students"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте официальный раздел «Ресурсы» научной библиотеки",
+      "Для доступа по IP используйте компьютер в сети университета",
+      "Найдите Reaxys в разделе Elsevier и перейдите по ссылке доступа",
+      "Ищите вещества по названию, идентификатору или структуре; используйте ссылки на источники",
+      "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+    ],
+    "kz": [
+      "Ғылыми кітапхананың ресми «Ресурстар» бөлімін ашыңыз",
+      "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+      "Elsevier бөлімінен Reaxys тауып, қолжетімділік сілтемесін ашыңыз",
+      "Заттарды атауы, идентификаторы немесе құрылымы бойынша іздеңіз; дереккөз сілтемелерін пайдаланыңыз",
+      "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+    ],
+    "en": [
+      "Open the Scientific Library's official Resources page",
+      "For IP-based access use a computer on the university network",
+      "Find Reaxys under Elsevier and follow the access link",
+      "Search compounds by name, identifier or structure; use source references",
+      "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+    ]
+  },
+  "order": 400,
+  "category": "study",
+  "regions": [
+    "almaty"
+  ],
+  "price": "free",
+  "logo": "logos/elsevier.svg",
+  "url": "https://library.satbayev.university/ru/resources",
+  "sources": [
+    "https://library.satbayev.university/ru/resources",
+    "https://library.satbayev.university/ru/instructions",
+    "https://www.reaxys.com/"
+  ],
+  "requirements": {
+    "ru": [
+      "Студент или преподаватель Satbayev University",
+      "Для доступа по IP используйте компьютер в сети университета",
+      "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы",
+      "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+      "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+    ],
+    "en": [
+      "Satbayev University student or faculty",
+      "For IP-based access use a computer on the university network",
+      "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студент или преподаватель Satbayev University",
+      "Для доступа по IP используйте компьютер в сети университета",
+      "При проблемах обратитесь в информационно-ресурсный центр библиотеки, ГМК, каб. 181"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы",
+      "IP арқылы кіру үшін университет желісіндегі компьютерді пайдаланыңыз",
+      "Мәселе туындаса кітапхананың ақпараттық-ресурстық орталығына, ГМК, 181 кабинетке хабарласыңыз"
+    ],
+    "en": [
+      "Satbayev University student or faculty",
+      "For IP-based access use a computer on the university network",
+      "For access issues contact the library Information Resource Centre, Main Mining Building, room 181"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Студент или преподаватель Satbayev University"
+    ],
+    "kz": [
+      "Satbayev University студенті немесе оқытушысы"
+    ],
+    "en": [
+      "Satbayev University student or faculty"
+    ]
+  },
+  "duration": {
+    "ru": "Пока действует университетская подписка",
+    "kz": "Университет жазылымы жарамды болғанша",
+    "en": "While the institutional subscription is active"
+  },
+  "renewal": {
+    "ru": "Продление зависит от университета",
+    "kz": "Ұзарту университетке байланысты",
+    "en": "Renewal depends on the university"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "restrictions": {
+    "ru": [
+      "Доступ только к материалам, включённым в университетскую подписку; точный состав проверяйте на платформе",
+      "Удалённый доступ отдельно не подтверждён"
+    ],
+    "kz": [
+      "Тек университет жазылымына кіретін материалдар; нақты құрамын платформада тексеріңіз",
+      "Қашықтан кіру бөлек расталмаған"
+    ],
+    "en": [
+      "Access only to content covered by the university subscription; check exact coverage on the platform",
+      "Remote access not separately verified"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "confirmed"
+  }
+}

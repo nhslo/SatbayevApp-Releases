@@ -41,6 +41,14 @@
         "kz": "Бұлт",
         "en": "Cloud"
       }
+    },
+    {
+      "id": "entertainment",
+      "title": {
+        "ru": "Развлечения",
+        "kz": "Ойын-сауық",
+        "en": "Entertainment"
+      }
     }
   ],
   "regions": [
@@ -283,6 +291,66 @@
       "category": "study",
       "order": 370,
       "path": "items/study/scopus.json"
+    },
+    {
+      "id": "web-of-science",
+      "category": "study",
+      "order": 380,
+      "path": "items/study/web-of-science.json"
+    },
+    {
+      "id": "wiley",
+      "category": "study",
+      "order": 390,
+      "path": "items/study/wiley.json"
+    },
+    {
+      "id": "reaxys",
+      "category": "study",
+      "order": 400,
+      "path": "items/study/reaxys.json"
+    },
+    {
+      "id": "ipr-smart",
+      "category": "study",
+      "order": 410,
+      "path": "items/study/ipr-smart.json"
+    },
+    {
+      "id": "lan-library",
+      "category": "study",
+      "order": 420,
+      "path": "items/study/lan-library.json"
+    },
+    {
+      "id": "epigraph",
+      "category": "study",
+      "order": 430,
+      "path": "items/study/epigraph.json"
+    },
+    {
+      "id": "name-com",
+      "category": "dev",
+      "order": 440,
+      "path": "items/dev/name-com.json"
+    },
+    {
+      "id": "dot-tech",
+      "category": "dev",
+      "order": 450,
+      "path": "items/dev/dot-tech.json"
+    },
+    {
+      "id": "spotify-student",
+      "category": "entertainment",
+      "order": 460,
+      "path": "items/entertainment/spotify-student.json"
+    },
+    {
+      "id": "youtube-student",
+      "category": "entertainment",
+      "order": 470,
+      "path": "items/entertainment/youtube-student.json"
     }
   ]
 }
