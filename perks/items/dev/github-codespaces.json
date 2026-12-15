@@ -1,0 +1,149 @@
+{
+  "id": "github-codespaces",
+  "name": "GitHub Codespaces",
+  "provider": "GitHub",
+  "category": "dev",
+  "kind": {
+    "ru": "Инструмент разработки",
+    "kz": "Әзірлеу құралы",
+    "en": "Developer tool"
+  },
+  "color": "#181717",
+  "url": "https://github.com/features/codespaces",
+  "sources": [
+    "https://github.com/education/students",
+    "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces"
+  ],
+  "summary": {
+    "ru": "180 ядро-часов разработки в облаке ежемесячно",
+    "kz": "Айына бұлтта 180 ядро-сағат әзірлеу",
+    "en": "180 cloud development core-hours per month"
+  },
+  "description": {
+    "ru": "Облачная среда разработки с терминалом и редактором в браузере; квота входит в GitHub Pro.",
+    "kz": "Браузердегі редактор мен терминалы бар бұлттық әзірлеу ортасы; квота GitHub Pro құрамында.",
+    "en": "Cloud IDE and terminal in your browser; quota included in GitHub Pro."
+  },
+  "priceNote": {
+    "ru": "180 ядро-часов и 20 ГБ-месяцев ежемесячно",
+    "kz": "Айына 180 ядро-сағат және 20 ГБ-ай",
+    "en": "180 core-hours and 20 GB-months monthly"
+  },
+  "includes": [
+    "Codespaces",
+    "VS Code"
+  ],
+  "benefits": {
+    "ru": [
+      "90 часов работы на 2 ядрах, 45 на 4; квота обновляется каждый расчётный месяц",
+      "Остановка среды прекращает вычисления, но её файлы продолжают занимать хранилище",
+      "Без платёжного метода использование блокируется после исчерпания квоты; с картой возможны списания"
+    ],
+    "kz": [
+      "2 ядрода 90 сағат, 4 ядрода 45 сағат; квота ай сайын жаңарады",
+      "Ортаны тоқтату есептеуді тоқтатады, бірақ файлдар қойманы пайдаланады",
+      "Төлем әдісі болмаса квота біткенде пайдалану тоқтайды; картамен ақы алынуы мүмкін"
+    ],
+    "en": [
+      "90 hours on 2 cores or 45 on 4; quota resets each billing cycle",
+      "Stopping a codespace stops compute, but stored files still use storage",
+      "Without a payment method usage is blocked at the quota; with a card charges may apply"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с одобренным студенческим статусом",
+      "Откройте свой репозиторий → Code → Codespaces → Create codespace",
+      "Выберите 2-ядерную машину, если доступен выбор, и откройте редактор",
+      "После работы остановите среду; ненужные среды удалите после сохранения кода",
+      "Проверяйте Usage и бюджеты в Billing and licensing"
+    ],
+    "kz": [
+      "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "Репозиторийде Code → Codespaces → Create codespace таңдаңыз",
+      "Мүмкін болса 2 ядролы машинаны таңдап, редакторды ашыңыз",
+      "Жұмыстан соң ортаны тоқтатыңыз; кодты сақтап, қажетсіз орталарды жойыңыз",
+      "Billing and licensing ішінен Usage пен бюджеттерді тексеріңіз"
+    ],
+    "en": [
+      "Sign in to GitHub with approved student status",
+      "Open your repository → Code → Codespaces → Create codespace",
+      "Choose a 2-core machine if available and open the editor",
+      "Stop after work; save your code before deleting unused spaces",
+      "Check Usage and budgets in Billing and licensing"
+    ]
+  },
+  "duration": {
+    "ru": "Пока сохраняется студенческий статус",
+    "kz": "Студент мәртебесі сақталғанша",
+    "en": "While student eligibility remains valid"
+  },
+  "renewal": {
+    "ru": "Продлите студенческий статус GitHub; проверьте льготу у партнёра",
+    "kz": "GitHub студент мәртебесін ұзартып, серіктестегі жеңілдікті тексеріңіз",
+    "en": "Renew GitHub student status and check the partner entitlement"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "restrictions": {
+    "ru": [
+      "Лимиты относятся к личному аккаунту; расход зависит от конфигурации и хранения"
+    ],
+    "kz": [
+      "Лимит жеке аккаунтқа қатысты; шығын конфигурация мен сақтауға байланысты"
+    ],
+    "en": [
+      "Limits apply to personal accounts; usage depends on configuration and storage"
+    ]
+  },
+  "order": 90,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/github.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Авторизация через GitHub и проверка студенческого статуса"
+    ],
+    "kz": [
+      "GitHub арқылы кіру және студент мәртебесін тексеру"
+    ],
+    "en": [
+      "GitHub authorization and student-status check"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

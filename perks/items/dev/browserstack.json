@@ -1,0 +1,140 @@
+{
+  "id": "browserstack",
+  "name": "BrowserStack",
+  "provider": "BrowserStack",
+  "category": "dev",
+  "kind": {
+    "ru": "Тестирование",
+    "kz": "Тестілеу",
+    "en": "Testing"
+  },
+  "color": "#F59E0B",
+  "url": "https://www.browserstack.com/github-students",
+  "sources": [
+    "https://www.browserstack.com/github-students",
+    "https://education.github.com/pack?tag=Developer+tools"
+  ],
+  "summary": {
+    "ru": "Automate Mobile бесплатно на 1 год",
+    "kz": "Automate Mobile 1 жыл тегін",
+    "en": "Free Automate Mobile for 1 year"
+  },
+  "description": {
+    "ru": "Облачная платформа тестирования на мобильных браузерах и устройствах; доступ к конкретным продуктам зависит от выданной лицензии.",
+    "kz": "Мобильді браузерлер мен құрылғыларда бұлттық тестілеу; нақты өнімдер берілген лицензияға байланысты.",
+    "en": "Cloud testing on mobile browsers and devices; exact products depend on the granted licence."
+  },
+  "includes": [
+    "Automate Mobile"
+  ],
+  "benefits": {
+    "ru": [
+      "Один пользователь и один параллельный запуск на год по каталогу GitHub",
+      "Доступ ко всем планам App Automate и Live не гарантирован; проверьте выданный план"
+    ],
+    "kz": [
+      "GitHub каталогы бойынша бір пайдаланушы және бір параллель іске қосу бір жылға",
+      "Барлық App Automate және Live жоспарларына кепілдік жоқ; берілген жоспарды тексеріңіз"
+    ],
+    "en": [
+      "One user and one parallel test for one year per GitHub catalogue",
+      "Full App Automate and Live access is not guaranteed; check the granted plan"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с одобренным студенческим статусом",
+      "Откройте BrowserStack for GitHub Students и нажмите Sign Up with GitHub",
+      "Разрешите проверку студенческого статуса и подтвердите получение льготы",
+      "Проверьте название плана, срок и условия оплаты в аккаунте до использования",
+      "Откройте доступный продукт в панели BrowserStack и следуйте инструкции первого теста"
+    ],
+    "kz": [
+      "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "BrowserStack for GitHub Students ашып, Sign Up with GitHub басыңыз",
+      "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
+      "Пайдаланар алдында аккаунттағы жоспар атауын, мерзімін және төлем шарттарын тексеріңіз",
+      "BrowserStack панеліндегі қолжетімді өнімді ашып, алғашқы тест нұсқаулығын орындаңыз"
+    ],
+    "en": [
+      "Sign in to GitHub with approved student status",
+      "Open BrowserStack for GitHub Students and choose Sign Up with GitHub",
+      "Authorize student-status verification and confirm the offer",
+      "Check the plan name, expiry and billing terms in your account before use",
+      "Open the enabled product in the dashboard and follow its first-test guide"
+    ]
+  },
+  "duration": {
+    "ru": "1 год",
+    "kz": "1 жыл",
+    "en": "1 year"
+  },
+  "renewal": {
+    "ru": "Повторная бесплатная активация не гарантирована",
+    "kz": "Қайта тегін қосылуға кепілдік берілмейді",
+    "en": "A second free redemption is not guaranteed"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "restrictions": {
+    "ru": [
+      "Гарантирован только заявленный GitHub план; не покупайте другие продукты без проверки цены"
+    ],
+    "kz": [
+      "Тек GitHub жариялаған жоспар расталған; бағасын тексермей басқа өнім алмаңыз"
+    ],
+    "en": [
+      "Only the listed GitHub plan is confirmed; check pricing before buying other products"
+    ]
+  },
+  "order": 110,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/browserstack.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Авторизация через GitHub и проверка студенческого статуса"
+    ],
+    "kz": [
+      "GitHub арқылы кіру және студент мәртебесін тексеру"
+    ],
+    "en": [
+      "GitHub authorization and student-status check"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

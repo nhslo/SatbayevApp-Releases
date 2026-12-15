@@ -1,0 +1,152 @@
+{
+  "id": "heroku",
+  "name": "Heroku",
+  "provider": "Heroku",
+  "category": "cloud",
+  "kind": {
+    "ru": "Облачный сервис",
+    "kz": "Бұлттық сервис",
+    "en": "Cloud service"
+  },
+  "color": "#430098",
+  "url": "https://www.heroku.com/students/",
+  "sources": [
+    "https://www.heroku.com/students/",
+    "https://help.heroku.com/Z3RHNRHD/how-does-the-heroku-for-github-students-program-work",
+    "https://help.heroku.com/MV88YDXQ/how-do-i-sign-up-for-the-heroku-github-student-program",
+    "https://help.heroku.com/Z7TUG5OX/why-weren-t-all-my-github-student-credits-applied-to-my-current-month-s-invoice"
+  ],
+  "summary": {
+    "ru": "$13 в месяц на хостинг до 24 месяцев",
+    "kz": "24 айға дейін хостингке айына $13",
+    "en": "$13/month hosting credit for up to 24 months"
+  },
+  "description": {
+    "ru": "Кредиты для размещения приложений и баз данных. Требуется банковская карта; превышение лимита оплачивается.",
+    "kz": "Қолданбалар мен дерекқорларды орналастыруға кредит. Банк картасы қажет; лимиттен асқан шығын төленеді.",
+    "en": "Credits to host apps and databases. A card is required; usage over the credit is billed."
+  },
+  "priceNote": {
+    "ru": "$13/месяц × 24; сверх лимита платно",
+    "kz": "$13/ай × 24; лимиттен асса ақылы",
+    "en": "$13/month × 24; overage billed"
+  },
+  "includes": [
+    "Eco Dynos",
+    "Heroku Postgres",
+    "Heroku Key-Value Store"
+  ],
+  "benefits": {
+    "ru": [
+      "До $312 суммарно, по $13 в месяц; остаток не переносится",
+      "Пример: Eco Dynos $5, Mini Postgres $5 и Mini Key-Value Store $3 в месяц",
+      "Платные сторонние add-ons и превышение кредита оплачиваются; проверьте счета"
+    ],
+    "kz": [
+      "Жалпы $312 дейін, айына $13; қалдық ауыспайды",
+      "Мысал: Eco Dynos $5, Mini Postgres $5 және Mini Key-Value Store $3 айына",
+      "Ақылы үшінші тарап add-ons және кредиттен асқан шығын төленеді; шоттарды тексеріңіз"
+    ],
+    "en": [
+      "Up to $312 total, $13 monthly; unused credit does not roll over",
+      "Example: Eco Dynos $5, Mini Postgres $5 and Mini Key-Value Store $3 monthly",
+      "Paid third-party add-ons and overages are billed; review invoices"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с одобренным студенческим статусом",
+      "На странице Heroku Students подайте заявку с академической почтой и GitHub",
+      "Подтвердите платёжные данные и привяжите карту",
+      "Дождитесь одобрения и проверьте кредит в Billing",
+      "Только после этого создайте приложение; проверяйте расходы и удалите ненужные платные ресурсы"
+    ],
+    "kz": [
+      "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "Heroku Students бетінде оқу поштасы және GitHub арқылы өтінім беріңіз",
+      "Төлем деректерін растап, картаны байланыстырыңыз",
+      "Мақұлдауды күтіп, Billing бөлімінде кредитті тексеріңіз",
+      "Содан кейін ғана қолданба жасаңыз; шығынды бақылап, қажетсіз ақылы ресурстарды жойыңыз"
+    ],
+    "en": [
+      "Sign in to GitHub with approved student status",
+      "On Heroku Students apply using academic email and GitHub",
+      "Verify billing details and add a card",
+      "Wait for approval and confirm the credit in Billing",
+      "Only then deploy an app; monitor costs and remove unused paid resources"
+    ]
+  },
+  "duration": {
+    "ru": "24 месяца по основному предложению; проверьте срок в аккаунте",
+    "kz": "Негізгі ұсыныс бойынша 24 ай; аккаунттағы мерзімді тексеріңіз",
+    "en": "24 months per main offer; verify account expiry"
+  },
+  "renewal": {
+    "ru": "Повторная бесплатная активация не гарантирована",
+    "kz": "Қайта тегін қосылуға кепілдік берілмейді",
+    "en": "A second free redemption is not guaranteed"
+  },
+  "paymentRequired": "yes",
+  "autoRenewal": "yes",
+  "restrictions": {
+    "ru": [
+      "Это не безлимитный бесплатный хостинг; активные платные ресурсы могут тарифицироваться после окончания льготы"
+    ],
+    "kz": [
+      "Бұл шектеусіз тегін хостинг емес; жеңілдік біткенде белсенді ақылы ресурстар тарифтелуі мүмкін"
+    ],
+    "en": [
+      "Not unlimited free hosting; active paid resources may be billed after the offer ends"
+    ]
+  },
+  "order": 140,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/heroku.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Авторизация через GitHub и проверка студенческого статуса"
+    ],
+    "kz": [
+      "GitHub арқылы кіру және студент мәртебесін тексеру"
+    ],
+    "en": [
+      "GitHub authorization and student-status check"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

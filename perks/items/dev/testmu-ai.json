@@ -1,0 +1,142 @@
+{
+  "id": "testmu-ai",
+  "name": "TestMu AI (LambdaTest)",
+  "provider": "TestMu AI",
+  "category": "dev",
+  "kind": {
+    "ru": "Тестирование",
+    "kz": "Тестілеу",
+    "en": "Testing"
+  },
+  "color": "#2563EB",
+  "url": "https://www.testmuai.com/github-students/",
+  "sources": [
+    "https://www.testmuai.com/github-students/",
+    "https://education.github.com/pack?tag=Developer+tools"
+  ],
+  "summary": {
+    "ru": "Live Plan на 1 год бесплатно",
+    "kz": "Live Plan 1 жыл тегін",
+    "en": "Free Live Plan for 1 year"
+  },
+  "description": {
+    "ru": "Ручное тестирование веб-сайтов в облачных браузерах; прежнее название LambdaTest.",
+    "kz": "Бұлттық браузерлерде веб-сайттарды қолмен тестілеу; бұрын LambdaTest деп аталған.",
+    "en": "Manual website testing in cloud browsers; formerly LambdaTest."
+  },
+  "includes": [
+    "Live-1 Parallel",
+    "LambdaTunnel",
+    "Responsive testing"
+  ],
+  "benefits": {
+    "ru": [
+      "Одна параллельная Live-сессия; ручные тесты, скриншоты и адаптивность в рамках плана",
+      "Проверка локальных сайтов через LambdaTunnel"
+    ],
+    "kz": [
+      "Бір параллель Live сессиясы; жоспар аясында қолмен тестілеу, скриншоттар және бейімделгіштік",
+      "LambdaTunnel арқылы жергілікті сайттарды тексеру"
+    ],
+    "en": [
+      "One parallel Live session; manual testing, screenshots and responsive testing within the plan",
+      "Test local sites through LambdaTunnel"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с одобренным студенческим статусом",
+      "Откройте TestMu AI for GitHub Students и нажмите Sign Up with GitHub",
+      "Разрешите проверку студенческого статуса и подтвердите получение льготы",
+      "Проверьте название плана, срок и условия оплаты в аккаунте до использования",
+      "В панели Live выберите браузер и откройте тестовый URL"
+    ],
+    "kz": [
+      "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "TestMu AI for GitHub Students ашып, Sign Up with GitHub басыңыз",
+      "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
+      "Пайдаланар алдында аккаунттағы жоспар атауын, мерзімін және төлем шарттарын тексеріңіз",
+      "Live панелінде браузерді таңдап, тест URL ашыңыз"
+    ],
+    "en": [
+      "Sign in to GitHub with approved student status",
+      "Open TestMu AI for GitHub Students and choose Sign Up with GitHub",
+      "Authorize student-status verification and confirm the offer",
+      "Check the plan name, expiry and billing terms in your account before use",
+      "In the Live dashboard choose a browser and open a test URL"
+    ]
+  },
+  "duration": {
+    "ru": "1 год",
+    "kz": "1 жыл",
+    "en": "1 year"
+  },
+  "renewal": {
+    "ru": "Повторная бесплатная активация не гарантирована",
+    "kz": "Қайта тегін қосылуға кепілдік берілмейді",
+    "en": "A second free redemption is not guaranteed"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "restrictions": {
+    "ru": [
+      "Не включает автоматически платные AI и automation-продукты"
+    ],
+    "kz": [
+      "Ақылы AI және автоматтандыру өнімдері автоматты түрде кірмейді"
+    ],
+    "en": [
+      "Does not automatically include paid AI or automation products"
+    ]
+  },
+  "order": 130,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/testmu-ai.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Авторизация через GitHub и проверка студенческого статуса"
+    ],
+    "kz": [
+      "GitHub арқылы кіру және студент мәртебесін тексеру"
+    ],
+    "en": [
+      "GitHub authorization and student-status check"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

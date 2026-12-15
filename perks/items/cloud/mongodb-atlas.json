@@ -1,0 +1,144 @@
+{
+  "id": "mongodb-atlas",
+  "name": "MongoDB Atlas",
+  "provider": "MongoDB",
+  "category": "cloud",
+  "kind": {
+    "ru": "Облачный сервис",
+    "kz": "Бұлттық сервис",
+    "en": "Cloud service"
+  },
+  "color": "#00684A",
+  "url": "https://www.mongodb.com/students",
+  "sources": [
+    "https://www.mongodb.com/students"
+  ],
+  "summary": {
+    "ru": "$50 кредитов на облачную базу данных",
+    "kz": "Бұлттық дерекқорға $50 кредит",
+    "en": "$50 cloud database credit"
+  },
+  "description": {
+    "ru": "Кредит для платных кластеров Atlas через GitHub Student Pack. Бесплатный кластер доступен и без льготы.",
+    "kz": "GitHub Student Pack арқылы ақылы Atlas кластерлеріне кредит. Тегін кластер жеңілдіксіз де бар.",
+    "en": "Credit for paid Atlas clusters via GitHub Student Pack. A free cluster is also available without the offer."
+  },
+  "priceNote": {
+    "ru": "$50 кредитов, не ежемесячно",
+    "kz": "$50 кредит, ай сайын емес",
+    "en": "$50 credit, not monthly"
+  },
+  "includes": [
+    "MongoDB Atlas"
+  ],
+  "benefits": {
+    "ru": [
+      "$50 на облачную базу данных; проверяйте срок ваучера при получении",
+      "Сертификация MongoDB — отдельное предложение с обязательным обучением и экзаменом"
+    ],
+    "kz": [
+      "Бұлттық дерекқорға $50; ваучер мерзімін алған кезде тексеріңіз",
+      "MongoDB сертификаттауы — оқу мен емтихан қажет бөлек ұсыныс"
+    ],
+    "en": [
+      "$50 for cloud database usage; check voucher expiry on redemption",
+      "MongoDB certification is a separate offer requiring coursework and an exam"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с одобренным студенческим статусом",
+      "Откройте MongoDB Student Pack и нажмите Sign in with GitHub",
+      "Разрешите проверку студенческого статуса и подтвердите получение льготы",
+      "Следуйте выданным инструкциям для Atlas credit; войдите в Atlas и проверьте баланс в Billing",
+      "Перед платным кластером проверьте карту, стоимость и срок кредита; удалите ненужные ресурсы"
+    ],
+    "kz": [
+      "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "MongoDB Student Pack ашып, Sign in with GitHub басыңыз",
+      "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
+      "Atlas credit нұсқауларын орындап, Atlas ішіне кіріп, Billing балансын тексеріңіз",
+      "Ақылы кластер алдында карта, баға және кредит мерзімін тексеріңіз; қажетсіз ресурстарды жойыңыз"
+    ],
+    "en": [
+      "Sign in to GitHub with approved student status",
+      "Open MongoDB Student Pack and choose Sign in with GitHub",
+      "Authorize student-status verification and confirm the offer",
+      "Follow the issued Atlas credit instructions; sign in to Atlas and check the Billing balance",
+      "Before a paid cluster check card, cost and expiry; remove unused resources"
+    ]
+  },
+  "duration": {
+    "ru": "Срок ваучера проверяется при активации",
+    "kz": "Ваучер мерзімі белсендіру кезінде тексеріледі",
+    "en": "Voucher expiry must be checked at redemption"
+  },
+  "renewal": {
+    "ru": "Повторная бесплатная активация не гарантирована",
+    "kz": "Қайта тегін қосылуға кепілдік берілмейді",
+    "en": "A second free redemption is not guaranteed"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "restrictions": {
+    "ru": [
+      "Не денежная выплата; платные кластеры могут начислять расходы после исчерпания кредита"
+    ],
+    "kz": [
+      "Ақша төлемі емес; кредит біткенде ақылы кластерлер шығын тудыруы мүмкін"
+    ],
+    "en": [
+      "Not cash; paid clusters may incur charges after credit is exhausted"
+    ]
+  },
+  "order": 150,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/mongodb.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Авторизация через GitHub и проверка студенческого статуса"
+    ],
+    "kz": [
+      "GitHub арқылы кіру және студент мәртебесін тексеру"
+    ],
+    "en": [
+      "GitHub authorization and student-status check"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

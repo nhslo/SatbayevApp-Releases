@@ -1,0 +1,144 @@
+{
+  "id": "github-pro",
+  "name": "GitHub Pro",
+  "provider": "GitHub",
+  "category": "dev",
+  "kind": {
+    "ru": "Инструмент разработки",
+    "kz": "Әзірлеу құралы",
+    "en": "Developer tool"
+  },
+  "color": "#181717",
+  "url": "https://github.com/education/students",
+  "sources": [
+    "https://github.com/education/students",
+    "https://docs.github.com/en/billing/reference/product-usage-included"
+  ],
+  "summary": {
+    "ru": "Профессиональный план GitHub бесплатно",
+    "kz": "Кәсіби GitHub жоспары тегін",
+    "en": "Free professional GitHub plan"
+  },
+  "description": {
+    "ru": "Персональный план Pro для работы с репозиториями и инструментами GitHub во время учёбы.",
+    "kz": "Оқу кезінде репозиторийлермен және GitHub құралдарымен жұмыс істеуге арналған жеке Pro жоспары.",
+    "en": "Personal Pro plan for repositories and GitHub tools while studying."
+  },
+  "priceNote": {
+    "ru": "Бесплатно при действующем студенческом статусе",
+    "kz": "Студент мәртебесі белсенді болса тегін",
+    "en": "Free with active student status"
+  },
+  "includes": [
+    "GitHub Pro",
+    "GitHub Actions",
+    "GitHub Packages"
+  ],
+  "benefits": {
+    "ru": [
+      "3 000 минут GitHub Actions в месяц в рамках включённой квоты; коэффициенты зависят от runner",
+      "2 ГБ хранилища GitHub Packages; облачные квоты ограничены"
+    ],
+    "kz": [
+      "Айына 3 000 GitHub Actions минуты; runner коэффициенттері қолданылады",
+      "GitHub Packages үшін 2 ГБ; бұлттық квоталар шектеулі"
+    ],
+    "en": [
+      "3,000 included GitHub Actions minutes per month; runner multipliers apply",
+      "2 GB GitHub Packages storage; cloud quotas are limited"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте GitHub Education и подайте заявку на Student Pack",
+      "Подтвердите обучение университетской почтой или документом по инструкции GitHub",
+      "После одобрения откройте Settings → Billing and licensing и проверьте план Pro",
+      "Проверьте бюджеты Actions и Codespaces перед платным использованием"
+    ],
+    "kz": [
+      "GitHub Education ашып, Student Pack өтінімін беріңіз",
+      "GitHub нұсқаулығына сай оқу мәртебесін пошта немесе құжат арқылы растаңыз",
+      "Мақұлданған соң Settings → Billing and licensing бөлімінде Pro жоспарын тексеріңіз",
+      "Ақылы пайдаланар алдында Actions және Codespaces бюджеттерін тексеріңіз"
+    ],
+    "en": [
+      "Open GitHub Education and apply for Student Pack",
+      "Verify enrolment with university email or documentation as instructed",
+      "After approval, open Settings → Billing and licensing and check the Pro plan",
+      "Review Actions and Codespaces budgets before paid usage"
+    ]
+  },
+  "duration": {
+    "ru": "Пока сохраняется студенческий статус",
+    "kz": "Студент мәртебесі сақталғанша",
+    "en": "While student eligibility remains valid"
+  },
+  "renewal": {
+    "ru": "Продлите студенческий статус GitHub; проверьте льготу у партнёра",
+    "kz": "GitHub студент мәртебесін ұзартып, серіктестегі жеңілдікті тексеріңіз",
+    "en": "Renew GitHub student status and check the partner entitlement"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "unknown",
+  "restrictions": {
+    "ru": [
+      "Не включает безлимитные Actions, Codespaces или платные продукты"
+    ],
+    "kz": [
+      "Actions, Codespaces немесе ақылы өнімдер шектеусіз берілмейді"
+    ],
+    "en": [
+      "Does not include unlimited Actions, Codespaces or paid products"
+    ]
+  },
+  "order": 80,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/github.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Programme confirmed; Satbayev account eligibility is checked individually"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Авторизация через GitHub и проверка студенческого статуса"
+    ],
+    "kz": [
+      "GitHub арқылы кіру және студент мәртебесін тексеру"
+    ],
+    "en": [
+      "GitHub authorization and student-status check"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

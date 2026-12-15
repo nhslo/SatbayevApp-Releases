@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "categories": [
     {
       "id": "dev",
@@ -616,6 +616,873 @@
         ],
         "en": [
           "A university email"
+        ]
+      }
+    },
+    {
+      "id": "github-pro",
+      "name": "GitHub Pro",
+      "provider": "GitHub",
+      "category": "dev",
+      "kind": {
+        "ru": "Инструмент разработки",
+        "kz": "Әзірлеу құралы",
+        "en": "Developer tool"
+      },
+      "color": "#181717",
+      "url": "https://github.com/education/students",
+      "summary": {
+        "ru": "Профессиональный план GitHub бесплатно",
+        "kz": "Кәсіби GitHub жоспары тегін",
+        "en": "Free professional GitHub plan"
+      },
+      "description": {
+        "ru": "Персональный план Pro для работы с репозиториями и инструментами GitHub во время учёбы.",
+        "kz": "Оқу кезінде репозиторийлермен және GitHub құралдарымен жұмыс істеуге арналған жеке Pro жоспары.",
+        "en": "Personal Pro plan for repositories and GitHub tools while studying."
+      },
+      "priceNote": {
+        "ru": "Бесплатно при действующем студенческом статусе",
+        "kz": "Студент мәртебесі белсенді болса тегін",
+        "en": "Free with active student status"
+      },
+      "includes": [
+        "GitHub Pro",
+        "GitHub Actions",
+        "GitHub Packages"
+      ],
+      "benefits": {
+        "ru": [
+          "3 000 минут GitHub Actions в месяц в рамках включённой квоты; коэффициенты зависят от runner",
+          "2 ГБ хранилища GitHub Packages; облачные квоты ограничены"
+        ],
+        "kz": [
+          "Айына 3 000 GitHub Actions минуты; runner коэффициенттері қолданылады",
+          "GitHub Packages үшін 2 ГБ; бұлттық квоталар шектеулі"
+        ],
+        "en": [
+          "3,000 included GitHub Actions minutes per month; runner multipliers apply",
+          "2 GB GitHub Packages storage; cloud quotas are limited"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте GitHub Education и подайте заявку на Student Pack",
+          "Подтвердите обучение университетской почтой или документом по инструкции GitHub",
+          "После одобрения откройте Settings → Billing and licensing и проверьте план Pro",
+          "Проверьте бюджеты Actions и Codespaces перед платным использованием"
+        ],
+        "kz": [
+          "GitHub Education ашып, Student Pack өтінімін беріңіз",
+          "GitHub нұсқаулығына сай оқу мәртебесін пошта немесе құжат арқылы растаңыз",
+          "Мақұлданған соң Settings → Billing and licensing бөлімінде Pro жоспарын тексеріңіз",
+          "Ақылы пайдаланар алдында Actions және Codespaces бюджеттерін тексеріңіз"
+        ],
+        "en": [
+          "Open GitHub Education and apply for Student Pack",
+          "Verify enrolment with university email or documentation as instructed",
+          "After approval, open Settings → Billing and licensing and check the Pro plan",
+          "Review Actions and Codespaces budgets before paid usage"
+        ]
+      },
+      "order": 80,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/github.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Programme confirmed; Satbayev account eligibility is checked individually"
+        ]
+      }
+    },
+    {
+      "id": "github-codespaces",
+      "name": "GitHub Codespaces",
+      "provider": "GitHub",
+      "category": "dev",
+      "kind": {
+        "ru": "Инструмент разработки",
+        "kz": "Әзірлеу құралы",
+        "en": "Developer tool"
+      },
+      "color": "#181717",
+      "url": "https://github.com/features/codespaces",
+      "summary": {
+        "ru": "180 ядро-часов разработки в облаке ежемесячно",
+        "kz": "Айына бұлтта 180 ядро-сағат әзірлеу",
+        "en": "180 cloud development core-hours per month"
+      },
+      "description": {
+        "ru": "Облачная среда разработки с терминалом и редактором в браузере; квота входит в GitHub Pro.",
+        "kz": "Браузердегі редактор мен терминалы бар бұлттық әзірлеу ортасы; квота GitHub Pro құрамында.",
+        "en": "Cloud IDE and terminal in your browser; quota included in GitHub Pro."
+      },
+      "priceNote": {
+        "ru": "180 ядро-часов и 20 ГБ-месяцев ежемесячно",
+        "kz": "Айына 180 ядро-сағат және 20 ГБ-ай",
+        "en": "180 core-hours and 20 GB-months monthly"
+      },
+      "includes": [
+        "Codespaces",
+        "VS Code"
+      ],
+      "benefits": {
+        "ru": [
+          "90 часов работы на 2 ядрах, 45 на 4; квота обновляется каждый расчётный месяц",
+          "Остановка среды прекращает вычисления, но её файлы продолжают занимать хранилище",
+          "Без платёжного метода использование блокируется после исчерпания квоты; с картой возможны списания"
+        ],
+        "kz": [
+          "2 ядрода 90 сағат, 4 ядрода 45 сағат; квота ай сайын жаңарады",
+          "Ортаны тоқтату есептеуді тоқтатады, бірақ файлдар қойманы пайдаланады",
+          "Төлем әдісі болмаса квота біткенде пайдалану тоқтайды; картамен ақы алынуы мүмкін"
+        ],
+        "en": [
+          "90 hours on 2 cores or 45 on 4; quota resets each billing cycle",
+          "Stopping a codespace stops compute, but stored files still use storage",
+          "Without a payment method usage is blocked at the quota; with a card charges may apply"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с одобренным студенческим статусом",
+          "Откройте свой репозиторий → Code → Codespaces → Create codespace",
+          "Выберите 2-ядерную машину, если доступен выбор, и откройте редактор",
+          "После работы остановите среду; ненужные среды удалите после сохранения кода",
+          "Проверяйте Usage и бюджеты в Billing and licensing"
+        ],
+        "kz": [
+          "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "Репозиторийде Code → Codespaces → Create codespace таңдаңыз",
+          "Мүмкін болса 2 ядролы машинаны таңдап, редакторды ашыңыз",
+          "Жұмыстан соң ортаны тоқтатыңыз; кодты сақтап, қажетсіз орталарды жойыңыз",
+          "Billing and licensing ішінен Usage пен бюджеттерді тексеріңіз"
+        ],
+        "en": [
+          "Sign in to GitHub with approved student status",
+          "Open your repository → Code → Codespaces → Create codespace",
+          "Choose a 2-core machine if available and open the editor",
+          "Stop after work; save your code before deleting unused spaces",
+          "Check Usage and budgets in Billing and licensing"
+        ]
+      },
+      "order": 90,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/github.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Programme confirmed; Satbayev account eligibility is checked individually"
+        ]
+      }
+    },
+    {
+      "id": "termius",
+      "name": "Termius",
+      "provider": "Termius",
+      "category": "dev",
+      "kind": {
+        "ru": "Инструмент разработки",
+        "kz": "Әзірлеу құралы",
+        "en": "Developer tool"
+      },
+      "color": "#000000",
+      "url": "https://termius.com/education",
+      "summary": {
+        "ru": "Termius Pro и Team на время учёбы",
+        "kz": "Оқу кезінде Termius Pro және Team",
+        "en": "Termius Pro and Team while studying"
+      },
+      "description": {
+        "ru": "SSH-клиент для управления серверами с синхронизацией между устройствами.",
+        "kz": "Құрылғылар арасында синхрондалатын сервер басқаруға арналған SSH клиенті.",
+        "en": "SSH client for server management with cross-device sync."
+      },
+      "includes": [
+        "SSH",
+        "SFTP",
+        "Termius Pro",
+        "Termius Team"
+      ],
+      "benefits": {
+        "ru": [
+          "Функции Pro и Team при активном GitHub Student Pack",
+          "Доступ с Windows, macOS, Linux, Android и iOS"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Pack кезінде Pro және Team мүмкіндіктері",
+          "Windows, macOS, Linux, Android және iOS жүйелерінде қолжетімді"
+        ],
+        "en": [
+          "Pro and Team features with active GitHub Student Pack",
+          "Available on Windows, macOS, Linux, Android and iOS"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с одобренным студенческим статусом",
+          "На странице Termius Education нажмите Link your GitHub account",
+          "Разрешите проверку студенческого статуса и подтвердите получение льготы",
+          "Установите Termius и войдите тем же аккаунтом; проверьте план"
+        ],
+        "kz": [
+          "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "Termius Education бетінде Link your GitHub account батырмасын басыңыз",
+          "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
+          "Termius орнатып, сол аккаунтпен кіріп, жоспарды тексеріңіз"
+        ],
+        "en": [
+          "Sign in to GitHub with approved student status",
+          "On Termius Education choose Link your GitHub account",
+          "Authorize student-status verification and confirm the offer",
+          "Install Termius, sign in with the same account and check the plan"
+        ]
+      },
+      "order": 100,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/termius.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Programme confirmed; Satbayev account eligibility is checked individually"
+        ]
+      }
+    },
+    {
+      "id": "browserstack",
+      "name": "BrowserStack",
+      "provider": "BrowserStack",
+      "category": "dev",
+      "kind": {
+        "ru": "Тестирование",
+        "kz": "Тестілеу",
+        "en": "Testing"
+      },
+      "color": "#F59E0B",
+      "url": "https://www.browserstack.com/github-students",
+      "summary": {
+        "ru": "Automate Mobile бесплатно на 1 год",
+        "kz": "Automate Mobile 1 жыл тегін",
+        "en": "Free Automate Mobile for 1 year"
+      },
+      "description": {
+        "ru": "Облачная платформа тестирования на мобильных браузерах и устройствах; доступ к конкретным продуктам зависит от выданной лицензии.",
+        "kz": "Мобильді браузерлер мен құрылғыларда бұлттық тестілеу; нақты өнімдер берілген лицензияға байланысты.",
+        "en": "Cloud testing on mobile browsers and devices; exact products depend on the granted licence."
+      },
+      "includes": [
+        "Automate Mobile"
+      ],
+      "benefits": {
+        "ru": [
+          "Один пользователь и один параллельный запуск на год по каталогу GitHub",
+          "Доступ ко всем планам App Automate и Live не гарантирован; проверьте выданный план"
+        ],
+        "kz": [
+          "GitHub каталогы бойынша бір пайдаланушы және бір параллель іске қосу бір жылға",
+          "Барлық App Automate және Live жоспарларына кепілдік жоқ; берілген жоспарды тексеріңіз"
+        ],
+        "en": [
+          "One user and one parallel test for one year per GitHub catalogue",
+          "Full App Automate and Live access is not guaranteed; check the granted plan"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с одобренным студенческим статусом",
+          "Откройте BrowserStack for GitHub Students и нажмите Sign Up with GitHub",
+          "Разрешите проверку студенческого статуса и подтвердите получение льготы",
+          "Проверьте название плана, срок и условия оплаты в аккаунте до использования",
+          "Откройте доступный продукт в панели BrowserStack и следуйте инструкции первого теста"
+        ],
+        "kz": [
+          "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "BrowserStack for GitHub Students ашып, Sign Up with GitHub басыңыз",
+          "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
+          "Пайдаланар алдында аккаунттағы жоспар атауын, мерзімін және төлем шарттарын тексеріңіз",
+          "BrowserStack панеліндегі қолжетімді өнімді ашып, алғашқы тест нұсқаулығын орындаңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with approved student status",
+          "Open BrowserStack for GitHub Students and choose Sign Up with GitHub",
+          "Authorize student-status verification and confirm the offer",
+          "Check the plan name, expiry and billing terms in your account before use",
+          "Open the enabled product in the dashboard and follow its first-test guide"
+        ]
+      },
+      "order": 110,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/browserstack.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Programme confirmed; Satbayev account eligibility is checked individually"
+        ]
+      }
+    },
+    {
+      "id": "bootstrap-studio",
+      "name": "Bootstrap Studio",
+      "provider": "Bootstrap Studio",
+      "category": "dev",
+      "kind": {
+        "ru": "Инструмент разработки",
+        "kz": "Әзірлеу құралы",
+        "en": "Developer tool"
+      },
+      "color": "#7952B3",
+      "url": "https://bootstrapstudio.io/pages/student-license",
+      "summary": {
+        "ru": "Редактор адаптивных сайтов бесплатно",
+        "kz": "Бейімделгіш сайттар редакторы тегін",
+        "en": "Free responsive website editor"
+      },
+      "description": {
+        "ru": "Настольный визуальный редактор сайтов на Bootstrap для учебных и личных некоммерческих проектов.",
+        "kz": "Оқу және жеке коммерциялық емес жобаларға арналған Bootstrap визуалды редакторы.",
+        "en": "Desktop visual Bootstrap website editor for educational and non-commercial projects."
+      },
+      "includes": [
+        "Bootstrap Studio",
+        "Bootstrap"
+      ],
+      "benefits": {
+        "ru": [
+          "Бесплатная студенческая лицензия на период обучения",
+          "Лицензия некоммерческая"
+        ],
+        "kz": [
+          "Оқу кезеңіне тегін студенттік лицензия",
+          "Лицензия коммерциялық емес"
+        ],
+        "en": [
+          "Free student licence for the duration of studies",
+          "Non-commercial licence"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Откройте страницу Student License; выберите GitHub Student Pack или учебную почту",
+          "Войдите в GitHub с одобренным студенческим статусом",
+          "Следуйте форме заявки и получите ключ лицензии",
+          "Скачайте Bootstrap Studio и активируйте полученный ключ",
+          "При окончании срока проверьте возможность продления в студенческом портале"
+        ],
+        "kz": [
+          "Student License бетін ашып, GitHub Student Pack немесе оқу поштасын таңдаңыз",
+          "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "Өтінім нысанын толтырып, лицензия кілтін алыңыз",
+          "Bootstrap Studio жүктеп, алынған кілтті белсендіріңіз",
+          "Мерзім біткенде студент порталында ұзарту мүмкіндігін тексеріңіз"
+        ],
+        "en": [
+          "Open Student License; choose GitHub Student Pack or academic email",
+          "Sign in to GitHub with approved student status",
+          "Follow the application form to obtain the licence key",
+          "Download Bootstrap Studio and activate the issued key",
+          "When it expires, check renewal in the student portal"
+        ]
+      },
+      "order": 120,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/bootstrap-studio.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Programme confirmed; Satbayev account eligibility is checked individually"
+        ]
+      }
+    },
+    {
+      "id": "testmu-ai",
+      "name": "TestMu AI (LambdaTest)",
+      "provider": "TestMu AI",
+      "category": "dev",
+      "kind": {
+        "ru": "Тестирование",
+        "kz": "Тестілеу",
+        "en": "Testing"
+      },
+      "color": "#2563EB",
+      "url": "https://www.testmuai.com/github-students/",
+      "summary": {
+        "ru": "Live Plan на 1 год бесплатно",
+        "kz": "Live Plan 1 жыл тегін",
+        "en": "Free Live Plan for 1 year"
+      },
+      "description": {
+        "ru": "Ручное тестирование веб-сайтов в облачных браузерах; прежнее название LambdaTest.",
+        "kz": "Бұлттық браузерлерде веб-сайттарды қолмен тестілеу; бұрын LambdaTest деп аталған.",
+        "en": "Manual website testing in cloud browsers; formerly LambdaTest."
+      },
+      "includes": [
+        "Live-1 Parallel",
+        "LambdaTunnel",
+        "Responsive testing"
+      ],
+      "benefits": {
+        "ru": [
+          "Одна параллельная Live-сессия; ручные тесты, скриншоты и адаптивность в рамках плана",
+          "Проверка локальных сайтов через LambdaTunnel"
+        ],
+        "kz": [
+          "Бір параллель Live сессиясы; жоспар аясында қолмен тестілеу, скриншоттар және бейімделгіштік",
+          "LambdaTunnel арқылы жергілікті сайттарды тексеру"
+        ],
+        "en": [
+          "One parallel Live session; manual testing, screenshots and responsive testing within the plan",
+          "Test local sites through LambdaTunnel"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с одобренным студенческим статусом",
+          "Откройте TestMu AI for GitHub Students и нажмите Sign Up with GitHub",
+          "Разрешите проверку студенческого статуса и подтвердите получение льготы",
+          "Проверьте название плана, срок и условия оплаты в аккаунте до использования",
+          "В панели Live выберите браузер и откройте тестовый URL"
+        ],
+        "kz": [
+          "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "TestMu AI for GitHub Students ашып, Sign Up with GitHub басыңыз",
+          "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
+          "Пайдаланар алдында аккаунттағы жоспар атауын, мерзімін және төлем шарттарын тексеріңіз",
+          "Live панелінде браузерді таңдап, тест URL ашыңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with approved student status",
+          "Open TestMu AI for GitHub Students and choose Sign Up with GitHub",
+          "Authorize student-status verification and confirm the offer",
+          "Check the plan name, expiry and billing terms in your account before use",
+          "In the Live dashboard choose a browser and open a test URL"
+        ]
+      },
+      "order": 130,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/testmu-ai.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Programme confirmed; Satbayev account eligibility is checked individually"
+        ]
+      }
+    },
+    {
+      "id": "heroku",
+      "name": "Heroku",
+      "provider": "Heroku",
+      "category": "cloud",
+      "kind": {
+        "ru": "Облачный сервис",
+        "kz": "Бұлттық сервис",
+        "en": "Cloud service"
+      },
+      "color": "#430098",
+      "url": "https://www.heroku.com/students/",
+      "summary": {
+        "ru": "$13 в месяц на хостинг до 24 месяцев",
+        "kz": "24 айға дейін хостингке айына $13",
+        "en": "$13/month hosting credit for up to 24 months"
+      },
+      "description": {
+        "ru": "Кредиты для размещения приложений и баз данных. Требуется банковская карта; превышение лимита оплачивается.",
+        "kz": "Қолданбалар мен дерекқорларды орналастыруға кредит. Банк картасы қажет; лимиттен асқан шығын төленеді.",
+        "en": "Credits to host apps and databases. A card is required; usage over the credit is billed."
+      },
+      "priceNote": {
+        "ru": "$13/месяц × 24; сверх лимита платно",
+        "kz": "$13/ай × 24; лимиттен асса ақылы",
+        "en": "$13/month × 24; overage billed"
+      },
+      "includes": [
+        "Eco Dynos",
+        "Heroku Postgres",
+        "Heroku Key-Value Store"
+      ],
+      "benefits": {
+        "ru": [
+          "До $312 суммарно, по $13 в месяц; остаток не переносится",
+          "Пример: Eco Dynos $5, Mini Postgres $5 и Mini Key-Value Store $3 в месяц",
+          "Платные сторонние add-ons и превышение кредита оплачиваются; проверьте счета"
+        ],
+        "kz": [
+          "Жалпы $312 дейін, айына $13; қалдық ауыспайды",
+          "Мысал: Eco Dynos $5, Mini Postgres $5 және Mini Key-Value Store $3 айына",
+          "Ақылы үшінші тарап add-ons және кредиттен асқан шығын төленеді; шоттарды тексеріңіз"
+        ],
+        "en": [
+          "Up to $312 total, $13 monthly; unused credit does not roll over",
+          "Example: Eco Dynos $5, Mini Postgres $5 and Mini Key-Value Store $3 monthly",
+          "Paid third-party add-ons and overages are billed; review invoices"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с одобренным студенческим статусом",
+          "На странице Heroku Students подайте заявку с академической почтой и GitHub",
+          "Подтвердите платёжные данные и привяжите карту",
+          "Дождитесь одобрения и проверьте кредит в Billing",
+          "Только после этого создайте приложение; проверяйте расходы и удалите ненужные платные ресурсы"
+        ],
+        "kz": [
+          "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "Heroku Students бетінде оқу поштасы және GitHub арқылы өтінім беріңіз",
+          "Төлем деректерін растап, картаны байланыстырыңыз",
+          "Мақұлдауды күтіп, Billing бөлімінде кредитті тексеріңіз",
+          "Содан кейін ғана қолданба жасаңыз; шығынды бақылап, қажетсіз ақылы ресурстарды жойыңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with approved student status",
+          "On Heroku Students apply using academic email and GitHub",
+          "Verify billing details and add a card",
+          "Wait for approval and confirm the credit in Billing",
+          "Only then deploy an app; monitor costs and remove unused paid resources"
+        ]
+      },
+      "order": 140,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/heroku.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Programme confirmed; Satbayev account eligibility is checked individually"
+        ]
+      }
+    },
+    {
+      "id": "mongodb-atlas",
+      "name": "MongoDB Atlas",
+      "provider": "MongoDB",
+      "category": "cloud",
+      "kind": {
+        "ru": "Облачный сервис",
+        "kz": "Бұлттық сервис",
+        "en": "Cloud service"
+      },
+      "color": "#00684A",
+      "url": "https://www.mongodb.com/students",
+      "summary": {
+        "ru": "$50 кредитов на облачную базу данных",
+        "kz": "Бұлттық дерекқорға $50 кредит",
+        "en": "$50 cloud database credit"
+      },
+      "description": {
+        "ru": "Кредит для платных кластеров Atlas через GitHub Student Pack. Бесплатный кластер доступен и без льготы.",
+        "kz": "GitHub Student Pack арқылы ақылы Atlas кластерлеріне кредит. Тегін кластер жеңілдіксіз де бар.",
+        "en": "Credit for paid Atlas clusters via GitHub Student Pack. A free cluster is also available without the offer."
+      },
+      "priceNote": {
+        "ru": "$50 кредитов, не ежемесячно",
+        "kz": "$50 кредит, ай сайын емес",
+        "en": "$50 credit, not monthly"
+      },
+      "includes": [
+        "MongoDB Atlas"
+      ],
+      "benefits": {
+        "ru": [
+          "$50 на облачную базу данных; проверяйте срок ваучера при получении",
+          "Сертификация MongoDB — отдельное предложение с обязательным обучением и экзаменом"
+        ],
+        "kz": [
+          "Бұлттық дерекқорға $50; ваучер мерзімін алған кезде тексеріңіз",
+          "MongoDB сертификаттауы — оқу мен емтихан қажет бөлек ұсыныс"
+        ],
+        "en": [
+          "$50 for cloud database usage; check voucher expiry on redemption",
+          "MongoDB certification is a separate offer requiring coursework and an exam"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с одобренным студенческим статусом",
+          "Откройте MongoDB Student Pack и нажмите Sign in with GitHub",
+          "Разрешите проверку студенческого статуса и подтвердите получение льготы",
+          "Следуйте выданным инструкциям для Atlas credit; войдите в Atlas и проверьте баланс в Billing",
+          "Перед платным кластером проверьте карту, стоимость и срок кредита; удалите ненужные ресурсы"
+        ],
+        "kz": [
+          "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "MongoDB Student Pack ашып, Sign in with GitHub басыңыз",
+          "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
+          "Atlas credit нұсқауларын орындап, Atlas ішіне кіріп, Billing балансын тексеріңіз",
+          "Ақылы кластер алдында карта, баға және кредит мерзімін тексеріңіз; қажетсіз ресурстарды жойыңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with approved student status",
+          "Open MongoDB Student Pack and choose Sign in with GitHub",
+          "Authorize student-status verification and confirm the offer",
+          "Follow the issued Atlas credit instructions; sign in to Atlas and check the Billing balance",
+          "Before a paid cluster check card, cost and expiry; remove unused resources"
+        ]
+      },
+      "order": 150,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/mongodb.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Programme confirmed; Satbayev account eligibility is checked individually"
+        ]
+      }
+    },
+    {
+      "id": "camber",
+      "name": "Camber",
+      "provider": "Camber",
+      "category": "cloud",
+      "kind": {
+        "ru": "Облачный сервис",
+        "kz": "Бұлттық сервис",
+        "en": "Cloud service"
+      },
+      "color": "#334155",
+      "url": "https://www.cambercloud.com/github-student-pack",
+      "summary": {
+        "ru": "Облачные вычисления и AI для исследований",
+        "kz": "Зерттеулерге бұлттық есептеу және AI",
+        "en": "Cloud compute and AI for research"
+      },
+      "description": {
+        "ru": "Студенческий план для анализа данных, научного кода и запуска вычислений в облаке.",
+        "kz": "Деректер талдауы, ғылыми код және бұлтта есептеулер жүргізуге студенттік жоспар.",
+        "en": "Student plan for data analysis, scientific code and cloud compute."
+      },
+      "includes": [
+        "Camber Student",
+        "Nova"
+      ],
+      "benefits": {
+        "ru": [
+          "40 часов вычислений, 50 ГБ хранения и 50 сообщений агента ежемесячно по текущему GitHub Pack",
+          "Тип вычислений и дополнительные GPU-квоты проверяйте в аккаунте"
+        ],
+        "kz": [
+          "Қазіргі GitHub Pack бойынша айына 40 есептеу сағаты, 50 ГБ сақтау және агенттің 50 хабарламасы",
+          "Есептеу түрін және қосымша GPU квоталарын аккаунттан тексеріңіз"
+        ],
+        "en": [
+          "40 compute hours, 50 GB storage and 50 agent messages monthly per current GitHub Pack",
+          "Check compute types and any extra GPU quotas in your account"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с одобренным студенческим статусом",
+          "На странице Camber GitHub Student Pack нажмите Sign-up with GitHub",
+          "Разрешите проверку студенческого статуса и подтвердите получение льготы",
+          "Проверьте название плана, срок и условия оплаты в аккаунте до использования",
+          "Создайте учебный проект, загрузите данные без персональных сведений и проверьте квоты перед запуском"
+        ],
+        "kz": [
+          "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "Camber GitHub Student Pack бетінде Sign-up with GitHub басыңыз",
+          "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
+          "Пайдаланар алдында аккаунттағы жоспар атауын, мерзімін және төлем шарттарын тексеріңіз",
+          "Оқу жобасын жасап, дербес мәліметсіз деректерді жүктеп, іске қосар алдында квотаны тексеріңіз"
+        ],
+        "en": [
+          "Sign in to GitHub with approved student status",
+          "On Camber GitHub Student Pack choose Sign-up with GitHub",
+          "Authorize student-status verification and confirm the offer",
+          "Check the plan name, expiry and billing terms in your account before use",
+          "Create a study project, upload non-personal data and review quotas before running"
+        ]
+      },
+      "order": 160,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/camber.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Programme confirmed; Satbayev account eligibility is checked individually"
+        ]
+      }
+    },
+    {
+      "id": "1password",
+      "name": "1Password",
+      "provider": "1Password",
+      "category": "dev",
+      "kind": {
+        "ru": "Менеджер паролей",
+        "kz": "Құпиясөз менеджері",
+        "en": "Password manager"
+      },
+      "color": "#0094F5",
+      "url": "https://1password.com/developers/students",
+      "summary": {
+        "ru": "Менеджер паролей и Developer Tools на 2 года",
+        "kz": "Құпиясөз менеджері және Developer Tools 2 жылға",
+        "en": "Password manager and Developer Tools for 2 years"
+      },
+      "description": {
+        "ru": "Индивидуальная подписка 1Password для подтверждённых студентов вузов через GitHub. Предложение действует по всему миру.",
+        "kz": "GitHub арқылы расталған ЖОО студенттеріне жеке 1Password жазылымы. Ұсыныс бүкіл әлемде қолжетімді.",
+        "en": "Individual 1Password subscription for verified higher-education students via GitHub. Available worldwide."
+      },
+      "includes": [
+        "1Password Individual",
+        "1Password Developer Tools",
+        "1Password CLI"
+      ],
+      "benefits": {
+        "ru": [
+          "2 бесплатных года по текущему предложению; FAQ местами содержит старый срок 1 год — проверьте срок при активации",
+          "Только Individual, не Family или Teams; однократная активация",
+          "После промопериода проверьте цену и условия дальнейшей подписки"
+        ],
+        "kz": [
+          "Қазіргі ұсыныс бойынша 2 жыл тегін; FAQ ішінде ескі 1 жыл мерзімі бар — белсендіруде тексеріңіз",
+          "Тек Individual, Family немесе Teams емес; бір рет белсендіру",
+          "Науқан біткенде келесі жазылым бағасы мен шарттарын тексеріңіз"
+        ],
+        "en": [
+          "2 free years in current offer; some FAQ text still says 1 year — verify expiry at redemption",
+          "Individual only, not Family or Teams; one-time redemption",
+          "Check price and subscription terms after the promotional period"
+        ]
+      },
+      "steps": {
+        "ru": [
+          "Войдите в GitHub с одобренным студенческим статусом",
+          "На странице 1Password Students нажмите Sign in with GitHub",
+          "Разрешите проверку студенческого статуса и подтвердите получение льготы",
+          "Выберите регион хранения (США, Канада или ЕС) и создайте или привяжите Individual аккаунт по инструкции",
+          "Проверьте дату окончания, сохраните Emergency Kit и установите приложение"
+        ],
+        "kz": [
+          "Мақұлданған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+          "1Password Students бетінде Sign in with GitHub басыңыз",
+          "Студент мәртебесін тексеруге рұқсат беріп, жеңілдікті растаңыз",
+          "Сақтау аймағын (АҚШ, Канада немесе ЕО) таңдап, нұсқаулықпен Individual аккаунтын жасаңыз немесе байланыстырыңыз",
+          "Аяқталу күнін тексеріп, Emergency Kit сақтап, қолданбаны орнатыңыз"
+        ],
+        "en": [
+          "Sign in to GitHub with approved student status",
+          "On 1Password Students choose Sign in with GitHub",
+          "Authorize student-status verification and confirm the offer",
+          "Choose data region (US, Canada or EU) and create or link an Individual account as instructed",
+          "Check expiry, save the Emergency Kit and install the app"
+        ]
+      },
+      "order": 170,
+      "regions": [
+        "online"
+      ],
+      "price": "free",
+      "logo": "logos/1password.svg",
+      "requirements": {
+        "ru": [
+          "Активный GitHub Student Developer Pack",
+          "Доступность программы подтверждена; активация аккаунта Satbayev проверяется индивидуально"
+        ],
+        "kz": [
+          "Белсенді GitHub Student Developer Pack",
+          "Бағдарлама расталған; Satbayev аккаунтының белсендірілуі жеке тексеріледі"
+        ],
+        "en": [
+          "Active GitHub Student Developer Pack",
+          "Programme confirmed; Satbayev account eligibility is checked individually"
         ]
       }
     }
