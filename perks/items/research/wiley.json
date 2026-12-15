@@ -1,0 +1,142 @@
+{
+  "id": "wiley",
+  "order": 130,
+  "category": "research",
+  "regions": [
+    "online"
+  ],
+  "name": "Wiley Online Library",
+  "provider": "Wiley Online Library",
+  "price": "free",
+  "priceNote": {
+    "ru": "Бесплатно по подписке университета",
+    "kz": "Университет жазылымы бойынша тегін",
+    "en": "Free through the university subscription"
+  },
+  "color": "#00A85A",
+  "logo": "logos/wiley.svg",
+  "url": "https://library.satbayev.university/ru/resources",
+  "summary": {
+    "ru": "Полные тексты журналов Wiley по подписке университета",
+    "kz": "Wiley журналдарының толық мәтіндері университет жазылымымен",
+    "en": "Full-text Wiley journals through the university"
+  },
+  "description": {
+    "ru": "Журналы по инженерии, химии, наукам о Земле и материалам. Список журналов и инструкция по удалённому входу есть на странице библиотеки.",
+    "kz": "Инженерия, химия, Жер туралы ғылымдар және материалдар бойынша журналдар. Журналдар тізімі мен қашықтан кіру нұсқаулығы кітапхана бетінде бар.",
+    "en": "Journals in engineering, chemistry, earth sciences and materials. The journal list and a guide to remote sign-in are on the library page."
+  },
+  "includes": {
+    "ru": [
+      "Журналы",
+      "Статьи"
+    ],
+    "kz": [
+      "Журналдар",
+      "Мақалалар"
+    ],
+    "en": [
+      "Journals",
+      "Articles"
+    ]
+  },
+  "benefits": {
+    "ru": [
+      "Полный текст статей из журналов подписки",
+      "Статьи открытого доступа без ограничений"
+    ],
+    "kz": [
+      "Жазылымға кіретін журналдардағы мақалалардың толық мәтіні",
+      "Ашық қолжетімді мақалалар шектеусіз"
+    ],
+    "en": [
+      "Full text of articles in subscribed journals",
+      "Open-access articles without limits"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "На кампусе подключитесь к сети университета и откройте onlinelibrary.wiley.com",
+      "Для входа из дома откройте страницу библиотеки и инструкцию «Wiley»",
+      "Проверьте, есть ли нужный журнал в списке подписки",
+      "Если статья закрыта, напишите в библиотеку: lib@satbayev.university"
+    ],
+    "kz": [
+      "Кампуста университет желісіне қосылып, onlinelibrary.wiley.com ашыңыз",
+      "Үйден кіру үшін кітапхана бетін және «Wiley» нұсқаулығын ашыңыз",
+      "Қажетті журналдың жазылым тізімінде бар-жоғын тексеріңіз",
+      "Мақала жабық болса, кітапханаға жазыңыз: lib@satbayev.university"
+    ],
+    "en": [
+      "On campus, connect to the university network and open onlinelibrary.wiley.com",
+      "To sign in from home, open the library page and the “Wiley” guide",
+      "Check that the journal you need is on the subscription list",
+      "If an article is closed, write to the library: lib@satbayev.university"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты и сотрудники Satbayev University"
+    ],
+    "kz": [
+      "Satbayev University студенттері мен қызметкерлері"
+    ],
+    "en": [
+      "Satbayev University students and staff"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "По сети университета или по инструкции библиотеки"
+    ],
+    "kz": [
+      "Университет желісі немесе кітапхана нұсқаулығы арқылы"
+    ],
+    "en": [
+      "Through the university network or the library guide"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Подключение к сети университета или данные из библиотеки"
+    ],
+    "kz": [
+      "Университет желісіне қосылу немесе кітапханадан алынған деректер"
+    ],
+    "en": [
+      "A connection to the university network or details from the library"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Материалы библиотеки по Wiley датированы 2022 годом, актуальный список уточняйте"
+    ],
+    "kz": [
+      "Кітапхананың Wiley туралы материалдары 2022 жылғы, өзекті тізімді нақтылаңыз"
+    ],
+    "en": [
+      "The library's Wiley documents date from 2022, so check the current list"
+    ]
+  },
+  "duration": {
+    "ru": "пока действует подписка университета",
+    "kz": "университет жазылымы күшінде тұрғанда",
+    "en": "while the university subscription is active"
+  },
+  "renewal": {
+    "ru": "подписку продлевает университет",
+    "kz": "жазылымды университет ұзартады",
+    "en": "the university renews the subscription"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "confirmed"
+  },
+  "sources": [
+    "https://library.satbayev.university/ru/resources",
+    "https://onlinelibrary.wiley.com/"
+  ],
+  "lastVerified": "2026-12-15"
+}

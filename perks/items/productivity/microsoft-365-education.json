@@ -1,0 +1,146 @@
+{
+  "id": "microsoft-365-education",
+  "order": 30,
+  "category": "productivity",
+  "regions": [
+    "online"
+  ],
+  "name": "Microsoft 365 Education",
+  "provider": "Microsoft 365",
+  "price": "free",
+  "priceNote": {
+    "ru": "Бесплатно для студента, лицензию оформляет университет",
+    "kz": "Студентке тегін, лицензияны университет рәсімдейді",
+    "en": "Free for students; the university holds the licence"
+  },
+  "color": "#D83B01",
+  "logo": "logos/microsoft-365.color.svg",
+  "url": "https://www.microsoft.com/education/products/office",
+  "summary": {
+    "ru": "Word, Excel, PowerPoint и Teams с университетским аккаунтом",
+    "kz": "Университет аккаунтымен Word, Excel, PowerPoint және Teams",
+    "en": "Word, Excel, PowerPoint and Teams with your university account"
+  },
+  "description": {
+    "ru": "Satbayev University выдаёт студентам учётные записи Microsoft. С ними доступны онлайн-версии Office, Teams и OneDrive. Состав зависит от лицензии, которую подключил университет.",
+    "kz": "Satbayev University студенттерге Microsoft аккаунттарын береді. Олармен Office-тің онлайн нұсқалары, Teams және OneDrive қолжетімді. Құрамы университет қосқан лицензияға байланысты.",
+    "en": "Satbayev University gives students Microsoft accounts. They open the online versions of Office, Teams and OneDrive. What is included depends on the licence the university has assigned."
+  },
+  "includes": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Teams",
+    "OneDrive",
+    "Outlook"
+  ],
+  "benefits": {
+    "ru": [
+      "Office в браузере и совместная работа над документами",
+      "Teams для занятий и групповых проектов",
+      "OneDrive: на бесплатном плане A1 не больше 100 ГБ, точный лимит задаёт университет"
+    ],
+    "kz": [
+      "Браузердегі Office және құжаттармен бірлесіп жұмыс істеу",
+      "Сабақтар мен топтық жобаларға арналған Teams",
+      "OneDrive: тегін A1 жоспарында 100 ГБ-тан аспайды, нақты лимитті университет белгілейді"
+    ],
+    "en": [
+      "Office in the browser and shared editing of documents",
+      "Teams for classes and group projects",
+      "OneDrive: no more than 100 GB on the free A1 plan; the university sets the exact limit"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте office.com и нажмите «Sign in»",
+      "Войдите с учебным адресом @stud.satbayev.university",
+      "Откройте Word, Excel, Teams или OneDrive из меню приложений",
+      "В профиле проверьте раздел «Subscriptions»: там видно, доступны ли программы для компьютера",
+      "Если войти не получается, обратитесь в ИТ-службу университета"
+    ],
+    "kz": [
+      "office.com сайтын ашып, «Sign in» түймесін басыңыз",
+      "@stud.satbayev.university оқу мекенжайымен кіріңіз",
+      "Қолданбалар мәзірінен Word, Excel, Teams немесе OneDrive ашыңыз",
+      "Профильдегі «Subscriptions» бөлімін тексеріңіз: компьютерге арналған бағдарламалардың бар-жоғы сонда көрінеді",
+      "Кіру мүмкін болмаса, университеттің АТ қызметіне хабарласыңыз"
+    ],
+    "en": [
+      "Open office.com and press “Sign in”",
+      "Sign in with your @stud.satbayev.university address",
+      "Open Word, Excel, Teams or OneDrive from the app launcher",
+      "Check “Subscriptions” in your profile: it shows whether desktop apps are available to you",
+      "If you cannot sign in, contact the university IT service"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты Satbayev University с учебным аккаунтом"
+    ],
+    "kz": [
+      "Оқу аккаунты бар Satbayev University студенттері"
+    ],
+    "en": [
+      "Satbayev University students with a university account"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Отдельная проверка не нужна, достаточно входа с учебной почтой"
+    ],
+    "kz": [
+      "Бөлек тексеру қажет емес, оқу поштасымен кіру жеткілікті"
+    ],
+    "en": [
+      "No separate check: signing in with the university email is enough"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Активная учебная почта и пароль к ней"
+    ],
+    "kz": [
+      "Белсенді оқу поштасы және оның құпиясөзі"
+    ],
+    "en": [
+      "An active university email and its password"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Программы для компьютера входят только в планы A3 и A5; есть ли они у университета, не подтверждено",
+      "После отчисления или выпуска доступ может закрыться, сохраните файлы заранее"
+    ],
+    "kz": [
+      "Компьютерге арналған бағдарламалар тек A3 және A5 жоспарларына кіреді; университетте олардың бар-жоғы расталмаған",
+      "Оқудан шыққаннан немесе бітіргеннен кейін қолжетімділік жабылуы мүмкін, файлдарды алдын ала сақтап қойыңыз"
+    ],
+    "en": [
+      "Desktop apps come only with A3 and A5 plans; whether the university has them is not confirmed",
+      "Access may close after you leave or graduate, so save your files in advance"
+    ]
+  },
+  "duration": {
+    "ru": "пока действует учебный аккаунт",
+    "kz": "оқу аккаунты белсенді кезде",
+    "en": "while your university account is active"
+  },
+  "renewal": {
+    "ru": "отдельно продлевать не нужно",
+    "kz": "бөлек ұзартудың қажеті жоқ",
+    "en": "nothing to renew separately"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "confirmed"
+  },
+  "sources": [
+    "https://www.microsoft.com/education/products/office",
+    "https://www.microsoft.com/en-us/education/products/microsoft-365-storage-options",
+    "https://satbayev.university/en/inner-services"
+  ],
+  "lastVerified": "2026-12-15"
+}
