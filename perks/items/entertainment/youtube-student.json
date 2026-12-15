@@ -13,12 +13,14 @@
   "sources": [
     "https://support.google.com/youtube/answer/9158808?hl=ru",
     "https://support.google.com/youtube/answer/9169274",
-    "https://www.youtube.com/premium/student/inapp"
+    "https://www.youtube.com/premium/student/inapp",
+    "https://unio.asia/studentam/studencheskie-podpiski/",
+    "https://www.regionpricing.com/youtube-premium/kazakhstan/"
   ],
   "summary": {
-    "ru": "Студенческий Premium официально доступен в Казахстане",
-    "kz": "Студенттік Premium Қазақстанда ресми қолжетімді",
-    "en": "Student Premium officially available in Kazakhstan"
+    "ru": "Ориентировочно 1 580 ₸/мес. для студентов",
+    "kz": "Студенттерге шамамен 1 580 ₸/ай",
+    "en": "Approx. KZT 1,580/mo for students"
   },
   "description": {
     "ru": "Льготный тариф YouTube Premium или отдельный YouTube Music Premium для учащихся подходящих вузов. Цена Казахстана отображается при оформлении.",
@@ -27,9 +29,9 @@
   },
   "price": "discount",
   "priceNote": {
-    "ru": "Локальную цену проверьте перед покупкой",
-    "kz": "Сатып аларда жергілікті бағаны тексеріңіз",
-    "en": "Check local price before purchase"
+    "ru": "Ориентир 1 580 ₸/мес.; проверьте при оформлении",
+    "kz": "Шамамен 1 580 ₸/ай; рәсімдеуде тексеріңіз",
+    "en": "Approx. KZT 1,580/mo; verify at checkout"
   },
   "includes": [
     "YouTube Premium",
@@ -39,17 +41,20 @@
     "ru": [
       "Казахстан прямо указан в перечне стран; скидка до четырёх лет при ежегодной проверке",
       "YouTube Premium включает Music Premium; отдельная Music-подписка не включает видеопреимущества Premium",
-      "При действующей платной подписке сначала отмените её; после окончания скидки проверяйте обычную цену и статус подписки"
+      "При действующей платной подписке сначала отмените её; после окончания скидки проверяйте обычную цену и статус подписки",
+      "Казахстанский обзор приводит 1 580 ₸/мес. по состоянию на 31.10.2026. Это не подтверждённая официальная цена при оформлении; обычный тариф по сторонним данным — 2 700 ₸/мес. Итог проверяйте в YouTube."
     ],
     "kz": [
       "Қазақстан елдер тізімінде нақты көрсетілген; жыл сайын тексерумен төрт жылға дейін жеңілдік",
       "YouTube Premium құрамында Music Premium бар; бөлек Music жазылымында Premium бейне артықшылықтары жоқ",
-      "Белсенді ақылы жазылым болса алдымен тоқтатыңыз; жеңілдік біткенде қалыпты баға мен жазылымды тексеріңіз"
+      "Белсенді ақылы жазылым болса алдымен тоқтатыңыз; жеңілдік біткенде қалыпты баға мен жазылымды тексеріңіз",
+      "Қазақстандық шолу 31.10.2026 күнгі 1 580 ₸/ай бағасын көрсетеді. Бұл ресми рәсімдеуде расталған баға емес; үшінші тарап дерегі бойынша қалыпты тариф 2 700 ₸/ай. Соңғы бағаны YouTube-та тексеріңіз."
     ],
     "en": [
       "Kazakhstan explicitly listed; up to four years with annual verification",
       "YouTube Premium includes Music Premium; standalone Music does not include video Premium benefits",
-      "Cancel an existing paid membership first; check standard price and subscription status when discount ends"
+      "Cancel an existing paid membership first; check standard price and subscription status when discount ends",
+      "A Kazakhstan guide reports KZT 1,580/mo as of Oct 31, 2026. Not an officially verified checkout price; third-party data puts the standard plan at KZT 2,700/mo. Confirm in YouTube."
     ]
   },
   "steps": {

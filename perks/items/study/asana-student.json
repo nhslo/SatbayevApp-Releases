@@ -13,7 +13,8 @@
   "sources": [
     "https://asana.com/industry/students?language=en",
     "https://asana.com/ru/industry/students",
-    "https://asana.com/pricing"
+    "https://asana.com/pricing",
+    "https://asana.com/industry/students"
   ],
   "summary": {
     "ru": "Starter на год для команды до 50 участников",
@@ -26,9 +27,9 @@
     "en": "Manage group projects and tasks. First year free; card required and paid subscription may follow."
   },
   "priceNote": {
-    "ru": "12 месяцев бесплатно; затем платное продление",
-    "kz": "12 ай тегін; кейін ақылы ұзарту",
-    "en": "12 months free; paid renewal afterwards"
+    "ru": "$0 на 12 мес.; затем от $10,99 за пользователя/мес.",
+    "kz": "12 ай $0; кейін пайдаланушыға айына $10,99 бастап",
+    "en": "$0 for 12 mo; then from $10.99/user/mo"
   },
   "includes": [
     "Asana Starter",
@@ -38,15 +39,18 @@
   "benefits": {
     "ru": [
       "До 50 пользователей Starter на 12 месяцев; полезно для дипломной команды и студенческих организаций",
-      "Обязательна карта, проверка Goodstack; после пробного периода возможно списание полной стоимости"
+      "Обязательна карта, проверка Goodstack; после пробного периода возможно списание полной стоимости",
+      "Обычный Starter: $13,49 за пользователя в месяц при помесячной оплате или $10,99/мес. при годовой ($131,88 за пользователя в год). Продление зависит от числа мест, налогов и цены при оформлении; проверьте сумму заранее."
     ],
     "kz": [
       "12 айға 50 пайдаланушыға дейін Starter; дипломдық топтар мен студенттік ұйымдарға пайдалы",
-      "Карта міндетті, Goodstack тексерісі; сынақ мерзімінен соң толық ақы алынуы мүмкін"
+      "Карта міндетті, Goodstack тексерісі; сынақ мерзімінен соң толық ақы алынуы мүмкін",
+      "Қалыпты Starter: ай сайын төлемде пайдаланушыға $13,49/ай немесе жылдық төлемде $10,99/ай (жылына $131,88). Ұзарту орын санына, салыққа және рәсімдеу бағасына байланысты; соманы алдын ала тексеріңіз."
     ],
     "en": [
       "Starter for up to 50 users for 12 months; useful for thesis teams and student organizations",
-      "Card required, Goodstack verification; full price may be charged after trial"
+      "Card required, Goodstack verification; full price may be charged after trial",
+      "Standard Starter: $13.49/user/mo billed monthly or $10.99/user/mo billed annually ($131.88/user/year). Renewal depends on seats, taxes and checkout pricing; verify the amount in advance."
     ]
   },
   "steps": {

@@ -25,9 +25,9 @@
   },
   "price": "discount",
   "priceNote": {
-    "ru": "Итоговая цена при регистрации на экзамен",
-    "kz": "Емтиханға тіркелудегі соңғы баға",
-    "en": "Final price at exam registration"
+    "ru": "Цена зависит от экзамена; академическая стоимость при регистрации",
+    "kz": "Баға емтиханға байланысты; академиялық баға тіркелуде",
+    "en": "Exam-specific academic price at registration"
   },
   "includes": [
     "Microsoft Certification",

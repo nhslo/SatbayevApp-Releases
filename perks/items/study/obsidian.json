@@ -11,12 +11,13 @@
   "url": "https://obsidian.md/help/discounts",
   "sources": [
     "https://obsidian.md/help/discounts",
-    "https://obsidian.md/pricing"
+    "https://obsidian.md/pricing",
+    "https://obsidian.md/sync"
   ],
   "summary": {
-    "ru": "Скидка 40% на Sync и Publish",
-    "kz": "Sync және Publish қызметтеріне 40% жеңілдік",
-    "en": "40% off Sync and Publish"
+    "ru": "Sync от $2,40/мес.; Publish от $4,80/мес.",
+    "kz": "Sync айына $2,40 бастап; Publish $4,80 бастап",
+    "en": "Sync from $2.40/mo; Publish from $4.80/mo"
   },
   "description": {
     "ru": "Локальный редактор заметок бесплатен для всех. Студенческая скидка относится только к платным сервисам синхронизации и публикации.",
@@ -25,9 +26,9 @@
   },
   "price": "discount",
   "priceNote": {
-    "ru": "40% скидка на платные дополнения",
-    "kz": "Ақылы қосымшаларға 40% жеңілдік",
-    "en": "40% off paid add-ons"
+    "ru": "Sync от $2,40/мес. при оплате за год ($28,80)",
+    "kz": "Sync жылдық төлемде айына $2,40 бастап ($28,80)",
+    "en": "Sync from $2.40/mo billed annually ($28.80)"
   },
   "includes": [
     "Obsidian Sync",
@@ -36,15 +37,24 @@
   "benefits": {
     "ru": [
       "40% на Sync и Publish; не суммируется с early bird pricing",
-      "Если нет учебной почты, можно отправить студенческий или выписку в поддержку с email аккаунта"
+      "Если нет учебной почты, можно отправить студенческий или выписку в поддержку с email аккаунта",
+      "Sync Standard: $3/мес. вместо $5 или $28,80/год вместо $48.",
+      "Sync Plus: $6/мес. вместо $10 или $57,60/год вместо $96.",
+      "Publish: $6/мес. за сайт вместо $10 или $57,60/год вместо $96. Цены рассчитаны по скидке 40%, без возможных налогов."
     ],
     "kz": [
       "Sync және Publish-ке 40%; early bird бағасымен қосылмайды",
-      "Оқу поштасы болмаса, студенттік билет немесе үзіндіні аккаунт email-ымен қолдауға жіберуге болады"
+      "Оқу поштасы болмаса, студенттік билет немесе үзіндіні аккаунт email-ымен қолдауға жіберуге болады",
+      "Sync Standard: айына $5 орнына $3 немесе жылына $48 орнына $28,80.",
+      "Sync Plus: айына $10 орнына $6 немесе жылына $96 орнына $57,60.",
+      "Publish: сайтқа айына $10 орнына $6 немесе жылына $96 орнына $57,60. Бағалар 40% жеңілдікпен есептелген, ықтимал салықтарсыз."
     ],
     "en": [
       "40% off Sync and Publish; cannot stack with early-bird pricing",
-      "If no academic email, send student ID or transcript to support with account email"
+      "If no academic email, send student ID or transcript to support with account email",
+      "Sync Standard: $3/mo instead of $5 or $28.80/year instead of $48.",
+      "Sync Plus: $6/mo instead of $10 or $57.60/year instead of $96.",
+      "Publish: $6/mo per site instead of $10 or $57.60/year instead of $96. Calculated at 40% off, before any applicable taxes."
     ]
   },
   "steps": {
