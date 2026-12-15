@@ -1,0 +1,135 @@
+{
+  "id": "datacamp",
+  "order": 350,
+  "category": "education",
+  "regions": [
+    "online"
+  ],
+  "name": {
+    "ru": "DataCamp для студентов",
+    "kz": "Студенттерге арналған DataCamp",
+    "en": "DataCamp for students"
+  },
+  "provider": "DataCamp",
+  "price": "free",
+  "priceNote": {
+    "ru": "3 месяца бесплатно, карта не нужна",
+    "kz": "3 ай тегін, карта қажет емес",
+    "en": "Free for 3 months, no card needed"
+  },
+  "color": "#03EF62",
+  "logo": "logos/datacamp.svg",
+  "url": "https://www.datacamp.com/github-students",
+  "summary": {
+    "ru": "Курсы по данным, Python и SQL на 3 месяца",
+    "kz": "Деректер, Python және SQL курстары 3 айға",
+    "en": "Data, Python and SQL courses for 3 months"
+  },
+  "description": {
+    "ru": "Короткие видео и задания прямо в браузере: анализ данных, статистика, машинное обучение, Power BI.",
+    "kz": "Браузердегі қысқа бейнелер мен тапсырмалар: деректерді талдау, статистика, машиналық оқыту, Power BI.",
+    "en": "Short videos and exercises in the browser: data analysis, statistics, machine learning and Power BI."
+  },
+  "includes": [
+    "Python",
+    "SQL",
+    "R",
+    "Power BI"
+  ],
+  "benefits": {
+    "ru": [
+      "Полный доступ к курсам, проектам и сертификатам о прохождении"
+    ],
+    "kz": [
+      "Курстарға, жобаларға және аяқтау сертификаттарына толық қолжетімділік"
+    ],
+    "en": [
+      "Full access to courses, projects and completion certificates"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Создайте аккаунт DataCamp на ту же почту, что и в GitHub",
+      "Откройте datacamp.com/github-students и войдите через GitHub",
+      "Заполните форму оформления: сумма должна быть $0",
+      "Проверьте дату окончания в настройках подписки"
+    ],
+    "kz": [
+      "GitHub-тағы поштамен DataCamp аккаунтын жасаңыз",
+      "datacamp.com/github-students бетін ашып, GitHub арқылы кіріңіз",
+      "Рәсімдеу формасын толтырыңыз: сома $0 болуы керек",
+      "Аяқталу күнін жазылым баптауларынан тексеріңіз"
+    ],
+    "en": [
+      "Create a DataCamp account with the same email as GitHub",
+      "Open datacamp.com/github-students and sign in with GitHub",
+      "Fill in the checkout form: the total should be $0",
+      "Check the end date in your subscription settings"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты с активным GitHub Student Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Pack бар студенттер"
+    ],
+    "en": [
+      "Students with an active GitHub Student Pack"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Статус подтверждается через GitHub"
+    ],
+    "kz": [
+      "Мәртебе GitHub арқылы расталады"
+    ],
+    "en": [
+      "Your status is confirmed through GitHub"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Аккаунт DataCamp без платной подписки"
+    ],
+    "kz": [
+      "Ақылы жазылымы жоқ DataCamp аккаунты"
+    ],
+    "en": [
+      "A DataCamp account without a paid plan"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Один раз, перенести на другой аккаунт нельзя"
+    ],
+    "kz": [
+      "Бір рет беріледі, басқа аккаунтқа ауыстыруға болмайды"
+    ],
+    "en": [
+      "Once only, and it cannot be moved to another account"
+    ]
+  },
+  "duration": {
+    "ru": "3 месяца",
+    "kz": "3 ай",
+    "en": "3 months"
+  },
+  "renewal": {
+    "ru": "бесплатно не продлевается, деньги не списываются",
+    "kz": "тегін ұзартылмайды, ақша алынбайды",
+    "en": "no free renewal and no automatic charge"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  },
+  "sources": [
+    "https://www.datacamp.com/github-students",
+    "https://support.datacamp.com/en-us/articles/17598830-how-to-get-3-months-of-free-access-to-datacamp-with-github-student-benefits"
+  ],
+  "lastVerified": "2026-12-15"
+}
