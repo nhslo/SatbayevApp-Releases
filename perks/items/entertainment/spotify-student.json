@@ -13,7 +13,9 @@
   "sources": [
     "https://www.spotify.com/kz-ru/student/",
     "https://support.spotify.com/kz-ru/article/premium-student/",
-    "https://support.spotify.com/kz-ru/article/renew-student-discount/"
+    "https://support.spotify.com/kz-ru/article/renew-student-discount/",
+    "https://www.spotify.com/kz-en/premium/",
+    "https://www.spotify.com/kz-en/student/"
   ],
   "summary": {
     "ru": "Premium для студентов за $2,49 в месяц",
@@ -27,9 +29,9 @@
   },
   "price": "discount",
   "priceNote": {
-    "ru": "$2,49/мес вместо $4,99; цена в USD",
-    "kz": "$4,99 орнына $2,49/ай; баға USD",
-    "en": "$2.49/month vs $4.99; priced in USD"
+    "ru": "$2,49/мес. вместо $4,99 (Казахстан)",
+    "kz": "$4,99 орнына $2,49/ай (Қазақстан)",
+    "en": "$2.49/mo vs $4.99 (Kazakhstan)"
   },
   "includes": [
     "Ad-free music",

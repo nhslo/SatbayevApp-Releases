@@ -2117,9 +2117,9 @@
         "en": "Manage group projects and tasks. First year free; card required and paid subscription may follow."
       },
       "priceNote": {
-        "ru": "12 месяцев бесплатно; затем платное продление",
-        "kz": "12 ай тегін; кейін ақылы ұзарту",
-        "en": "12 months free; paid renewal afterwards"
+        "ru": "$0 на 12 мес.; затем от $10,99 за пользователя/мес.",
+        "kz": "12 ай $0; кейін пайдаланушыға айына $10,99 бастап",
+        "en": "$0 for 12 mo; then from $10.99/user/mo"
       },
       "includes": [
         "Asana Starter",
@@ -2129,15 +2129,18 @@
       "benefits": {
         "ru": [
           "До 50 пользователей Starter на 12 месяцев; полезно для дипломной команды и студенческих организаций",
-          "Обязательна карта, проверка Goodstack; после пробного периода возможно списание полной стоимости"
+          "Обязательна карта, проверка Goodstack; после пробного периода возможно списание полной стоимости",
+          "Обычный Starter: $13,49 за пользователя в месяц при помесячной оплате или $10,99/мес. при годовой ($131,88 за пользователя в год). Продление зависит от числа мест, налогов и цены при оформлении; проверьте сумму заранее."
         ],
         "kz": [
           "12 айға 50 пайдаланушыға дейін Starter; дипломдық топтар мен студенттік ұйымдарға пайдалы",
-          "Карта міндетті, Goodstack тексерісі; сынақ мерзімінен соң толық ақы алынуы мүмкін"
+          "Карта міндетті, Goodstack тексерісі; сынақ мерзімінен соң толық ақы алынуы мүмкін",
+          "Қалыпты Starter: ай сайын төлемде пайдаланушыға $13,49/ай немесе жылдық төлемде $10,99/ай (жылына $131,88). Ұзарту орын санына, салыққа және рәсімдеу бағасына байланысты; соманы алдын ала тексеріңіз."
         ],
         "en": [
           "Starter for up to 50 users for 12 months; useful for thesis teams and student organizations",
-          "Card required, Goodstack verification; full price may be charged after trial"
+          "Card required, Goodstack verification; full price may be charged after trial",
+          "Standard Starter: $13.49/user/mo billed monthly or $10.99/user/mo billed annually ($131.88/user/year). Renewal depends on seats, taxes and checkout pricing; verify the amount in advance."
         ]
       },
       "steps": {
@@ -2199,9 +2202,9 @@
       "color": "#7C3AED",
       "url": "https://obsidian.md/help/discounts",
       "summary": {
-        "ru": "Скидка 40% на Sync и Publish",
-        "kz": "Sync және Publish қызметтеріне 40% жеңілдік",
-        "en": "40% off Sync and Publish"
+        "ru": "Sync от $2,40/мес.; Publish от $4,80/мес.",
+        "kz": "Sync айына $2,40 бастап; Publish $4,80 бастап",
+        "en": "Sync from $2.40/mo; Publish from $4.80/mo"
       },
       "description": {
         "ru": "Локальный редактор заметок бесплатен для всех. Студенческая скидка относится только к платным сервисам синхронизации и публикации.",
@@ -2210,9 +2213,9 @@
       },
       "price": "discount",
       "priceNote": {
-        "ru": "40% скидка на платные дополнения",
-        "kz": "Ақылы қосымшаларға 40% жеңілдік",
-        "en": "40% off paid add-ons"
+        "ru": "Sync от $2,40/мес. при оплате за год ($28,80)",
+        "kz": "Sync жылдық төлемде айына $2,40 бастап ($28,80)",
+        "en": "Sync from $2.40/mo billed annually ($28.80)"
       },
       "includes": [
         "Obsidian Sync",
@@ -2221,15 +2224,24 @@
       "benefits": {
         "ru": [
           "40% на Sync и Publish; не суммируется с early bird pricing",
-          "Если нет учебной почты, можно отправить студенческий или выписку в поддержку с email аккаунта"
+          "Если нет учебной почты, можно отправить студенческий или выписку в поддержку с email аккаунта",
+          "Sync Standard: $3/мес. вместо $5 или $28,80/год вместо $48.",
+          "Sync Plus: $6/мес. вместо $10 или $57,60/год вместо $96.",
+          "Publish: $6/мес. за сайт вместо $10 или $57,60/год вместо $96. Цены рассчитаны по скидке 40%, без возможных налогов."
         ],
         "kz": [
           "Sync және Publish-ке 40%; early bird бағасымен қосылмайды",
-          "Оқу поштасы болмаса, студенттік билет немесе үзіндіні аккаунт email-ымен қолдауға жіберуге болады"
+          "Оқу поштасы болмаса, студенттік билет немесе үзіндіні аккаунт email-ымен қолдауға жіберуге болады",
+          "Sync Standard: айына $5 орнына $3 немесе жылына $48 орнына $28,80.",
+          "Sync Plus: айына $10 орнына $6 немесе жылына $96 орнына $57,60.",
+          "Publish: сайтқа айына $10 орнына $6 немесе жылына $96 орнына $57,60. Бағалар 40% жеңілдікпен есептелген, ықтимал салықтарсыз."
         ],
         "en": [
           "40% off Sync and Publish; cannot stack with early-bird pricing",
-          "If no academic email, send student ID or transcript to support with account email"
+          "If no academic email, send student ID or transcript to support with account email",
+          "Sync Standard: $3/mo instead of $5 or $28.80/year instead of $48.",
+          "Sync Plus: $6/mo instead of $10 or $57.60/year instead of $96.",
+          "Publish: $6/mo per site instead of $10 or $57.60/year instead of $96. Calculated at 40% off, before any applicable taxes."
         ]
       },
       "steps": {
@@ -2912,9 +2924,9 @@
       },
       "price": "discount",
       "priceNote": {
-        "ru": "Итоговая цена при регистрации на экзамен",
-        "kz": "Емтиханға тіркелудегі соңғы баға",
-        "en": "Final price at exam registration"
+        "ru": "Цена зависит от экзамена; академическая стоимость при регистрации",
+        "kz": "Баға емтиханға байланысты; академиялық баға тіркелуде",
+        "en": "Exam-specific academic price at registration"
       },
       "includes": [
         "Microsoft Certification",
@@ -2991,9 +3003,9 @@
       "color": "#47A141",
       "url": "https://www.overleaf.com/user/subscription/plans?period=annual&plan=student",
       "summary": {
-        "ru": "Льготный тариф LaTeX для студентов",
-        "kz": "Студенттерге LaTeX жеңілдік тарифі",
-        "en": "Discounted LaTeX student plan"
+        "ru": "Student: €9/мес. или €87/год по публичному тарифу",
+        "kz": "Student: ашық тариф бойынша €9/ай немесе €87/жыл",
+        "en": "Student: €9/mo or €87/year on public tariff"
       },
       "description": {
         "ru": "Облачный редактор LaTeX для дипломных работ, статей и формул. Базовая версия бесплатна всем, Student — платный план.",
@@ -3002,9 +3014,9 @@
       },
       "price": "discount",
       "priceNote": {
-        "ru": "Цена зависит от страны и периода оплаты",
-        "kz": "Баға елге және төлем кезеңіне байланысты",
-        "en": "Price depends on country and billing period"
+        "ru": "€9/мес. или €87/год; цена публичного тарифа, не подтверждена для РК",
+        "kz": "€9/ай немесе €87/жыл; ашық тариф, ҚР үшін расталмаған",
+        "en": "€9/mo or €87/year; public tariff, Kazakhstan unverified"
       },
       "includes": [
         "LaTeX",
@@ -3016,17 +3028,20 @@
         "ru": [
           "До 10 соавторов на проект, лимит компиляции в 24 раза выше Basic, история и отслеживание правок",
           "5 использований AI в день по текущему тарифу; это не безлимитный AI",
-          "На открытой европейской странице €87/год или €9/месяц; цена Казахстана не подтверждена, проверьте при оформлении"
+          "На открытой европейской странице €87/год или €9/месяц; цена Казахстана не подтверждена, проверьте при оформлении",
+          "Для сравнения: Standard €19/мес. или €179/год; набор функций отличается. Цены на открытой странице в EUR, итоговая цена и налоги для Казахстана проверяются при покупке."
         ],
         "kz": [
           "Жобаға 10 бірлескен авторға дейін, Basic-тен 24 есе ұзақ компиляция, тарих пен түзетулерді бақылау",
           "Қазіргі тарифте күніне 5 AI пайдалану; шектеусіз AI емес",
-          "Ашық Еуропа бетінде €87/жыл немесе €9/ай; Қазақстан бағасы расталмаған, рәсімдеуде тексеріңіз"
+          "Ашық Еуропа бетінде €87/жыл немесе €9/ай; Қазақстан бағасы расталмаған, рәсімдеуде тексеріңіз",
+          "Салыстыру: Standard €19/ай немесе €179/жыл; мүмкіндіктері өзгеше. Ашық беттегі EUR бағалары, Қазақстандағы соңғы баға мен салық сатып алуда тексеріледі."
         ],
         "en": [
           "Up to 10 collaborators per project, 24× Basic compile timeout, history and tracked changes",
           "Five AI uses per day under current plan; not unlimited AI",
-          "Public European page shows €87/year or €9/month; Kazakhstan price not verified, check checkout"
+          "Public European page shows €87/year or €9/month; Kazakhstan price not verified, check checkout",
+          "For comparison: Standard €19/mo or €179/year; features differ. Public EUR pricing; verify Kazakhstan checkout price and taxes."
         ]
       },
       "steps": {
@@ -3967,9 +3982,9 @@
       },
       "price": "discount",
       "priceNote": {
-        "ru": "$2,49/мес вместо $4,99; цена в USD",
-        "kz": "$4,99 орнына $2,49/ай; баға USD",
-        "en": "$2.49/month vs $4.99; priced in USD"
+        "ru": "$2,49/мес. вместо $4,99 (Казахстан)",
+        "kz": "$4,99 орнына $2,49/ай (Қазақстан)",
+        "en": "$2.49/mo vs $4.99 (Kazakhstan)"
       },
       "includes": [
         "Ad-free music",
@@ -4051,9 +4066,9 @@
       "category": "entertainment",
       "url": "https://www.youtube.com/premium/student/inapp",
       "summary": {
-        "ru": "Студенческий Premium официально доступен в Казахстане",
-        "kz": "Студенттік Premium Қазақстанда ресми қолжетімді",
-        "en": "Student Premium officially available in Kazakhstan"
+        "ru": "Ориентировочно 1 580 ₸/мес. для студентов",
+        "kz": "Студенттерге шамамен 1 580 ₸/ай",
+        "en": "Approx. KZT 1,580/mo for students"
       },
       "description": {
         "ru": "Льготный тариф YouTube Premium или отдельный YouTube Music Premium для учащихся подходящих вузов. Цена Казахстана отображается при оформлении.",
@@ -4062,9 +4077,9 @@
       },
       "price": "discount",
       "priceNote": {
-        "ru": "Локальную цену проверьте перед покупкой",
-        "kz": "Сатып аларда жергілікті бағаны тексеріңіз",
-        "en": "Check local price before purchase"
+        "ru": "Ориентир 1 580 ₸/мес.; проверьте при оформлении",
+        "kz": "Шамамен 1 580 ₸/ай; рәсімдеуде тексеріңіз",
+        "en": "Approx. KZT 1,580/mo; verify at checkout"
       },
       "includes": [
         "YouTube Premium",
@@ -4074,17 +4089,20 @@
         "ru": [
           "Казахстан прямо указан в перечне стран; скидка до четырёх лет при ежегодной проверке",
           "YouTube Premium включает Music Premium; отдельная Music-подписка не включает видеопреимущества Premium",
-          "При действующей платной подписке сначала отмените её; после окончания скидки проверяйте обычную цену и статус подписки"
+          "При действующей платной подписке сначала отмените её; после окончания скидки проверяйте обычную цену и статус подписки",
+          "Казахстанский обзор приводит 1 580 ₸/мес. по состоянию на 31.10.2026. Это не подтверждённая официальная цена при оформлении; обычный тариф по сторонним данным — 2 700 ₸/мес. Итог проверяйте в YouTube."
         ],
         "kz": [
           "Қазақстан елдер тізімінде нақты көрсетілген; жыл сайын тексерумен төрт жылға дейін жеңілдік",
           "YouTube Premium құрамында Music Premium бар; бөлек Music жазылымында Premium бейне артықшылықтары жоқ",
-          "Белсенді ақылы жазылым болса алдымен тоқтатыңыз; жеңілдік біткенде қалыпты баға мен жазылымды тексеріңіз"
+          "Белсенді ақылы жазылым болса алдымен тоқтатыңыз; жеңілдік біткенде қалыпты баға мен жазылымды тексеріңіз",
+          "Қазақстандық шолу 31.10.2026 күнгі 1 580 ₸/ай бағасын көрсетеді. Бұл ресми рәсімдеуде расталған баға емес; үшінші тарап дерегі бойынша қалыпты тариф 2 700 ₸/ай. Соңғы бағаны YouTube-та тексеріңіз."
         ],
         "en": [
           "Kazakhstan explicitly listed; up to four years with annual verification",
           "YouTube Premium includes Music Premium; standalone Music does not include video Premium benefits",
-          "Cancel an existing paid membership first; check standard price and subscription status when discount ends"
+          "Cancel an existing paid membership first; check standard price and subscription status when discount ends",
+          "A Kazakhstan guide reports KZT 1,580/mo as of Oct 31, 2026. Not an officially verified checkout price; third-party data puts the standard plan at KZT 2,700/mo. Confirm in YouTube."
         ]
       },
       "steps": {

@@ -13,9 +13,9 @@
     "https://www.overleaf.com/user/subscription/plans?period=annual&plan=student"
   ],
   "summary": {
-    "ru": "Льготный тариф LaTeX для студентов",
-    "kz": "Студенттерге LaTeX жеңілдік тарифі",
-    "en": "Discounted LaTeX student plan"
+    "ru": "Student: €9/мес. или €87/год по публичному тарифу",
+    "kz": "Student: ашық тариф бойынша €9/ай немесе €87/жыл",
+    "en": "Student: €9/mo or €87/year on public tariff"
   },
   "description": {
     "ru": "Облачный редактор LaTeX для дипломных работ, статей и формул. Базовая версия бесплатна всем, Student — платный план.",
@@ -24,9 +24,9 @@
   },
   "price": "discount",
   "priceNote": {
-    "ru": "Цена зависит от страны и периода оплаты",
-    "kz": "Баға елге және төлем кезеңіне байланысты",
-    "en": "Price depends on country and billing period"
+    "ru": "€9/мес. или €87/год; цена публичного тарифа, не подтверждена для РК",
+    "kz": "€9/ай немесе €87/жыл; ашық тариф, ҚР үшін расталмаған",
+    "en": "€9/mo or €87/year; public tariff, Kazakhstan unverified"
   },
   "includes": [
     "LaTeX",
@@ -38,17 +38,20 @@
     "ru": [
       "До 10 соавторов на проект, лимит компиляции в 24 раза выше Basic, история и отслеживание правок",
       "5 использований AI в день по текущему тарифу; это не безлимитный AI",
-      "На открытой европейской странице €87/год или €9/месяц; цена Казахстана не подтверждена, проверьте при оформлении"
+      "На открытой европейской странице €87/год или €9/месяц; цена Казахстана не подтверждена, проверьте при оформлении",
+      "Для сравнения: Standard €19/мес. или €179/год; набор функций отличается. Цены на открытой странице в EUR, итоговая цена и налоги для Казахстана проверяются при покупке."
     ],
     "kz": [
       "Жобаға 10 бірлескен авторға дейін, Basic-тен 24 есе ұзақ компиляция, тарих пен түзетулерді бақылау",
       "Қазіргі тарифте күніне 5 AI пайдалану; шектеусіз AI емес",
-      "Ашық Еуропа бетінде €87/жыл немесе €9/ай; Қазақстан бағасы расталмаған, рәсімдеуде тексеріңіз"
+      "Ашық Еуропа бетінде €87/жыл немесе €9/ай; Қазақстан бағасы расталмаған, рәсімдеуде тексеріңіз",
+      "Салыстыру: Standard €19/ай немесе €179/жыл; мүмкіндіктері өзгеше. Ашық беттегі EUR бағалары, Қазақстандағы соңғы баға мен салық сатып алуда тексеріледі."
     ],
     "en": [
       "Up to 10 collaborators per project, 24× Basic compile timeout, history and tracked changes",
       "Five AI uses per day under current plan; not unlimited AI",
-      "Public European page shows €87/year or €9/month; Kazakhstan price not verified, check checkout"
+      "Public European page shows €87/year or €9/month; Kazakhstan price not verified, check checkout",
+      "For comparison: Standard €19/mo or €179/year; features differ. Public EUR pricing; verify Kazakhstan checkout price and taxes."
     ]
   },
   "steps": {
