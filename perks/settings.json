@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "updated": "2026-12-14",
+  "categoryOrder": [
+    "dev",
+    "design",
+    "engineering",
+    "study",
+    "cloud"
+  ],
+  "regions": [
+    {
+      "id": "online",
+      "title": {
+        "ru": "Онлайн",
+        "kz": "Онлайн",
+        "en": "Online"
+      }
+    },
+    {
+      "id": "almaty",
+      "title": {
+        "ru": "В Алматы",
+        "kz": "Алматыда",
+        "en": "In Almaty"
+      }
+    }
+  ]
+}
