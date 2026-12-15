@@ -1,0 +1,79 @@
+{
+  "id": "github-student-pack",
+  "order": 10,
+  "name": "GitHub Student Developer Pack",
+  "provider": "GitHub",
+  "kind": {
+    "ru": "Набор сервисов",
+    "kz": "Сервистер жинағы",
+    "en": "Developer pack"
+  },
+  "category": "dev",
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "color": "#181717",
+  "logo": "logos/github.svg",
+  "url": "https://education.github.com/pack",
+  "summary": {
+    "ru": "Copilot, GitHub Pro и сервисы партнёров",
+    "kz": "Copilot, GitHub Pro және серіктес сервистер",
+    "en": "Copilot, GitHub Pro and partner tools"
+  },
+  "description": {
+    "ru": "Бесплатный доступ к инструментам GitHub и десяткам сервисов партнёров на время учёбы.",
+    "kz": "Оқу кезінде GitHub құралдары мен ондаған серіктес сервистерге тегін қолжетімділік.",
+    "en": "Free access to GitHub tools and dozens of partner services while you study."
+  },
+  "includes": [
+    "GitHub Copilot",
+    "GitHub Pro",
+    "Codespaces"
+  ],
+  "benefits": {
+    "ru": [
+      "Предложения партнёров: облако, домены, курсы"
+    ],
+    "kz": [
+      "Серіктес ұсыныстары: бұлт, домендер, курстар"
+    ],
+    "en": [
+      "Partner offers: cloud, domains, courses"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте сайт программы и войдите в аккаунт GitHub",
+      "Выберите заявку для студента и укажите Satbayev University",
+      "Подтвердите статус университетской почтой или фото студенческого",
+      "Дождитесь одобрения — пакет придёт на тот же аккаунт"
+    ],
+    "kz": [
+      "Бағдарлама сайтын ашып, GitHub аккаунтына кіріңіз",
+      "Студент өтінімін таңдап, Satbayev University-ді көрсетіңіз",
+      "Мәртебені университет поштасымен немесе студенттік билет суретімен растаңыз",
+      "Мақұлдауды күтіңіз — пакет сол аккаунтқа қосылады"
+    ],
+    "en": [
+      "Open the programme site and sign in to GitHub",
+      "Choose the student application and pick Satbayev University",
+      "Prove your status with your university email or a photo of your student ID",
+      "Wait for approval — the pack is added to the same account"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Подтверждение обучения",
+      "Аккаунт GitHub"
+    ],
+    "kz": [
+      "Оқуды растау",
+      "GitHub аккаунты"
+    ],
+    "en": [
+      "Proof of enrolment",
+      "A GitHub account"
+    ]
+  }
+}
