@@ -1,0 +1,86 @@
+{
+  "id": "jetbrains-education",
+  "order": 20,
+  "name": {
+    "ru": "Образовательная лицензия JetBrains",
+    "kz": "JetBrains білім беру лицензиясы",
+    "en": "JetBrains educational licence"
+  },
+  "provider": "JetBrains",
+  "kind": {
+    "ru": "Лицензия для студентов",
+    "kz": "Студенттік лицензия",
+    "en": "Student licence"
+  },
+  "category": "dev",
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "color": "#000000",
+  "logo": "logos/jetbrains.svg",
+  "url": "https://www.jetbrains.com/community/education/",
+  "summary": {
+    "ru": "Все профессиональные IDE для учёбы",
+    "kz": "Оқуға арналған барлық кәсіби IDE",
+    "en": "Every professional IDE for your studies"
+  },
+  "description": {
+    "ru": "Доступ к профессиональным инструментам разработки JetBrains для учёбы.",
+    "kz": "Оқуға арналған JetBrains кәсіби әзірлеу құралдарына қолжетімділік.",
+    "en": "Access to JetBrains professional development tools for your studies."
+  },
+  "includes": [
+    "IntelliJ IDEA",
+    "PyCharm",
+    "CLion",
+    "WebStorm",
+    "Rider",
+    "DataGrip"
+  ],
+  "benefits": {
+    "ru": [
+      "Лицензия на год с продлением, пока вы учитесь"
+    ],
+    "kz": [
+      "Оқып жүргенде ұзартылатын бір жылдық лицензия"
+    ],
+    "en": [
+      "A one-year licence, renewable while you study"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте страницу для студентов и нажмите «Apply now»",
+      "Подтвердите статус университетской почтой, документом или через GitHub Student Pack",
+      "Подтвердите письмо от JetBrains",
+      "Войдите в IDE тем же аккаунтом JetBrains"
+    ],
+    "kz": [
+      "Студенттерге арналған бетті ашып, «Apply now» басыңыз",
+      "Мәртебені университет поштасымен, құжатпен немесе GitHub Student Pack арқылы растаңыз",
+      "JetBrains хатын растаңыз",
+      "IDE-ге сол JetBrains аккаунтымен кіріңіз"
+    ],
+    "en": [
+      "Open the students page and press “Apply now”",
+      "Prove your status with your university email, a document or GitHub Student Pack",
+      "Confirm the email from JetBrains",
+      "Sign in to the IDE with the same JetBrains account"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Подтверждение обучения",
+      "Только для учёбы"
+    ],
+    "kz": [
+      "Оқуды растау",
+      "Тек оқу үшін"
+    ],
+    "en": [
+      "Proof of enrolment",
+      "For learning only"
+    ]
+  }
+}

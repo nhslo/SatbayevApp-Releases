@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "updated": "2026-12-14",
+  "categories": [
+    {
+      "id": "dev",
+      "title": {
+        "ru": "Разработка",
+        "kz": "Әзірлеу",
+        "en": "Development"
+      }
+    },
+    {
+      "id": "design",
+      "title": {
+        "ru": "Дизайн",
+        "kz": "Дизайн",
+        "en": "Design"
+      }
+    },
+    {
+      "id": "engineering",
+      "title": {
+        "ru": "Инженерия",
+        "kz": "Инженерия",
+        "en": "Engineering"
+      }
+    },
+    {
+      "id": "study",
+      "title": {
+        "ru": "Учёба",
+        "kz": "Оқу",
+        "en": "Study"
+      }
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "ru": "Облако",
+        "kz": "Бұлт",
+        "en": "Cloud"
+      }
+    }
+  ],
+  "regions": [
+    {
+      "id": "online",
+      "title": {
+        "ru": "Онлайн",
+        "kz": "Онлайн",
+        "en": "Online"
+      }
+    },
+    {
+      "id": "almaty",
+      "title": {
+        "ru": "В Алматы",
+        "kz": "Алматыда",
+        "en": "In Almaty"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "github-student-pack",
+      "category": "dev",
+      "order": 10,
+      "path": "items/dev/github-student-pack.json"
+    },
+    {
+      "id": "jetbrains-education",
+      "category": "dev",
+      "order": 20,
+      "path": "items/dev/jetbrains-education.json"
+    },
+    {
+      "id": "microsoft-365-education",
+      "category": "study",
+      "order": 30,
+      "path": "items/study/microsoft-365-education.json"
+    },
+    {
+      "id": "figma-education",
+      "category": "design",
+      "order": 40,
+      "path": "items/design/figma-education.json"
+    },
+    {
+      "id": "autodesk-education",
+      "category": "engineering",
+      "order": 50,
+      "path": "items/engineering/autodesk-education.json"
+    },
+    {
+      "id": "azure-for-students",
+      "category": "cloud",
+      "order": 60,
+      "path": "items/cloud/azure-for-students.json"
+    },
+    {
+      "id": "notion-education",
+      "category": "study",
+      "order": 70,
+      "path": "items/study/notion-education.json"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "microsoft-365-education",
+  "order": 30,
+  "name": {
+    "ru": "Microsoft 365 для учёбы",
+    "kz": "Оқуға арналған Microsoft 365",
+    "en": "Microsoft 365 Education"
+  },
+  "provider": "Microsoft",
+  "kind": {
+    "ru": "Офисный пакет",
+    "kz": "Кеңсе пакеті",
+    "en": "Office suite"
+  },
+  "category": "study",
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "color": "#D83B01",
+  "logo": "logos/microsoft.color.svg",
+  "url": "https://www.microsoft.com/education/products/office",
+  "summary": {
+    "ru": "Word, Excel, PowerPoint и Teams",
+    "kz": "Word, Excel, PowerPoint және Teams",
+    "en": "Word, Excel, PowerPoint and Teams"
+  },
+  "description": {
+    "ru": "Офисные приложения Microsoft и облачное хранилище по университетской учётной записи.",
+    "kz": "Университет есептік жазбасы арқылы Microsoft кеңсе қолданбалары мен бұлттық қойма.",
+    "en": "Microsoft office apps and cloud storage with your university account."
+  },
+  "includes": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "OneNote",
+    "Teams",
+    "OneDrive"
+  ],
+  "benefits": {
+    "ru": [
+      "Настольные приложения — если их включил университет"
+    ],
+    "kz": [
+      "Жұмыс үстелі қолданбалары — егер университет қосқан болса"
+    ],
+    "en": [
+      "Desktop apps — if the university has turned them on"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте страницу Microsoft 365 Education",
+      "Введите университетскую почту Microsoft — ту же, что для Teams",
+      "Войдите и пользуйтесь приложениями в браузере или установите их"
+    ],
+    "kz": [
+      "Microsoft 365 Education бетін ашыңыз",
+      "Университеттің Microsoft поштасын енгізіңіз — Teams-ке кіретін",
+      "Кіріп, қолданбаларды браузерде пайдаланыңыз немесе орнатыңыз"
+    ],
+    "en": [
+      "Open the Microsoft 365 Education page",
+      "Enter your university Microsoft email — the one you use for Teams",
+      "Sign in and use the apps in the browser or install them"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Университетская учётная запись Microsoft"
+    ],
+    "kz": [
+      "Университеттің Microsoft есептік жазбасы"
+    ],
+    "en": [
+      "Your university Microsoft account"
+    ]
+  }
+}

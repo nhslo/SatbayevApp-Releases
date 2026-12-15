@@ -1,0 +1,74 @@
+{
+  "id": "notion-education",
+  "order": 70,
+  "name": "Notion Education Plus",
+  "provider": "Notion",
+  "kind": {
+    "ru": "Заметки и проекты",
+    "kz": "Жазбалар мен жобалар",
+    "en": "Notes and projects"
+  },
+  "category": "study",
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "color": "#000000",
+  "logo": "logos/notion.svg",
+  "url": "https://www.notion.com/product/notion-for-education",
+  "summary": {
+    "ru": "План Plus для конспектов и проектов",
+    "kz": "Конспектілер мен жобаларға Plus жоспары",
+    "en": "The Plus plan for notes and projects"
+  },
+  "description": {
+    "ru": "План Plus для конспектов, учебных планов и групповых проектов.",
+    "kz": "Конспектілер, оқу жоспарлары мен топтық жобаларға арналған Plus жоспары.",
+    "en": "The Plus plan for notes, study plans and group projects."
+  },
+  "benefits": {
+    "ru": [
+      "Возможности плана Plus бесплатно",
+      "Загрузка файлов без жёсткого лимита",
+      "История версий страниц"
+    ],
+    "kz": [
+      "Plus жоспарының мүмкіндіктері тегін",
+      "Файлдарды қатаң шектеусіз жүктеу",
+      "Беттер нұсқаларының тарихы"
+    ],
+    "en": [
+      "Plus plan features for free",
+      "File uploads without a hard limit",
+      "Page version history"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Зарегистрируйтесь в Notion университетской почтой",
+      "Откройте Settings → Upgrade",
+      "Выберите образовательный план"
+    ],
+    "kz": [
+      "Notion-ға университет поштасымен тіркеліңіз",
+      "Settings → Upgrade ашыңыз",
+      "Білім беру жоспарын таңдаңыз"
+    ],
+    "en": [
+      "Sign up to Notion with your university email",
+      "Open Settings → Upgrade",
+      "Choose the education plan"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Университетская почта"
+    ],
+    "kz": [
+      "Университет поштасы"
+    ],
+    "en": [
+      "A university email"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "figma-education",
+  "order": 40,
+  "name": "Figma Education",
+  "provider": "Figma",
+  "kind": {
+    "ru": "Дизайн и прототипирование",
+    "kz": "Дизайн және прототиптеу",
+    "en": "Design and prototyping"
+  },
+  "category": "design",
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "color": "#F24E1E",
+  "logo": "logos/figma.svg",
+  "url": "https://www.figma.com/education/",
+  "summary": {
+    "ru": "Платный план Figma и FigJam для учёбы",
+    "kz": "Оқуға арналған Figma мен FigJam ақылы жоспары",
+    "en": "Figma and FigJam paid plan for students"
+  },
+  "description": {
+    "ru": "Платные возможности Figma и FigJam для учебных и групповых проектов.",
+    "kz": "Оқу және топтық жобаларға арналған Figma мен FigJam ақылы мүмкіндіктері.",
+    "en": "Paid Figma and FigJam features for coursework and group projects."
+  },
+  "includes": [
+    "Figma",
+    "FigJam"
+  ],
+  "benefits": {
+    "ru": [
+      "Без ограничений на число файлов и проектов",
+      "Совместная работа над проектами группы"
+    ],
+    "kz": [
+      "Файлдар мен жобалар санына шектеусіз",
+      "Топ жобаларында бірлескен жұмыс"
+    ],
+    "en": [
+      "No limit on files and projects",
+      "Work together on group projects"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте страницу Figma for Education",
+      "Нажмите «Get verified» и укажите данные учёбы",
+      "Подтвердите статус по почте или документом"
+    ],
+    "kz": [
+      "Figma for Education бетін ашыңыз",
+      "«Get verified» басып, оқу деректерін көрсетіңіз",
+      "Мәртебені пошта немесе құжат арқылы растаңыз"
+    ],
+    "en": [
+      "Open the Figma for Education page",
+      "Press “Get verified” and enter your study details",
+      "Prove your status by email or a document"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Подтверждение обучения раз в год"
+    ],
+    "kz": [
+      "Жыл сайын оқуды растау"
+    ],
+    "en": [
+      "Proof of enrolment once a year"
+    ]
+  }
+}

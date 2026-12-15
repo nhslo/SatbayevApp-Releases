@@ -1,0 +1,82 @@
+{
+  "id": "azure-for-students",
+  "order": 60,
+  "name": "Azure for Students",
+  "provider": "Microsoft Azure",
+  "kind": {
+    "ru": "Облачный кредит",
+    "kz": "Бұлттық кредит",
+    "en": "Cloud credit"
+  },
+  "category": "cloud",
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "priceNote": {
+    "ru": "Кредит $100 на 12 месяцев",
+    "kz": "12 айға $100 кредит",
+    "en": "$100 credit for 12 months"
+  },
+  "color": "#0078D4",
+  "logo": "logos/microsoft.color.svg",
+  "url": "https://azure.microsoft.com/free/students/",
+  "summary": {
+    "ru": "Облачный кредит без банковской карты",
+    "kz": "Банк картасынсыз бұлттық кредит",
+    "en": "Cloud credit with no credit card"
+  },
+  "description": {
+    "ru": "Кредит на облачные сервисы Azure для учебных проектов, без банковской карты.",
+    "kz": "Оқу жобаларына Azure бұлттық сервистеріне кредит, банк картасынсыз.",
+    "en": "Credit for Azure cloud services for your projects, no credit card needed."
+  },
+  "benefits": {
+    "ru": [
+      "Кредит на облачные сервисы Azure",
+      "Набор популярных сервисов бесплатно",
+      "Банковская карта не нужна"
+    ],
+    "kz": [
+      "Azure бұлттық сервистеріне кредит",
+      "Танымал сервистер жинағы тегін",
+      "Банк картасы қажет емес"
+    ],
+    "en": [
+      "Credit for Azure cloud services",
+      "A set of popular services for free",
+      "No credit card needed"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Откройте страницу Azure for Students и нажмите «Start free»",
+      "Войдите университетской почтой",
+      "Подтвердите статус студента"
+    ],
+    "kz": [
+      "Azure for Students бетін ашып, «Start free» басыңыз",
+      "Университет поштасымен кіріңіз",
+      "Студент мәртебесін растаңыз"
+    ],
+    "en": [
+      "Open Azure for Students and press “Start free”",
+      "Sign in with your university email",
+      "Confirm that you are a student"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Студент от 18 лет",
+      "Университетская почта"
+    ],
+    "kz": [
+      "18 жастан асқан студент",
+      "Университет поштасы"
+    ],
+    "en": [
+      "A student aged 18 or over",
+      "A university email"
+    ]
+  }
+}
