@@ -1,0 +1,149 @@
+{
+  "id": "ieee-xplore",
+  "order": 80,
+  "category": "research",
+  "regions": [
+    "online"
+  ],
+  "name": "IEEE Xplore",
+  "provider": "IEEE Xplore",
+  "price": "free",
+  "priceNote": {
+    "ru": "Бесплатно в сети университета",
+    "kz": "Университет желісінде тегін",
+    "en": "Free on the university network"
+  },
+  "color": "#00629B",
+  "logo": "logos/ieee.svg",
+  "url": "https://library.satbayev.university/ru/resources",
+  "summary": {
+    "ru": "Статьи, конференции и стандарты по технике и ИТ",
+    "kz": "Техника мен АТ бойынша мақалалар, конференциялар және стандарттар",
+    "en": "Papers, conferences and standards in engineering and IT"
+  },
+  "description": {
+    "ru": "Библиотека IEEE по электронике, связи, робототехнике и компьютерным наукам. Библиотека Satbayev University указывает её среди доступных ресурсов.",
+    "kz": "IEEE-нің электроника, байланыс, робототехника және компьютер ғылымдары бойынша кітапханасы. Satbayev University кітапханасы оны қолжетімді ресурстар қатарында көрсетеді.",
+    "en": "The IEEE library for electronics, communications, robotics and computer science. The Satbayev University library lists it among its available resources."
+  },
+  "includes": {
+    "ru": [
+      "Журналы",
+      "Материалы конференций",
+      "Стандарты"
+    ],
+    "kz": [
+      "Журналдар",
+      "Конференция материалдары",
+      "Стандарттар"
+    ],
+    "en": [
+      "Journals",
+      "Conference papers",
+      "Standards"
+    ]
+  },
+  "benefits": {
+    "ru": [
+      "Поиск по всей базе и аннотации без входа",
+      "Полный текст материалов, входящих в подписку университета"
+    ],
+    "kz": [
+      "Бүкіл база бойынша іздеу және аннотациялар кірусіз",
+      "Университет жазылымына кіретін материалдардың толық мәтіні"
+    ],
+    "en": [
+      "Search and abstracts across the whole database without signing in",
+      "Full text of items covered by the university subscription"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Подключитесь к сети университета на кампусе",
+      "Откройте ieeexplore.ieee.org и найдите на странице отметку об организации",
+      "Найдите статью и откройте «PDF»; замок означает, что она не входит в подписку",
+      "Если доступа нет или вы не на кампусе, напишите в библиотеку: lib@satbayev.university"
+    ],
+    "kz": [
+      "Кампуста университет желісіне қосылыңыз",
+      "ieeexplore.ieee.org сайтын ашып, беттен ұйым туралы белгіні табыңыз",
+      "Мақаланы тауып, «PDF» ашыңыз; құлып белгісі оның жазылымға кірмейтінін білдіреді",
+      "Қолжетімділік болмаса немесе кампуста болмасаңыз, кітапханаға жазыңыз: lib@satbayev.university"
+    ],
+    "en": [
+      "Connect to the university network on campus",
+      "Open ieeexplore.ieee.org and look for your institution's name on the page",
+      "Find a paper and open “PDF”; a lock means it is outside the subscription",
+      "If access fails or you are off campus, write to the library: lib@satbayev.university"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Студенты и сотрудники Satbayev University"
+    ],
+    "kz": [
+      "Satbayev University студенттері мен қызметкерлері"
+    ],
+    "en": [
+      "Satbayev University students and staff"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "По IP-адресу сети университета"
+    ],
+    "kz": [
+      "Университет желісінің IP мекенжайы бойынша"
+    ],
+    "en": [
+      "By the IP address of the university network"
+    ]
+  },
+  "requirements": {
+    "ru": [
+      "Подключение к сети университета"
+    ],
+    "kz": [
+      "Университет желісіне қосылу"
+    ],
+    "en": [
+      "A connection to the university network"
+    ]
+  },
+  "restrictions": {
+    "ru": [
+      "Объём подписки библиотека не публикует, часть статей может быть закрыта",
+      "Удалённый доступ не подтверждён"
+    ],
+    "kz": [
+      "Кітапхана жазылым көлемін жарияламайды, мақалалардың бір бөлігі жабық болуы мүмкін",
+      "Қашықтан қолжетімділік расталмаған"
+    ],
+    "en": [
+      "The library does not publish what the subscription covers, so some papers may be closed",
+      "Remote access is not confirmed"
+    ]
+  },
+  "duration": {
+    "ru": "пока действует подписка университета",
+    "kz": "университет жазылымы күшінде тұрғанда",
+    "en": "while the university subscription is active"
+  },
+  "renewal": {
+    "ru": "подписку продлевает университет",
+    "kz": "жазылымды университет ұзартады",
+    "en": "the university renews the subscription"
+  },
+  "paymentRequired": "no",
+  "autoRenewal": "no",
+  "availability": {
+    "kazakhstan": "confirmed",
+    "satbayev": "confirmed"
+  },
+  "sources": [
+    "https://library.satbayev.university/ru/resources",
+    "https://library.satbayev.university/ru/instructions",
+    "https://ieeexplore.ieee.org/"
+  ],
+  "lastVerified": "2026-12-15"
+}
