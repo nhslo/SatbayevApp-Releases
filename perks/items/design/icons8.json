@@ -1,0 +1,145 @@
+{
+  "id": "icons8",
+  "name": "Icons8",
+  "category": "design",
+  "kind": {
+    "ru": "Дизайн",
+    "kz": "Дизайн",
+    "en": "Design"
+  },
+  "color": "#1FB141",
+  "url": "https://icons8.com/github-students",
+  "sources": [
+    "https://icons8.com/github-students",
+    "https://chat.icons8.com/hc/icons8-support/articles/4729193-do-you-have-discounts-for-students",
+    "https://community.icons8.com/t/icons8-github-licence/6131/15",
+    "https://education.github.com/pack"
+  ],
+  "summary": {
+    "ru": "Иконки, фото, иллюстрации и музыка на 3 месяца",
+    "kz": "Белгішелер, фото, иллюстрациялар және музыка 3 айға",
+    "en": "Icons, photos, illustrations and music for 3 months"
+  },
+  "description": {
+    "ru": "Дизайн-ресурсы для презентаций, интерфейсов и учебных проектов через GitHub.",
+    "kz": "GitHub арқылы презентациялар, интерфейстер және оқу жобаларына дизайн ресурстары.",
+    "en": "Design assets for presentations, interfaces and coursework via GitHub."
+  },
+  "includes": [
+    "Icons",
+    "Photos",
+    "Illustrations",
+    "Music"
+  ],
+  "benefits": {
+    "ru": [
+      "Три месяца подписки; фактические лимиты скачивания и доступные форматы проверьте в аккаунте",
+      "Для активации нужен именно вход через GitHub, не Google или Apple"
+    ],
+    "kz": [
+      "Үш ай жазылым; жүктеу лимиттері мен форматтарды аккаунттан тексеріңіз",
+      "Белсендіру үшін Google немесе Apple емес, GitHub арқылы кіру керек"
+    ],
+    "en": [
+      "Three-month subscription; check download limits and formats in account",
+      "Use GitHub login for redemption, not Google or Apple"
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с подтверждённым статусом студента",
+      "Откройте Icons8 GitHub Students и нажмите Sign in with GitHub",
+      "Разрешите проверку статуса и завершите оформление предложения",
+      "В разделе подписки убедитесь, что подключены три бесплатных месяца",
+      "Если льгота не появилась, обратитесь в поддержку Icons8 с подтверждением активного Pack; изучите лицензию перед скачиванием"
+    ],
+    "kz": [
+      "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "Icons8 GitHub Students ашып, Sign in with GitHub басыңыз",
+      "Мәртебені тексеруге рұқсат беріп, ұсынысты рәсімдеуді аяқтаңыз",
+      "Жазылым бөлімінде үш тегін ай қосылғанын тексеріңіз",
+      "Жеңілдік шықпаса, белсенді Pack растауымен Icons8 қолдауына жазыңыз; жүктемей тұрып лицензияны оқыңыз"
+    ],
+    "en": [
+      "Sign in to GitHub with verified student status",
+      "Open Icons8 GitHub Students and choose Sign in with GitHub",
+      "Authorize status verification and complete the redemption",
+      "Confirm three free months in subscription settings",
+      "If missing, contact Icons8 support with proof of active Pack; review the asset licence before downloading"
+    ]
+  },
+  "duration": {
+    "ru": "3 месяца",
+    "kz": "3 ай",
+    "en": "3 months"
+  },
+  "renewal": {
+    "ru": "Повторная бесплатная активация не гарантирована",
+    "kz": "Қайта тегін белсендіруге кепілдік жоқ",
+    "en": "Repeat free redemption is not guaranteed"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "restrictions": {
+    "ru": [
+      "Не все ресурсы и форматы обязательно входят; нельзя перепродавать исходные ресурсы"
+    ],
+    "kz": [
+      "Барлық ресурс пен формат міндетті түрде кірмейді; бастапқы ресурстарды қайта сатуға болмайды"
+    ],
+    "en": [
+      "Not all assets or formats necessarily included; do not resell source assets"
+    ]
+  },
+  "provider": "Icons8",
+  "order": 220,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/icons8.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Активный GitHub Student Developer Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}

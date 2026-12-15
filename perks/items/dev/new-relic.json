@@ -1,0 +1,143 @@
+{
+  "id": "new-relic",
+  "name": "New Relic",
+  "category": "dev",
+  "kind": {
+    "ru": "Мониторинг",
+    "kz": "Мониторинг",
+    "en": "Monitoring"
+  },
+  "color": "#1CE783",
+  "url": "https://docs.newrelic.com/docs/accounts/accounts-billing/account-setup/student-program/",
+  "sources": [
+    "https://docs.newrelic.com/docs/accounts/accounts-billing/account-setup/student-program/",
+    "https://newrelic.com/students-verification",
+    "https://education.github.com/pack"
+  ],
+  "summary": {
+    "ru": "500 ГБ телеметрии в месяц до 2 лет",
+    "kz": "2 жылға дейін айына 500 ГБ телеметрия",
+    "en": "500 GB telemetry monthly for up to 2 years"
+  },
+  "description": {
+    "ru": "Студенческий Standard-доступ к аналитике приложений и инфраструктуры. Сейчас оформляется через поддержку, а не автоматически.",
+    "kz": "Қолданбалар мен инфрақұрылым талдауына студенттік Standard қолжетімділігі. Қазір қолдау арқылы рәсімделеді.",
+    "en": "Student Standard access to app and infrastructure analytics. Currently provisioned through support, not automatically."
+  },
+  "includes": [
+    "Standard Edition",
+    "APM",
+    "Synthetics"
+  ],
+  "benefits": {
+    "ru": [
+      "500 ГБ входящих данных и 10 000 синтетических проверок ежемесячно, 3 Full platform пользователя",
+      "Официальная документация указывает два года; GitHub описывает доступ во время учёбы. Самостоятельная активация временно недоступна."
+    ],
+    "kz": [
+      "Айына 500 ГБ кіріс дерек және 10 000 синтетикалық тексеріс, 3 Full platform пайдаланушы",
+      "Ресми құжатта екі жыл; GitHub оқу уақытын көрсетеді. Өздігінен белсендіру уақытша қолжетімсіз."
+    ],
+    "en": [
+      "500 GB data ingest and 10,000 synthetics checks monthly, 3 Full platform users",
+      "Official docs specify two years; GitHub describes access while studying. Self-service is temporarily unavailable."
+    ]
+  },
+  "steps": {
+    "ru": [
+      "Войдите в GitHub с подтверждённым статусом студента",
+      "Создайте бесплатный аккаунт New Relic",
+      "В официальной документации Student Program откройте ссылку file a support case и запросите Student Edition",
+      "Предоставьте подтверждение статуса по запросу поддержки; дождитесь подключения",
+      "Проверьте тариф, срок и платёжные условия в личном кабинете"
+    ],
+    "kz": [
+      "Расталған студент мәртебесі бар GitHub аккаунтына кіріңіз",
+      "Тегін New Relic аккаунтын жасаңыз",
+      "Student Program ресми құжатында file a support case сілтемесін ашып, Student Edition сұраңыз",
+      "Қолдау сұраған мәртебе растауын беріп, қосылуын күтіңіз",
+      "Жеке кабинетте тарифті, мерзімді және төлем шарттарын тексеріңіз"
+    ],
+    "en": [
+      "Sign in to GitHub with verified student status",
+      "Create a free New Relic account",
+      "Open the file a support case link in the Student Program docs and request Student Edition",
+      "Provide eligibility evidence as requested and wait for provisioning",
+      "Check plan, expiry and billing terms in your account"
+    ]
+  },
+  "duration": {
+    "ru": "До 2 лет",
+    "kz": "2 жылға дейін",
+    "en": "Up to 2 years"
+  },
+  "renewal": {
+    "ru": "Повторная бесплатная активация не гарантирована",
+    "kz": "Қайта тегін белсендіруге кепілдік жоқ",
+    "en": "Repeat free redemption is not guaranteed"
+  },
+  "paymentRequired": "unknown",
+  "autoRenewal": "unknown",
+  "restrictions": {
+    "ru": [
+      "Только индивидуальная образовательная программа; не для коммерческих организаций. Требуется ручное рассмотрение."
+    ],
+    "kz": [
+      "Тек жеке білім беру бағдарламасы; коммерциялық ұйымдарға арналмаған. Қолмен қарау қажет."
+    ],
+    "en": [
+      "Individual education programme only; not for commercial organizations. Manual review required."
+    ]
+  },
+  "provider": "New Relic",
+  "order": 200,
+  "regions": [
+    "online"
+  ],
+  "price": "free",
+  "logo": "logos/newrelic.svg",
+  "requirements": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "eligibility": {
+    "ru": [
+      "Активный GitHub Student Developer Pack",
+      "Успешная активация для конкретного аккаунта зависит от проверки поставщика"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack",
+      "Нақты аккаунтты белсендіру жеткізушінің тексеруіне байланысты"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack",
+      "Successful activation for an individual account depends on provider verification"
+    ]
+  },
+  "verification": {
+    "ru": [
+      "Активный GitHub Student Developer Pack"
+    ],
+    "kz": [
+      "Белсенді GitHub Student Developer Pack"
+    ],
+    "en": [
+      "Active GitHub Student Developer Pack"
+    ]
+  },
+  "lastVerified": "2026-12-15",
+  "availability": {
+    "kazakhstan": "conditional",
+    "satbayev": "conditional"
+  }
+}
