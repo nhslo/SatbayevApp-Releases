@@ -12,7 +12,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 ASSET_NAME = "app-arm64-v8a-release.apk"
-MAX_FILE_SIZE = 50_000_000
+MAX_FILE_SIZE = 50 * 1024 * 1024
 FOOTER = [
     ("Оригинальное приложение", "https://play.google.com/store/apps/details?id=kz.almaty.satbayevuniversity&pcampaignid=web_share"),
     ("GitHub", "https://github.com/nhslo/SatbayevApp-Releases"),
