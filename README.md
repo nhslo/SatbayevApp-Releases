@@ -64,7 +64,7 @@ Third-party software notices are available in the application where included and
 
 Please do not share passwords or private information in public GitHub issues.
 
-Project contact: [3578rtuii@gmail.com](mailto:3578rtuii@gmail.com)
+Project contact: [deesfz12@gmail.com](mailto:deesfz12@gmail.com)
 
 GitHub: [@nhslo](https://github.com/nhslo).
 
