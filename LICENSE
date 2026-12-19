@@ -3,30 +3,61 @@ AppSatbayev Proprietary Software License
 Copyright (c) 2026 nhslo for original AppSatbayev materials.
 All rights reserved. Third-party materials remain subject to their own rights.
 
+1. Scope and ownership
+
 This license applies to official AppSatbayev Android binaries and original
-materials distributed here only to the extent their rights holders can license
-them. Third-party names, marks, software, services, APIs and data remain
-subject to their respective rights and terms.
+AppSatbayev materials made available in this repository or its releases, only
+to the extent that the relevant rights holder can license them. These materials
+may include original source code, documentation, text, screenshots, graphics,
+icons, illustrations and the original visual expression of app screens and
+layouts. Their availability does not transfer ownership or make them
+open source. Rights not expressly granted remain with their respective holders.
+
+This license does not claim exclusive rights in ideas, concepts, methods of
+operation, functional workflows, standard interface elements or other material
+not protected by applicable law. It does not grant rights in third-party names,
+marks, software, services, APIs or data beyond those provided by their owners.
+
+2. Permission for users
 
 You may download, install and use official, unmodified releases for lawful
 end-user purposes. You may share links to official releases and use screenshots
 for lawful reviews, discussion and bug reports without disclosing confidential
-information or misrepresenting affiliation.
+information or misrepresenting affiliation. These permissions do not give you
+rights in third-party content beyond those provided by its rights holders or
+applicable law.
+
+3. Reserved rights and restrictions
 
 Unless authorized by the relevant rights holder or permitted by applicable
 law, you may not redistribute, mirror, sell, sublicense or commercially
 republish the binaries; distribute modified or repackaged versions; remove or
 falsify legal notices; or misrepresent the application's origin or affiliation.
+
+Except for the permissions above, applicable GitHub terms, third-party license
+permissions or rights provided by applicable law, you may not copy, modify,
+redistribute, incorporate into another product or otherwise use original
+AppSatbayev materials without permission from the relevant rights holder. This
+includes copying protected original visual designs, graphics or text from the
+application or repository. Similarity in an idea, workflow or standard element
+alone does not establish that protected expression has been copied.
+
 Restrictions on copying, modification, decompilation, disassembly or reverse
 engineering apply only to the extent permitted by applicable law. Nothing here
 limits non-waivable statutory rights, third-party license permissions, or
-rights granted under applicable GitHub Terms of Service.
+rights granted under applicable GitHub Terms of Service, including those
+associated with viewing and forking a public repository through the Service.
+
+4. Third-party materials and services
 
 References to Satbayev University identify the educational context; they do not
 establish affiliation, approval, sponsorship or ownership of institutional
 names, logos, academic records or systems. This license grants no access to a
 third-party system or API. Independently licensed software remains governed by
-its own license.
+its own license. Other third-party content, names, marks, services and data
+remain subject to their respective rights holders' terms.
+
+5. Warranty and liability
 
 To the maximum extent permitted by applicable law, the application is provided
 "AS IS" and "AS AVAILABLE", without warranties. External services may be
@@ -34,9 +65,11 @@ unavailable, inaccurate or incompatible. Liability for indirect, incidental,
 special or consequential damages is excluded to the extent permitted by law.
 Mandatory rights and liabilities remain unaffected.
 
+6. Termination and contact
+
 Permissions may terminate upon a material breach of enforceable conditions,
 without affecting mandatory rights or independent third-party licenses. For
-licensing inquiries, contact deesfz12@gmail.com; do not post
-credentials or private academic records in public issues.
+licensing inquiries, contact deesfz12@gmail.com; do not post credentials or
+private academic records in public issues.
 
 This is a proprietary license, not an open-source license.
