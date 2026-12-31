@@ -61,6 +61,23 @@ For most modern Android phones, download [app-arm64-v8a-release.apk](https://git
 | `app-armeabi-v7a-release.apk` | 32-bit ARM devices |
 | `app-x86_64-release.apk` | x86_64 emulators and compatible devices |
 
+## Fewer API requests
+
+We followed the same route on the web and in the Android app: sign in, open Attestation, Class Schedule, Course Materials and Individual Study Plan, and return to Home after each.
+
+- **Signing in and loading Home:** 24 requests on the web, 11 in the app.
+- **Opening the four sections:** 26 on the web, 5 in the app. The app reuses recent schedule, transcript and exam data, and still checks course materials and the study plan on entry.
+- **Returning to Home:** 60 on the web, 15 each time. The app keeps Home open and sends none.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/api-requests-dark.png" />
+    <img src="assets/api-requests-light.png" width="760" alt="API requests on the same route: 110 on the web, 16 on Android" />
+  </picture>
+</p>
+
+<p align="center"><sub>One account, one run. API requests only, including web preflights. This does not measure server load.</sub></p>
+
 ## Legal information
 
 [Software license](LICENSE)  
