@@ -26,11 +26,11 @@
 <h2 align="center">See it in action</h2>
 
 <p align="center">
-  <a href="media/satbayev-app.mp4"><img src="media/preview.webp" width="100%" alt="Short preview of the Satbayev App film" /></a>
+  <a href="https://github.com/nhslo/SatbayevApp-Releases/raw/main/media/satbayev-app.mp4"><img src="media/preview.webp" width="100%" alt="Short preview of the Satbayev App film" /></a>
 </p>
 
 <p align="center">
-  <a href="media/satbayev-app.mp4"><b>&#9654; Watch the full film</b></a> &middot; 1:45, with sound
+  <a href="https://github.com/nhslo/SatbayevApp-Releases/raw/main/media/satbayev-app.mp4"><b>Download the full film</b></a> &middot; MP4, 1:45, with sound, 9 MB
 </p>
 
 <h2 align="center">Screenshots</h2>
