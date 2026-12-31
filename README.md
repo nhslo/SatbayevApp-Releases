@@ -19,14 +19,15 @@
   <a href="https://github.com/nhslo/SatbayevApp-Releases/actions"><img src="https://img.shields.io/badge/Build-GitHub%20Actions-24292F?style=flat-square&logo=githubactions" alt="Built by GitHub Actions" /></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7.0 or newer" />
   <a href="https://github.com/nhslo/SatbayevApp-Releases/releases"><img src="https://img.shields.io/badge/Releases-history-4A6FA5?style=flat-square" alt="Release history" /></a>
+  <a href="https://youtu.be/YvSU7m5kXR4"><img src="https://img.shields.io/badge/YouTube-Watch-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch on YouTube" /></a>
 </p>
 
 ---
 
-<h2 align="center">See it in action</h2>
+<h2 align="center">See it in action <a href="https://youtu.be/YvSU7m5kXR4"><img src="assets/youtube.svg" height="22" alt="Watch on YouTube" /></a></h2>
 
 <p align="center">
-  <img src="media/preview.webp" width="100%" alt="Short preview of the Satbayev App film" />
+  <a href="https://youtu.be/YvSU7m5kXR4"><img src="media/preview.webp" width="100%" alt="Short preview of the Satbayev App film" /></a>
 </p>
 
 <h2 align="center">Screenshots</h2>
