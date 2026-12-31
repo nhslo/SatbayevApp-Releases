@@ -1,6 +1,6 @@
 AppSatbayev Privacy Policy
 
-Last updated 21 November 2026.
+Last updated 31 December 2026. This text describes version 2.7.1.
 
 Operator and contact
 
@@ -12,12 +12,13 @@ academic records out of public issues and support messages.
 University account and data on your device
 
 AppSatbayev sends your sign-in credentials directly from your device to
-Satbayev University's sign-in service over HTTPS. The developer, Supabase
-and our diagnostics service do not receive your university password. If you
-explicitly enable Remember Me, the app keeps your login and password in the
-device's protected storage until you disable that setting or clear app data.
-Session tokens and cookies needed for access are kept in device storage and
-cleared on sign-out. Sign-out does not change your Remember Me choice.
+Satbayev University's sign-in service over HTTPS. The developer and our
+diagnostics service do not receive your university password. While you are
+signed in, the app keeps your login and password in the device's protected
+storage to renew the session, even when Remember Me is off. If Remember Me
+is off, signing out deletes them. If it is on, they stay for the next
+sign-in; turn it off and sign out to remove them. Session tokens and cookies
+needed for access are kept in device storage and cleared on sign-out.
 
 The app retrieves the profile, schedule, grades, transcript, journal,
 curriculum and course materials you use directly from university services.
@@ -42,6 +43,27 @@ to a cloud account, its provider synchronizes the events according to the
 calendar's settings. Disable synchronization in the app to remove events
 created by that integration.
 
+When you check in to a class by QR code, the camera reads the code on your
+device. The app then sends the university your student number, the class and
+teacher identifiers, the verification code and your precise location. You can
+revoke camera and location access in the device settings.
+
+The document scanner creates PDF files on your device and keeps them in the
+app's storage separately for each account. The university and the developer
+do not receive them. Signing out does not delete them: delete them in the
+scanner or by removing the app. On Android, Google ML Kit recognizes
+documents and QR codes on the device; Google may receive technical data about
+the device, the app and the module's performance.
+
+If you submit a request or react to one, the university's requests service
+receives a random identifier created by the app, your reaction or text, and
+any phone number and files you add. Approved requests can be seen by others.
+
+The timetable widget shows classes and exams saved on your device on your
+home screen. The student perks catalogue and app updates are downloaded from
+GitHub, which receives the usual technical data of a web request, such as
+your IP address.
+
 For Android push notifications, Firebase Cloud Messaging provides a device
 registration token. The app registers it with the university to deliver
 notifications to your device and requests removal when you disable
@@ -50,52 +72,22 @@ Sentry receives diagnostic information such as crash traces, the app version
 and device context to diagnose errors. Provider logs and backups follow the
 retention settings of the corresponding service.
 
-Rating with separate consent
+Student rating (removed)
 
-In versions that show a separate rating consent screen and connect to the
-updated rating service, participation is voluntary. The consent screen
-appears when you open the rating. Declining leaves the rest of AppSatbayev
-available. Agreement to the Terms of Use does not enroll you.
+The student rating was removed in version 2.7.1. The app no longer has a
+rating screen, does not send data to the rating service and deletes rating
+data saved on the device by earlier versions.
 
-After you agree, the app sends your university student ID, year of study,
-hashed course identifiers, transcript grades and credits, and semester
-assessment marks and absence rates to our Supabase rating service. It uses
-these data to compute and update the overall and semester rankings. The
-server uses your university session token to verify that a request comes
-from your account. It forwards that token to the university's protected
-profile endpoint and uses the response to verify the student ID. The
-rating database does not store the token or the verification response.
-Supabase hosts the rating database outside Kazakhstan.
+Versions before 2.7.1 could send your student ID, year of study, hashed
+course identifiers, transcript grades and credits, semester assessment marks
+and absence rates to our rating service hosted by Supabase outside
+Kazakhstan. Before the separate consent screen was introduced, this could
+happen when the app loaded the rating. If you used the rating in an earlier
+version, the service may still hold your entry, the data used to calculate it
+and your consent record. Copies saved by other viewers and service backups
+may persist until they expire or are removed.
 
-The public leaderboard shows an assigned pseudonym, year of study, position,
-GPA and other calculated results. Other users and anyone who accesses the
-public rating feed can see those fields. Restricted server records contain
-the student ID and the input used to refresh the overall rating. For the
-semester rating, the database stores calculated results rather than the
-raw journal. You can explicitly enable real-name display in rating settings.
-This sends your name to the service and makes it visible on the same public
-board. You can switch back to a pseudonym there.
-
-Supabase stores the consent version and time, student ID, rating inputs
-and results, and your display preference for participation. A weekly cleanup
-removes participant records after 120 days without rating activity. The app
-keeps a participation receipt and rating snapshots on the device for
-reopening the rating and offline display. The device revalidates older
-snapshots when it next fetches a fresh rating.
-
-In Settings > Rating privacy, tap Withdraw consent and delete data. Once
-the server confirms the request, your overall and semester entries, pending
-results, stored rating inputs and consent record are deleted from the active
-service. The app also removes the rating snapshot and receipt for that
-account on the current device. Copies previously saved by other viewers and
-service backups may persist until those copies expire or are removed.
-You can also request deletion by emailing deesfz12@gmail.com. This does not
-delete the university's records.
-
-Earlier app and server versions
-
-Earlier releases could send rating data when the app loaded the rating for
-your account, without the separate opt-in screen. If you still use an earlier
-release or cannot access the in-app removal button, email
-deesfz12@gmail.com to request access, correction or deletion of your
-existing rating data.
+Installing the update does not by itself delete data held by the service.
+To request access, correction or deletion, email deesfz12@gmail.com. This
+does not affect the university's records. Update to version 2.7.1 or later
+to stop sending rating data.
