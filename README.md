@@ -26,63 +26,22 @@
 <h2 align="center">See it in action</h2>
 
 <p align="center">
-  <a href="https://github.com/nhslo/SatbayevApp-Releases/raw/main/media/satbayev-app.mp4"><img src="media/preview.webp" width="100%" alt="Short preview of the Satbayev App film" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/nhslo/SatbayevApp-Releases/raw/main/media/satbayev-app.mp4"><b>Download the full film</b></a> &middot; MP4, 1:45, with sound, 9 MB
+  <img src="media/preview.webp" width="100%" alt="Short preview of the Satbayev App film" />
 </p>
 
 <h2 align="center">Screenshots</h2>
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/01-home.png" />
-        <img src="screenshots/01-home.png" width="100%" alt="Home screen with demonstration data" />
-      </picture>
-      <br /><b>Home</b>
-    </td>
-    <td align="center" width="33%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/02-journal.png" />
-        <img src="screenshots/02-journal.png" width="100%" alt="Journal with demonstration data" />
-      </picture>
-      <br /><b>Journal</b>
-    </td>
-    <td align="center" width="33%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/03-schedule.png" />
-        <img src="screenshots/03-schedule.png" width="100%" alt="Class schedule with demonstration data" />
-      </picture>
-      <br /><b>Schedule</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/04-performance.png" />
-        <img src="screenshots/04-performance.png" width="100%" alt="Grades with demonstration data" />
-      </picture>
-      <br /><b>Grades</b>
-    </td>
-    <td align="center" width="33%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/05-content.png" />
-        <img src="screenshots/05-content.png" width="100%" alt="Content screen with student requests" />
-      </picture>
-      <br /><b>Content</b>
-    </td>
-    <td align="center" width="33%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/06-profile.png" />
-        <img src="screenshots/06-profile.png" width="100%" alt="Student profile with demonstration data" />
-      </picture>
-      <br /><b>Profile</b>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/01-home.png" /><img src="screenshots/01-home.png" width="30%" alt="Home screen with demonstration data" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/02-journal.png" /><img src="screenshots/02-journal.png" width="30%" alt="Journal with demonstration data" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/03-schedule.png" /><img src="screenshots/03-schedule.png" width="30%" alt="Class schedule with demonstration data" /></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/04-performance.png" /><img src="screenshots/04-performance.png" width="30%" alt="Grades with demonstration data" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/05-content.png" /><img src="screenshots/05-content.png" width="30%" alt="Content screen with student requests" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/dark/06-profile.png" /><img src="screenshots/06-profile.png" width="30%" alt="Student profile with demonstration data" /></picture>
+</p>
 
 <p align="center"><sub>Version 2.7.1. All names, account details and academic values in the film and screenshots are demonstration data.</sub></p>
 
